@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-11-29T02:23:27.401518+00:00",
+  "updatedAt": "2026-11-29T10:45:57.940631+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Future of warfare: CDS General Subramani outlines India’s roadmap for multi-domain operations and military readiness",
+      "category": "Innovation",
+      "date": "2026-11-29",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/future-of-warfare-cds-general-subramani-outlines-indias-roadmap-for-multi-domain-operations-and-military-readiness/136258950",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136258963.cms?mod=1988552",
+      "summary": "CDS General N. S. Raja Subramani reveals plans for a Joint Operations Control Centre and collaboration with the IndiaAI Mission to integrate artificial intelligence into India’s military architecture.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Youth to play decisive role in achieving 'Viksit Bharat' by 2047: Defence Secretary",
       "category": "Innovation",
