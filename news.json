@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-11-29T10:45:57.940631+00:00",
+  "updatedAt": "2026-11-29T19:29:54.665479+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Bihar CM announces upgrade of Patna's Moin-ul-Haq Stadium to international cricket venue",
+      "category": "Development",
+      "date": "2026-11-29",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/bihar-cm-announces-upgrade-of-patnas-moin-ul-haq-stadium-to-international-cricket-venue/136266859",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136267130.cms?mod=199508",
+      "summary": "Bihar Chief Minister Samrat Choudhary said the government was implementing the 'Medal Lao, Naukri Pao' (Win Medals, Get Jobs) scheme to encourage outstanding sportspersons, according to a statement issued by the Chief Minister's Office.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Future of warfare: CDS General Subramani outlines India’s roadmap for multi-domain operations and military readiness",
       "category": "Innovation",
