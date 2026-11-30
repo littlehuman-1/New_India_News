@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:29:54.665479+00:00",
+  "updatedAt": "2026-11-30T02:06:10.278520+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -1522,7 +1522,7 @@
       "sourceShort": "ET ",
       "sourceUrl": "https://government.economictimes.indiatimes.com/",
       "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/space-reforms-have-unlocked-indias-entrepreneurial-and-technological-potential-jitendra-singh/136133915",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136133955.cms?mod=311764",
+      "imageUrl": "https://etimg.etb2bimg.com/thumb/img-size-311764/136133915.cms",
       "summary": "India’s space sector is entering a new phase of growth, with policymakers and industry leaders emphasising demand creation, patient capital, indigenous capabilities, policy stability and global partnerships.",
       "icon": "📰",
       "visualBg": "#e2f0ed",
@@ -2205,114 +2205,6 @@
       "tags": [
         "innovation",
         "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "RBI governer Sanjay Malhotra urges banks to step up small-business lending for greater economic gains",
-      "category": "Markets",
-      "date": "2026-11-22",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/rbi-governer-sanjay-malhotra-urges-banks-to-step-up-small-business-lending-for-greater-economic-gains/136067695",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136067753.cms?mod=145276",
-      "summary": "Speaking at an event organised by Bank of Maharashtra in Pune district earlier in the day, Reserve Bank of India Governor Sanjay Malhotra said writing a high-value loan of ₹1,000 crore to a large business enterprise will benefit only a single individual or a business.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "West Bengal CM announces infrastructure push to develop Nabadwip as global pilgrimage hub",
-      "category": "Development",
-      "date": "2026-11-22",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/west-bengal-cm-announces-infrastructure-push-to-develop-nabadwip-as-global-pilgrimage-hub/136074523",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136075178.cms?mod=4433598",
-      "summary": "Drawing a comparison with Mayapur, which has gained international prominence as a pilgrimage destination, West Bengal Chief Minister Suvendu Adhikari said that Nabadwip, as the birthplace of Sri Chaitanya Mahaprabhu, also deserved global recognition.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "UP CM Yogi Adityanath directs officials to meet deadlines for expressway, infrastructure projects",
-      "category": "Development",
-      "date": "2026-11-22",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/up-cm-yogi-adityanath-directs-officials-to-meet-deadlines-for-expressway-infrastructure-projects/136074391",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136075002.cms?mod=335310",
-      "summary": "The chief minister directed officials to expedite land acquisition for the Meerut-Haridwar Expressway, Vindhya Expressway and Vindhya-Purvanchal Spur, for which verification work has been completed.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "The future of warfare: How networks and data are reshaping India's defence strategy",
-      "category": "Innovation",
-      "date": "2026-11-22",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/the-future-of-warfare-how-networks-and-data-are-reshaping-indias-defence-strategy/136069766",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136069813.cms?mod=1185748",
-      "summary": "A review of Strategic Reflections Yearbook 2026, examining how networks, data, joint operations and technological sovereignty are reshaping India's military doctrine and defence preparedness.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
       ],
       "isSample": false,
       "isFeatured": false,
