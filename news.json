@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:59:24.480436+00:00",
+  "updatedAt": "2026-12-01T02:44:11.160909+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -57,6 +57,33 @@
       }
     },
     {
+      "title": "Jharkhand CM bats for AI, digital laboratories to deal with cybercrime cases",
+      "category": "Innovation",
+      "date": "2026-11-30",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/jharkhand-cm-bats-for-ai-digital-laboratories-to-deal-with-cybercrime-cases/136301365",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136301766.cms?mod=4375617",
+      "summary": "Jharkhand Chief Minister Hemant Soren emphasized the critical role of cutting-edge technology in combating the surge of cybercrime. He urged the police to integrate artificial intelligence and sophisticated forensic techniques into their operations.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
       "title": "Public sector banks' net profit touches ₹8 lakh in over 5 years: FinMin",
       "category": "Markets",
       "date": "2026-11-30",
@@ -99,6 +126,33 @@
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "IIGF 2026: With 111 crore internet subscriptions, India focuses on digital inclusion and network security",
+      "category": "Innovation",
+      "date": "2026-11-30",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/iigf-2026-with-111-crore-internet-subscriptions-india-focuses-on-digital-inclusion-and-network-security/136299698",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136299739.cms?mod=14817870",
+      "summary": "With internet subscriptions exceeding 111 crore, India is prioritising rural connectivity, responsible AI adoption, secure digital infrastructure and greater participation in global internet governance.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -219,21 +273,21 @@
       }
     },
     {
-      "title": "Usha Shriram Solar: Building the Next Chapter of Growth Through Technology, Manufacturing and Partnerships",
-      "category": "Innovation",
+      "title": "Chandipura virus spread rises as environmental conditions boost insect vectors",
+      "category": "Development",
       "date": "2026-11-30",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/30/usha-shriram-solar-building-the-next-chapter-of-growth-through-technology-manufacturing-and-partnerships/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/Usha-Solar.jpeg?fit=1810%2C2560&quality=89&ssl=1",
-      "summary": "Usha Shriram Solar is entering a new growth phase, strengthening manufacturing, technology and market reach. Its fully automated Rudrapur facility will produce advanced TOPCon, bifacial and high-wattage modules, including 615W–655W models. With over seven years’ experience, broad project expertise and an expanding partner network, the company aims to deliver reliable, scalable solar solutions across India. The post Usha Shriram Solar: Building the Next Chapter of Growth Through Technology, Manuf",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/11/chandipura-virus-spread-rises-as-environmental-conditions-boost-insect-vectors/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/30163640/phlebotomus-pappatasi-bloodmeal-begin-09fcce-768x512.jpg",
+      "summary": "A healthy child wakes up in the morning, goes about normally during the day but develops diarrhea, vomiting and high fever by sun down. Families assume it is a stomach infection and decide to wait for the morning to go to the nearest medical practitioner. But later that same night the child starts getting seizures […]",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
       "tags": [
-        "innovation",
-        "solarquarter"
+        "development",
+        "mongabay india"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -246,15 +300,15 @@
       }
     },
     {
-      "title": "Green Energy Stocks Trade Mixed As Sensex Surges 2% To 85,021 On November 30",
+      "title": "Usha Shriram Solar: Building the Next Chapter of Growth Through Technology, Manufacturing and Partnerships",
       "category": "Innovation",
       "date": "2026-11-30",
       "source": "SolarQuarter",
       "sourceShort": "SOL",
       "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/30/green-energy-stocks-trade-mixed-as-sensex-surges-2-to-85021-on-november-30/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/green-energy-stocks-and-surging-indian-stock-market-6b0d5d7a9e835.png?fit=1376%2C768&quality=80&ssl=1",
-      "summary": "A crowded Bombay Stock Exchange trading floor is filled with brokers, computer terminals and market screens. The large central display announces, “BSE SENSEX SURGES 2% TO 85,021 (Nov 30),” showing the Sensex at 85,021.34, up 1,668.52 points or 2.01%. Smaller panels list green energy stocks, while BSE branding, banners and the exchange interior surround the busy scene. \" /> Green energy and related stocks delivered mixed results on November 30, 2026, despite the Sensex rising 2%. GAIL, Insolation",
+      "articleUrl": "https://solarquarter.com/2026/11/30/usha-shriram-solar-building-the-next-chapter-of-growth-through-technology-manufacturing-and-partnerships/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/Usha-Solar.jpeg?fit=1810%2C2560&quality=89&ssl=1",
+      "summary": "Usha Shriram Solar is entering a new growth phase, strengthening manufacturing, technology and market reach. Its fully automated Rudrapur facility will produce advanced TOPCon, bifacial and high-wattage modules, including 615W–655W models. With over seven years’ experience, broad project expertise and an expanding partner network, the company aims to deliver reliable, scalable solar solutions across India. The post Usha Shriram Solar: Building the Next Chapter of Growth Through Technology, Manuf",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -309,6 +363,33 @@
       "articleUrl": "https://solarquarter.com/2026/11/30/how-green-fuel-companies-are-taking-on-indias-industrial-decarbonization-challenge/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/Avaada.jpg?fit=975%2C548&quality=89&ssl=1",
       "summary": "Green fuels such as hydrogen, ammonia and methanol could help decarbonise India’s hard-to-abate industries, including steel, refining and fertiliser production. Government incentives have supported electrolyser manufacturing and new production capacity, while companies are developing large projects and supply agreements. However, high costs, limited demand and slow deployment remain significant challenges to achieving India’s 2030 targets. The post How Green Fuel Companies Are Taking On India’s ",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Green Energy Stocks Trade Mixed As Sensex Surges 2% To 85,021 On November 30",
+      "category": "Innovation",
+      "date": "2026-11-30",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/11/30/green-energy-stocks-trade-mixed-as-sensex-surges-2-to-85021-on-november-30/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/green-energy-stocks-and-surging-indian-stock-market-6b0d5d7a9e835.png?fit=1376%2C768&quality=80&ssl=1",
+      "summary": "A crowded Bombay Stock Exchange trading floor is filled with brokers, computer terminals and market screens. The large central display announces, “BSE SENSEX SURGES 2% TO 85,021 (Nov 30),” showing the Sensex at 85,021.34, up 1,668.52 points or 2.01%. Smaller panels list green energy stocks, while BSE branding, banners and the exchange interior surround the busy scene. \" /> Green energy and related stocks delivered mixed results on November 30, 2026, despite the Sensex rising 2%. GAIL, Insolation",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -2199,357 +2280,6 @@
       "articleUrl": "https://solarquarter.com/2026/11/24/merc-approves-tariffs-for-2000-mw4000-mwh-battery-storage-procurement-by-msedcl/",
       "imageUrl": "",
       "summary": "The Maharashtra Electricity Regulatory Commission (MERC) has approved tariffs for the Maharashtra State Electricity Distribution Company Limited (MSEDCL) to procure 2,000 MW/4,000 MWh of battery energy storage capacity for a […] The post MERC Approves Tariffs For 2,000/MW4,000 MWh Battery Storage Procurement By MSEDCL appeared first on SolarQuarter .",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Himachal to procure 1,000 e-buses to improve HRTC’s financial health, says CM Sukhu",
-      "category": "Development",
-      "date": "2026-11-23",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/himachal-to-procure-1000-e-buses-to-improve-hrtcs-financial-health-says-cm-sukhu/136110599",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136111072.cms?mod=6510531",
-      "summary": "Inaugurating a new bus route connecting Sera with Hamirpur via Majhyar in the Nadaun area, Chief Minister Sukhvinder Singh Sukhu said the corporation was burdened with substantial liabilities towards pensions, salaries and other expenses, making it essential to bring down its operational costs.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Piyush Goyal pitches auction reforms, export push, branding of Darjeeling Tea",
-      "category": "Markets",
-      "date": "2026-11-23",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/piyush-goyal-pitches-auction-reforms-export-push-branding-of-darjeeling-tea/136108379",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136109390.cms?mod=75912",
-      "summary": "Union Commerce and Industry Minister Piyush Goyal said the government plans a global marketing campaign under the Export Promotion Mission and support for inland freight -- particularly from Darjeeling to ports -- to help exporters and improve realisation for producers.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Uttarakhand CM announces Science City in Srinagar, chopper connectivity to Dehradun soon",
-      "category": "Development",
-      "date": "2026-11-23",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/uttarakhand-cm-announces-science-city-in-srinagar-chopper-connectivity-to-dehradun-soon/136108192",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136108525.cms?mod=260283",
-      "summary": "Uttarakhand Chief Minister Pushkar Singh Dhami said that a modern bus stand and parking facilities are being developed in the town. Furthermore, the process of widening the Kotdwar-Pauri-Srinagar road into a two-lane highway is progressing.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India's space ambitions need private investment, global partnerships: Lt General A K Bhatt",
-      "category": "Innovation",
-      "date": "2026-11-23",
-      "source": "ET Government - Digital India",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/indias-space-ambitions-need-private-investment-global-partnerships-lt-general-a-k-bhatt/136076230",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136076284.cms?mod=1524313",
-      "summary": "Lt Gen A.K. Bhatt discusses India's $44 billion space economy target, private investment, satellite communications, strategic autonomy and global partnerships ahead of Space Conclave 2026.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - digital india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Pushkar Fair 2026 draws tourists, devotees and livestock breeders from across India",
-      "category": "Markets",
-      "date": "2026-11-23",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/pushkar-fair-2026-draws-tourists-devotees-and-livestock-breeders-from-across-india/136094538",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136094566.cms?mod=124196",
-      "summary": "The November 17-24 fair features livestock trading, folk performances and handicrafts, while creating business opportunities for local traders and tourism operators.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "The climate risks behind pumped-storage expansion",
-      "category": "Development",
-      "date": "2026-11-23",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/11/the-climate-risks-behind-pumped-storage-expansion/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/23120856/pexels-dipinder-rainu-247864103-12435661-scaled-e1795416075233-768x512.jpg",
-      "summary": "In June 2005, heavy rainfall triggered a landslide at the site of Maharashtra’s Ghatghar pumped-storage project, then under construction in Thane district. Water, rocks and debris rapidly flowed into the project’s tailrace tunnel, trapping nearly 22 workers. Nearly two decades later, as India seeks to expand renewable energy and build storage capacity, the country is […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Fossil fuel divide fractures consensus at climate talks in Antalya",
-      "category": "Development",
-      "date": "2026-11-23",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/11/fossil-fuel-divide-fractures-consensus-at-climate-talks-in-antalya/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/23155529/55666926641_83a05485aa_k-768x512.jpg",
-      "summary": "The UN climate summit in Antalya in Türkiye ended in a deadlock after nations could not agree even to reaffirm a transition away from fossil fuels. Three days earlier, leaders of China, Russia and the U.S. declared that their countries planned to increase production and supply of refined petroleum products. One meeting was a climate […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Why deforestation science gets shifting cultivation wrong [Commentary]",
-      "category": "Development",
-      "date": "2026-11-23",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/11/why-deforestation-science-gets-shifting-cultivation-wrong-commentary/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/23081616/Amit_MI-03-768x512.jpg",
-      "summary": "Estimating deforestation — the permanent conversion of forest to another land use — is only as reliable as our ability to distinguish one land use from another. If we get that wrong, we misjudge not only how much forest is being lost but also what is driving the loss. Consider shifting cultivation, also known as […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "LevelTen Energy Expands Into Asia-Pacific To Scale Global Clean Power Markets",
-      "category": "Innovation",
-      "date": "2026-11-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/23/levelten-energy-expands-into-asia-pacific-to-scale-global-clean-power-markets/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/10/renewable-1989416_640.jpg?fit=640%2C426&quality=89&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> LevelTen Energy is expanding its clean energy marketplace into Asia-Pacific, beginning with India and a 500 MW corporate RFP launching in December. The initiative aims to bring greater transparency, standardization, and liquidity to regional procurement. With APAC responsible for half of global electricity use, LevelTen seeks to support decarbonization amid rapidly growing energy demand. The post LevelTen Energy Expands Into Asia-Pacific To Scale Global",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Indian Green Energy Stocks Fall Amid Market Sell-Off as Sensex Declines 1.8%, Select Renewable Shares Buck Trend (23 November 2026)",
-      "category": "Innovation",
-      "date": "2026-11-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/23/indian-green-energy-stocks-fall-amid-market-sell-off-as-sensex-declines-1-8-select-renewable-shares-buck-trend-23-november-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/artistic-bar-chart-of-indian-green-energy-stocks-6b0428c09c1ef.png?fit=1376%2C768&quality=80&ssl=1",
-      "summary": "An illustrated bar chart presents Indian green energy stock market growth from 2021 to 2028, with values increasing from ₹65 Cr to ₹1150 Cr. The years 2025 and 2026 are marked as projected, while 2027 and 2028 are identified as future estimates. Solar panels, wind turbines, a hydroelectric dam, greenery and a rising arrow form a colourful renewable-energy landscape behind the chart. \" /> Indian green energy and power stocks faced broad selling pressure on November 23, 2026, as the Sensex fell 1.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Sterling and Wilson Renewable Energy Secures Orders Worth Over INR 2,050 Crore for Solar and BESS Projects",
-      "category": "Innovation",
-      "date": "2026-11-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/23/sterling-and-wilson-renewable-energy-secures-orders-worth-over-inr-2050-crore-for-solar-and-bess-projects/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/large-solar-farm-with-battery-storage-facilities-6b0425c691b31.png?fit=1376%2C768&quality=80&ssl=1",
-      "summary": "An aerial view shows an expansive solar power facility in a dry desert landscape, with thousands of dark photovoltaic panels arranged in long, orderly rows. Numerous white battery storage containers occupy the central area beside broad service roads, while an electrical substation and transmission towers stand nearby. Rugged brown mountains line the horizon beneath a clear pale-blue sky, creating a sense of scale and highlighting the site’s renewable energy infrastructure. \" /> Sterling and Wils",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India Records Highest-Ever Solar Power Generation In October 2026 As Clean Energy Milestones Rise Globally – CREA",
-      "category": "Innovation",
-      "date": "2026-11-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/23/india-records-highest-ever-solar-power-generation-in-october-2026-as-clean-energy-milestones-rise-globally-crea/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/6-2.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> India set a record for solar generation in October 2026, supplying 12% of its electricity despite greater coal use caused by weaker hydropower. Argentina, Sweden, Finland, the UK, China and others also achieved clean-energy milestones. Yet fossil fuels remained significant, underscoring the need for storage, stronger grids and diversified renewables. The post India Records Highest-Ever Solar Power Generation In October 2026 As Clean Energy Milestones Ri",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "APTRANSCO Invites Bids for 1,000 MW/4,000 MWh Standalone Battery Storage Projects in Andhra Pradesh",
-      "category": "Innovation",
-      "date": "2026-11-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/23/aptransco-invites-bids-for-1000-mw-4000-mwh-standalone-battery-storage-projects-in-andhra-pradesh/",
-      "imageUrl": "",
-      "summary": "Andhra Pradesh has invited bids for 1,000 MW/4,000 MWh of four-hour standalone battery storage under APTRANSCO’s Phase-II programme. Developed through BOO and tariff-based competitive bidding, half the capacity will receive PSDF viability-gap funding. The tender, published November 19, 2026, closes December 14, with opportunities spanning storage equipment, integration, construction, and operations. The post APTRANSCO Invites Bids for 1,000 MW/4,000 MWh Standalone Battery Storage Projects in And",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
