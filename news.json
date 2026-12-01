@@ -1,7 +1,412 @@
 {
-  "updatedAt": "2026-12-01T02:44:11.160909+00:00",
+  "updatedAt": "2026-12-01T21:40:20.981116+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Crisil raises India's FY27 GDP growth forecast to 7.3%",
+      "category": "Markets",
+      "date": "2026-12-01",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/crisil-raises-indias-fy27-gdp-growth-forecast-to-7-3/136338266",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136338421.cms?mod=75242",
+      "summary": "Crisil estimates nominal GDP growth to strengthen to around 13.5 per cent in FY27, compared with 8.6 per cent last fiscal, reflecting a firmer price environment alongside continued real economic expansion.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India-US trade deal at an advanced stage: MEA",
+      "category": "Markets",
+      "date": "2026-12-01",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-us-trade-deal-at-an-advanced-stage-mea/136330035",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136330019.cms?mod=2442137",
+      "summary": "Brendan Lynch, the Assistant US Trade Representative, is actively negotiating in New Delhi. External Affairs Minister S Jaishankar has confirmed that the primary concerns have largely been addressed.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "DRDO’s mandate overhaul lays the foundation for an industry-driven defence R&D ecosystem",
+      "category": "Innovation",
+      "date": "2026-12-01",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/drdos-mandate-overhaul-lays-the-foundation-for-an-industry-driven-defence-rd-ecosystem/136311833",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136311874.cms?mod=138224",
+      "summary": "The government has redefined DRDO’s mandate to sharpen its focus on advanced research, strategic technologies and indigenous intellectual property, while expanding the role of industry and academia.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "UPI transactions ease to ₹31.13 lakh crore in November after October record",
+      "category": "Markets",
+      "date": "2026-12-01",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/upi-transactions-ease-to-31-13-lakh-crore-in-november-after-october-record/136338914",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136339084.cms?mod=49118",
+      "summary": "The transaction volume too declined by 3 per cent to 24.72 billion as compared to 25.47 billion in October, according to data released by the National Payments Corporation of India (NPCI).",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "SEBI eyes T+3 listing timeline for REITs, InvITs, simplifying rights issue norms",
+      "category": "Markets",
+      "date": "2026-12-01",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/sebi-eyes-t3-listing-timeline-for-reits-invits-simplifying-rights-issue-norms/136332302",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136332405.cms?mod=342338",
+      "summary": "The capital markets regulator looks to deepen investor participation as combined AUM of REITs and InvITs crosses ₹10.5 lakh crore, with InvIT industry targeting ₹42 lakh crore AUM by 2030.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Gross GST collection rises 27% to over ₹2.16 lakh crore in November",
+      "category": "Markets",
+      "date": "2026-12-01",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/gross-gst-collection-rises-27-to-over-2-16-lakh-crore-in-november/136316684",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136317578.cms?mod=89376",
+      "summary": "The amount includes revenues from domestic transactions, which rose 22.2 per cent to about ₹1.52 lakh crore, and about 41 per cent growth in revenues from imports at ₹64,697 crore.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India's current account deficit widens to $19.2 billion in Q2 on higher trade deficit, primary income outgo: RBI",
+      "category": "Markets",
+      "date": "2026-12-01",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-current-account-deficit-widens-to-19-2-billion-in-q2-on-higher-trade-deficit-primary-income-outgo-rbi/136339406",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136339826.cms?mod=101436",
+      "summary": "\"India's current account deficit stood at $19.2 billion (2 per cent of GDP) in Q2 2026-27 as compared to $18.8 billion (2.1 per cent of GDP) in Q2 2025-26,\" RBI data showed.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "UAE in talks to buy $800 million worth of BrahMos missiles from India",
+      "category": "Innovation",
+      "date": "2026-12-01",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/uae-in-talks-to-buy-800-million-worth-of-brahmos-missiles-from-india/136336635",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136336461.cms?mod=301894",
+      "summary": "Proposed deal for at least five systems would be the largest export agreement for the jointly developed missile, as India seeks to deepen defence ties with the Gulf nation.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Elephant capture operation aborted, to resume later",
+      "category": "Development",
+      "date": "2026-12-01",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/short-article/2026/12/elephant-capture-operation-aborted-to-resume-later/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/01122343/Elephas_maximus_Bandipur-768x512.jpg",
+      "summary": "After three days of unsuccessful efforts, the Kerala Forest Department has temporarily suspended its attempt to tranquilise and radio-collar Chakkakomban, a free-ranging bull elephant living in the Chinnakanal-Santhanpara landscape of Idukki district, Kerala. The elephant that gets his name from its love for jackfruits (chakka in Malayalam), is increasingly foraying into human settlements, prompting the […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "A frog last recorded in 1985 turns up in a Himalayan stream",
+      "category": "Development",
+      "date": "2026-12-01",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/a-frog-last-recorded-in-1985-turns-up-in-a-himalayan-stream/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/30225353/Chakrata-Torrent-Frog_habitat-c-Saurav-Chaudhary-Amit-Badola-768x512.jpeg",
+      "summary": "Saurav Chaudhary, a wildlife researcher at the Wildlife Institute of India, and Amit Badola, a field researcher with the Biodiversity Research and Conservation Foundation, were searching among boulders and crevices along a rocky stream near Maneri in Uttarakhand’s Uttarkashi district when they spotted a frog that looked different from the stream frogs they usually encountered. […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Freyr Energy Secures USD 10 Million Mirova Financing To Expand Rooftop Solar Operations Across 50 Indian Cities",
+      "category": "Innovation",
+      "date": "2026-12-01",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/01/freyr-energy-secures-usd-10-million-mirova-financing-to-expand-rooftop-solar-operations-across-50-indian-cities/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/10-4.png?fit=1200%2C675&quality=80&ssl=1",
+      "summary": "Freyr Energy has secured up to $10 million from Mirova to expand its rooftop solar business across India. The financing will strengthen equipment procurement, supply chains, customer services and operations in 50 additional cities. Having completed over 25,300 projects, Freyr targets ₹3,000 crore in revenue, supporting India’s renewable-energy transition and broader climate goals. The post Freyr Energy Secures USD 10 Million Mirova Financing To Expand Rooftop Solar Operations Across 50 Indian Ci",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Jammu and Kashmir Drafts Renewable Energy Policy 2026 Targeting 3,300 MW Solar, Wind And Hybrid Capacity By 2040",
+      "category": "Innovation",
+      "date": "2026-12-01",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/01/jammu-and-kashmir-drafts-renewable-energy-policy-2026-targeting-3300-mw-solar-wind-and-hybrid-capacity-by-2040/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/04/8.png?fit=1200%2C675&quality=80&ssl=1",
+      "summary": "Representational image. Credit: Canva \" /> Jammu and Kashmir’s draft Integrated Renewable Energy Policy targets major expansion of solar, wind, battery storage and hybrid projects by 2040. JAKEDA will oversee implementation through streamlined approvals, land incentives and targeted funding. The framework mandates renewable adoption for industries, supports rooftop solar, microgrids and agrivoltaics, and introduces revenue-sharing, safety and recycling requirements. The post Jammu and Kashmir Dr",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Adani Green Energy Signs PSAs For 10,258 MWh BESS Capacity At INR 4.94 Per kWh",
+      "category": "Innovation",
+      "date": "2026-12-01",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/01/adani-green-energy-signs-psas-for-10258-mwh-bess-capacity-at-inr-4-94-per-kwh/",
+      "imageUrl": "",
+      "summary": "Representational image. Credit: Canva \" /> Adani Green Energy’s six special purpose vehicles signed power sale agreements for 10,258 MWh of battery storage capacity at ₹4.94 per kWh, plus charging costs. Backed by 11,348 MWh of installed capacity, the projects strengthen revenue visibility and support large-scale renewable integration, grid balancing, and peak-demand management through energy storage infrastructure. The post Adani Green Energy Signs PSAs For 10,258 MWh BESS Capacity At INR 4.94 ",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India’s Energy Demand to Double by 2050 as 1,040 GW Renewable Capacity and 187 GW Battery Storage Drive Transition",
+      "category": "Innovation",
+      "date": "2026-12-01",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/01/indias-energy-demand-to-double-by-2050-as-1040-gw-renewable-capacity-and-187-gw-battery-storage-drive-transition/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/04/5.png?fit=1200%2C675&quality=80&ssl=1",
+      "summary": "Representational image. Credit: Canva \" /> India’s energy demand is expected to double by 2050, driven by industrial growth, electrification, data centres and electric vehicles. Meeting this demand will require major investment in renewables, storage, grids and domestic manufacturing, alongside continued conventional energy use. Strengthening energy security, infrastructure and execution will be crucial to balancing affordability, reliability and decarbonisation. The post India’s Energy Demand t",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Inaugural Tamil Nadu Energy Expo Records 2,200 Footfalls and Launches Three Summits in Coimbatore",
+      "category": "Innovation",
+      "date": "2026-12-01",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/01/inaugural-tamil-nadu-energy-expo-records-2200-footfalls-and-launches-three-summits-in-coimbatore/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Wide-navy-teal-awards-event-collage.png?fit=1672%2C941&quality=80&ssl=1",
+      "summary": "The inaugural Tamil Nadu Energy Expo, held in Coimbatore on 20–21 November 2026, attracted 2,200 visitors. The event showcased solar, battery storage and industrial energy solutions, with strong interest from manufacturers and textile businesses. Conferences, training sessions, networking and awards addressed grid priorities, energy costs, rooftop solar and reliable power for industry. The post Inaugural Tamil Nadu Energy Expo Records 2,200 Footfalls and Launches Three Summits in Coimbatore appe",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "India's GDP grows 7.9% in Q2 FY27, nominal GDP expands 12.5%",
       "category": "Markets",
@@ -362,61 +767,7 @@
       "sourceUrl": "https://solarquarter.com/",
       "articleUrl": "https://solarquarter.com/2026/11/30/how-green-fuel-companies-are-taking-on-indias-industrial-decarbonization-challenge/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/Avaada.jpg?fit=975%2C548&quality=89&ssl=1",
-      "summary": "Green fuels such as hydrogen, ammonia and methanol could help decarbonise India’s hard-to-abate industries, including steel, refining and fertiliser production. Government incentives have supported electrolyser manufacturing and new production capacity, while companies are developing large projects and supply agreements. However, high costs, limited demand and slow deployment remain significant challenges to achieving India’s 2030 targets. The post How Green Fuel Companies Are Taking On India’s ",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Green Energy Stocks Trade Mixed As Sensex Surges 2% To 85,021 On November 30",
-      "category": "Innovation",
-      "date": "2026-11-30",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/30/green-energy-stocks-trade-mixed-as-sensex-surges-2-to-85021-on-november-30/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/11/green-energy-stocks-and-surging-indian-stock-market-6b0d5d7a9e835.png?fit=1376%2C768&quality=80&ssl=1",
-      "summary": "A crowded Bombay Stock Exchange trading floor is filled with brokers, computer terminals and market screens. The large central display announces, “BSE SENSEX SURGES 2% TO 85,021 (Nov 30),” showing the Sensex at 85,021.34, up 1,668.52 points or 2.01%. Smaller panels list green energy stocks, while BSE branding, banners and the exchange interior surround the busy scene. \" /> Green energy and related stocks delivered mixed results on November 30, 2026, despite the Sensex rising 2%. GAIL, Insolation",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "VinEnergo Breaks Ground On 126 MWp Solar Project In The Philippines",
-      "category": "Innovation",
-      "date": "2026-11-30",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/11/30/vinenergo-breaks-ground-on-126-mwp-solar-project-in-the-philippines/",
-      "imageUrl": "",
-      "summary": "\", }\" /> VinEnergo has begun construction of the 126 MWp Sagay Solar project in the Philippines, its first initiative under a cooperation framework with the Department of Energy. Developed with SunAsia Energy, the project uses elevated solar structures and forms part of a 422 MWp portfolio. VinEnergo plans further renewable projects paired with battery storage. The post VinEnergo Breaks Ground On 126 MWp Solar Project In The Philippines appeared first on SolarQuarter .",
+      "summary": "Green fuels such as hydrogen, ammonia and methanol could help decarbonise India’s hard-to-abate industries, including steel, refining and fertiliser production. Government incentives have supported electrolyser manufacturing and new production capacity, while companies are developing large projects and supply agreements. However, high costs, limited demand and slow deployment remain significant challenges to achieving India’s 2030 targets. The post How Green Fuel Companies Are Taking On India’s",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -444,6 +795,33 @@
       "articleUrl": "https://solarquarter.com/2026/11/30/ib-vogt-secures-php-12-8-billion-financing-for-290-mwp-solar-and-storage-project-in-philippines/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/9-4.png?fit=1200%2C675&quality=80&ssl=1",
       "summary": "German renewable energy developer ib vogt secured a PHP 12.8-billion, 15-year financing facility for its 290-MWp Titan V solar project in Surigao del Sur. Featuring over 120 MWh of battery storage, the facility is expected to generate more than 430 GWh annually, support Mindanao’s grid, and begin phased operations in 2027–2028. The post ib vogt Secures PHP 12.8 Billion Financing For 290-MWp Solar And Storage Project In Philippines appeared first on SolarQuarter .",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "VinEnergo Breaks Ground On 126 MWp Solar Project In The Philippines",
+      "category": "Innovation",
+      "date": "2026-11-30",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/11/30/vinenergo-breaks-ground-on-126-mwp-solar-project-in-the-philippines/",
+      "imageUrl": "",
+      "summary": "\" VinEnergo has begun construction of the 126 MWp Sagay Solar project in the Philippines, its first initiative under a cooperation framework with the Department of Energy. Developed with SunAsia Energy, the project uses elevated solar structures and forms part of a 422 MWp portfolio. VinEnergo plans further renewable projects paired with battery storage. The post VinEnergo Breaks Ground On 126 MWp Solar Project In The Philippines appeared first on SolarQuarter .",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
