@@ -1,7 +1,277 @@
 {
-  "updatedAt": "2026-12-02T17:43:14.348610+00:00",
+  "updatedAt": "2026-12-03T19:47:19.033128+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "ASEAN delegation visits West Bengal to explore trade, investment opportunities",
+      "category": "Markets",
+      "date": "2026-12-03",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/asean-delegation-visits-west-bengal-to-explore-trade-investment-opportunities/136423309",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136424029.cms?mod=223907",
+      "summary": "\"A cultural evening showcasing Bengal's rich artistic heritage was hosted by Chief Secretary Shri Manoj Kumar Agarwal, who also briefed the delegation on the policy priorities of the state and key sectors identified for partnerships,\" the MEA spokesperson posted.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India must leverage its diversity, talent and scale in global tech race: Jaishankar",
+      "category": "Innovation",
+      "date": "2026-12-03",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-jaishankar/136406284",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136406358.cms?mod=147178",
+      "summary": "External Affairs Minister S Jaishankar addressed the Global Technology Summit, emphasizing India's need to adapt to technological changes. He highlighted the importance of reliable supply chains and trusted partnerships in a dynamic global environment.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Minister Samsudheen mulls law to regulate illegal tuition centres in Keralam",
+      "category": "Development",
+      "date": "2026-12-03",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/minister-samsudheen-mulls-law-to-regulate-illegal-tuition-centres-in-keralam/136403106",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136403170.cms?mod=160731",
+      "summary": "Keralam's General Education Minister N Samsudheen indicated that legislation to regulate tuition centres may be introduced soon. This response comes after complaints about institutions collecting fees without providing adequate services.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India, South Africa sign USD 10 mn energy cooperation agreement",
+      "category": "Markets",
+      "date": "2026-12-03",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-south-africa-sign-usd-10-mn-energy-cooperation-agreement/136402883",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136402934.cms?mod=204728",
+      "summary": "NTPC Limited from India and Eskom Holdings from South Africa have signed a three-year cooperation agreement. This agreement, valued at approximately USD 10 million, aims to enhance power plant performance and reliability.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India, US hold positive, forward-looking discussions on trade pact",
+      "category": "Markets",
+      "date": "2026-12-03",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-us-hold-positive-forward-looking-discussions-on-trade-pact/136405355",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136405523.cms?mod=454044",
+      "summary": "India and US officials held positive discussions on advancing the Bilateral Trade Agreement during a recent visit. The American delegation, led by Brendan Lynch, met with Indian officials from November 30 to December 2.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Rajesh Kumar Singh and Jagannath Nayak to steer India’s new defence R&D architecture",
+      "category": "Innovation",
+      "date": "2026-12-03",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/rajesh-kumar-singh-and-jagannath-nayak-to-steer-indias-new-defence-rd-architecture/136398806",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136398874.cms?mod=2103652",
+      "summary": "With Rajesh Kumar Singh overseeing the Department of Defence R&D and Jagannath Nayak heading DRDO, India’s new leadership structure seeks to separate policy oversight from scientific and technological execution.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India's envoy Kwatra meets US lawmakers, discusses bilateral ties",
+      "category": "Markets",
+      "date": "2026-12-03",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-envoy-kwatra-meets-us-lawmakers-discusses-bilateral-ties/136405644",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136405858.cms?mod=478019",
+      "summary": "Indian Ambassador Vinay Mohan Kwatra has been actively engaging with US lawmakers as the Democratic Party assumes control. Meetings included discussions on trade, technology partnerships, and energy security.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Tokhan Sahu calls for India-centric real estate development, affordable housing and clean technologies",
+      "category": "Development",
+      "date": "2026-12-03",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/tokhan-sahu-calls-for-india-centric-real-estate-development-affordable-housing-and-clean-technologies/136404058",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136404236.cms?mod=1203841",
+      "summary": "At the NAREDCO NextGen Leadership Conclave 2026, Union Minister Tokhan Sahu called for India-centric real estate development, affordable and rental housing, clean technologies and consumer protection.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Contiguous grasslands remain critical for lesser floricans in an increasingly fragmented habitat",
+      "category": "Development",
+      "date": "2026-12-03",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/contiguous-grasslands-remain-critical-for-lesser-floricans-in-an-increasingly-fragmented-habitat/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/03093727/lesser-florican-display-2-e1796271578989-768x512.jpg",
+      "summary": "The lesser florican, India’s smallest bustard and a critically endangered grassland specialist, has disappeared from much of the geographic area where it was found. Estimated to be a population of 3,530 birds in a 1999 survey, its numbers declined by approximately 80% to less than 500 individuals by 2018. The population drop was largely attributed […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Warming winters, erratic rainfall increase troubles for apricot farmers",
+      "category": "Development",
+      "date": "2026-12-03",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/warming-winters-erratic-rainfall-increase-troubles-for-apricot-farmers/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/03121726/Fresh-Apricots-damaged-due-to-incessant-rainfall-credits-Dawa-Dolma-jpeg-768x512.jpg",
+      "summary": "Padma Yangchan, 54, owns one kanal (~510 square metres) of apricot orchards in Sham Valley’s Nurla village, about 80 km away from Leh district headquarters in Ladakh. Sham Valley, often called Apricot Valley is a fertile, lower-altitude region situated in lower Ladakh, to the west of the capital city Leh along the Indus river. Here, […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "India, US wrap up three-day talks on first phase of trade pact",
       "category": "Markets",
@@ -273,33 +543,6 @@
       }
     },
     {
-      "title": "Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026)",
-      "category": "Innovation",
-      "date": "2026-12-02",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/02/indian-green-energy-stocks-trade-lower-as-sensex-drops-1-sectoral-selling-pressure-intensifies-02-december-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/indian-green-energy-stock-market-exchange-6b1002b036a94.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "Indian green energy stocks mostly declined on December 2, 2026, as broader market weakness pressured renewable energy, battery, and infrastructure shares. Borosil Renewables and Kabra Extrusion gained strongly, while Adani Green Energy edged higher. JSW Energy, Reliance Industries, Exide Industries, IOC, GAIL, and others recorded losses, leaving the sector broadly weaker. The post Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026) ",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
       "title": "Oman Targets 20.7 GW Renewable Energy Pipeline With 1,800 MW Wind Project By 2032",
       "category": "Innovation",
       "date": "2026-12-02",
@@ -336,6 +579,33 @@
       "articleUrl": "https://solarquarter.com/2026/12/02/indias-solar-capacity-reaches-175-gw-contributing-31-to-total-installed-power-capacity/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/27-1.png?fit=1200%2C675&quality=80&ssl=1",
       "summary": "Representational image. Credit: Canva \" /> India is rapidly expanding solar energy through rooftop adoption, government subsidies and initiatives such as PM Surya Ghar and PM-KUSUM. Solar capacity grew from about 10 GW in 2016 to over 175 GW by 2026, representing 31% of total installed capacity and 58% of renewable capacity. In November 2026, solar generated 53% of renewable electricity. The post India’s Solar Capacity Reaches 175 GW, Contributing 31% To Total Installed Power Capacity appeared f",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026)",
+      "category": "Innovation",
+      "date": "2026-12-02",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/02/indian-green-energy-stocks-trade-lower-as-sensex-drops-1-sectoral-selling-pressure-intensifies-02-december-2026/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/indian-green-energy-stock-market-exchange-6b1002b036a94.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "Indian green energy stocks mostly declined on December 2, 2026, as broader market weakness pressured renewable energy, battery, and infrastructure shares. Borosil Renewables and Kabra Extrusion gained strongly, while Adani Green Energy edged higher. JSW Energy, Reliance Industries, Exide Industries, IOC, GAIL, and others recorded losses, leaving the sector broadly weaker. The post Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026)",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -2340,249 +2610,6 @@
       "tags": [
         "innovation",
         "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Uttarakhand CM announces women's degree college, bridge and other development projects in Manglaur",
-      "category": "Development",
-      "date": "2026-11-25",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/uttarakhand-cm-announces-womens-degree-college-bridge-and-other-development-projects-in-manglaur/136165708",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136166231.cms?mod=266904",
-      "summary": "Uttarakhand Chief Minister Pushkar Singh Dhami also announced the construction of a road along the Sarai Rajwahe canal bank, from Manglaur towards the Gurukul bypass, an embankment at Silakhala towards Suthrada village in Tikola Kalan, and a road in Brahmpur Jat village.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Andhra CM asks officials to boost revenue without additional tax burden on people",
-      "category": "Markets",
-      "date": "2026-11-25",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/andhra-cm-asks-officials-to-boost-revenue-without-additional-tax-burden-on-people/136165889",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136167181.cms?mod=45112",
-      "summary": "During a review meeting on revenue-generating departments at the secretariat today, Andhra Pradesh Chief Minister N Chandrababu Naidu said government initiatives have helped curb revenue leakages and rectify systemic shortcomings, resulting in improved performance.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Assam CM lays foundation for drone, anti-drone manufacturing unit in Kamrup district",
-      "category": "Innovation",
-      "date": "2026-11-25",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/assam-cm-lays-foundation-for-drone-anti-drone-manufacturing-unit-in-kamrup-district/136159257",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136159303.cms?mod=376463",
-      "summary": "Assam's Chief Minister Himanta Biswa Sarma laid the foundation for a defence manufacturing facility by Speed4Defence Systems. This facility will produce drones, anti-drone systems, and prefabricated structures for the armed forces.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India-Nepal joint military exercise begins in Rupandehi",
-      "category": "Innovation",
-      "date": "2026-11-25",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/india-nepal-joint-military-exercise-begins-in-rupandehi/136154897",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136154961.cms?mod=305512",
-      "summary": "A joint military training exercise named 'Abhyas Suryakiran' commenced between Nepal and India on Wednesday. This event focuses on disaster management, forest warfare and humanitarian assistance for battalion-level soldiers.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Haryana CM Saini to lead high-level delegation to UK, Germany to attract investments",
-      "category": "Markets",
-      "date": "2026-11-25",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/haryana-cm-saini-to-lead-high-level-delegation-to-uk-germany-to-attract-investments/136166924",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136166965.cms?mod=891690",
-      "summary": "During the visit, the delegation will hold extensive deliberations with leading global companies, investors, universities, research and technology institutions and representatives from various sectors.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Tamil Nadu CM Vijay oversees signing of MoUs worth ₹58,214 crore at investment conclave",
-      "category": "Markets",
-      "date": "2026-11-25",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/tamil-nadu-cm-vijay-oversees-signing-of-mous-worth-58214-crore-at-investment-conclave/136165763",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136167881.cms?mod=6244449",
-      "summary": "Fourteen companies headquartered across Brazil, Finland, Germany, Singapore, South Korea, Sweden, and the US have committed Foreign Direct Investments (FDI) totaling ₹14,798 crore.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Donald Trump may unleash fresh tariff salvo on Indian goods",
-      "category": "Markets",
-      "date": "2026-11-25",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/donald-trump-may-unleash-fresh-tariff-salvo-on-indian-goods/136166544",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136166400.cms?mod=2442137",
-      "summary": "The proposed duties of up to 25% are part of a wider US investigation into alleged excess industrial capacity across 14 economies, including India.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Neelakurinji tourism brings crowds, but not all areas are monitored the same",
-      "category": "Development",
-      "date": "2026-11-25",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/11/neelakurinji-tourism-brings-crowds-but-not-all-areas-are-monitored-the-same/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/25115758/IMG_8629-768x512.jpg",
-      "summary": "In August 2026, more than 4,000 people visited the Kurinji Garden at Chokramudi in Kerala’s Idukki district within five days of opening. Later reports put the total at nearly 8,000 within the first week. Visitors came from across Kerala and beyond to see the hills covered in blankets of a rare bluish-purple flower — Neelakurinji. […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "The wide-eyed “forest baby”",
-      "category": "Development",
-      "date": "2026-11-25",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/short-article/2026/11/the-wide-eyed-forest-baby/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/25140514/slender-loris-768x512.jpg",
-      "summary": "Species File: Exploring India’s biodiversity, one species at a time. Known as kaadu papa meaning “forest baby” in Kannada and thevangu in Tamil, the slender loris is a small primate that most people never see. It hides in the canopy by day and hunts by night, using its large saucer-like eyes to look for ants, […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
       ],
       "isSample": false,
       "isFeatured": false,
