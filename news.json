@@ -1,7 +1,169 @@
 {
-  "updatedAt": "2026-12-05T01:59:30.907912+00:00",
+  "updatedAt": "2026-12-05T11:00:28.681541+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Uttar Pradesh Energy Expo 2026 inaugurated in Varanasi to boost clean energy investment and growth",
+      "category": "Markets",
+      "date": "2026-12-05",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/uttar-pradesh-energy-expo-2026-inaugurated-in-varanasi-to-boost-clean-energy-investment-and-growth/136472049",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136471928.cms?mod=367796",
+      "summary": "The expo aims to bring together govt representatives, industry leaders, financial institutions, policymakers and renewable energy experts to explore investment and business opportunities in the clean energy sector.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "National PSU Residential Summit 2026: Charting the future of AI-ready public enterprises",
+      "category": "Development",
+      "date": "2026-12-05",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/national-psu-residential-summit-2026-charting-the-future-of-ai-ready-public-enterprises/136469246",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136469257.cms?mod=18343486",
+      "summary": "The National PSU Residential Summit in Kochi will explore AI adoption, digital sovereignty, cyber resilience, infrastructure modernisation and workforce transformation to build future-ready public enterprises.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Affordable housing, rising capital costs and the need for structural reforms in real estate",
+      "category": "Development",
+      "date": "2026-12-05",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/affordable-housing-rising-capital-costs-and-the-need-for-structural-reforms-in-real-estate/136473460",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136473530.cms?mod=1529402",
+      "summary": "Ravi Reddy discusses NAREDCO NextGen’s policy advocacy, alternatives to blanket construction bans, affordable housing challenges, rising capital costs, technology adoption and sustainable development.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Delhi govt to offer voluntary opt-out option for DJB water subsidy scheme",
+      "category": "Development",
+      "date": "2026-12-05",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/delhi-govt-to-offer-voluntary-opt-out-option-for-djb-water-subsidy-scheme/136472929",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136472950.cms?mod=72444",
+      "summary": "The Delhi Jal Board is set to introduce an option for consumers to voluntarily withdraw from the water subsidy scheme, encouraging responsible water consumption during resource limitations.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India moving from assembly-led manufacturing to indigenous innovation: MoS Jitendra Singh",
+      "category": "Markets",
+      "date": "2026-12-05",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-moving-from-assembly-led-manufacturing-to-indigenous-innovation-mos-jitendra-singh/136473287",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136473228.cms?mod=2260261",
+      "summary": "The minister urged greater private-sector investment in R&D and indigenous technologies, highlighting the ₹1 lakh crore RDI Fund and opportunities in emerging sectors.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Grid Tie Inverter Manufacturing in India: Market, ₹78,000 Subsidy, How It Works & the Best Grid Tie Inverters (2026 Guide)",
+      "category": "Innovation",
+      "date": "2026-12-05",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/05/grid-tie-inverter-manufacturing-in-india-market-%e2%82%b978000-subsidy-how-it-works-the-best-grid-tie-inverters-2026-guide/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Eastman-Grid-Tie-Inverter.jpeg?fit=2240%2C1260&quality=89&ssl=1",
+      "summary": "Grid-tie inverters convert solar power into grid-synchronised electricity, exporting surplus energy through net metering without batteries. India’s market is expanding rapidly, supported by PM Surya Ghar subsidies of up to ₹78,000. Eastman offers Indian-made 3–110 kW inverters with high efficiency, surge protection, monitoring via Indian servers and a 10-year warranty. The post Grid Tie Inverter Manufacturing in India: Market, ₹78,000 Subsidy, How It Works & the Best Grid Tie Inverters (2026 Gui",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Assam CM inaugurates 10,000 litres per day milk processing unit in Bajali",
       "category": "Development",
