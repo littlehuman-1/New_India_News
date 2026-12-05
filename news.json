@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-05T11:00:28.681541+00:00",
+  "updatedAt": "2026-12-05T19:27:55.207278+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
+      "category": "Markets",
+      "date": "2026-12-05",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/136478761",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136478800.cms?mod=76916",
+      "summary": "Bank of Baroda Economics Research expects the RBI to raise the repo rate by another 25-50 basis points in two hikes, taking it to 6.25-6.5%, amid rising inflation risks from El Nino conditions, geopolitical uncertainty and volatile commodity prices. The forecast follows the RBI’s recent 50-basis-point hike to 6%.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Uttar Pradesh Energy Expo 2026 inaugurated in Varanasi to boost clean energy investment and growth",
       "category": "Markets",
