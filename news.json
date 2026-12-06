@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-06T01:53:11.538383+00:00",
+  "updatedAt": "2026-12-06T10:39:33.149923+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Do not see inflation as a worry, Govt, RBI working to address it: FM Nirmala Sitharaman",
+      "category": "Markets",
+      "date": "2026-12-06",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/do-not-see-inflation-as-a-worry-govt-rbi-working-to-address-it-fm-nirmala-sitharaman/136494033",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136494370.cms?mod=3974564",
+      "summary": "\"Inflation has to be addressed -- there is no doubt about it... We will be addressing this from our side and the RBI from its own side. So I don't see it as a worry, but we will have to work on it,\" Finance Minister Nirmala Sitharaman told reporters.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "CBIC digitises customs warehousing from January 1, sets stage for major trade facilitation reform",
+      "category": "Innovation",
+      "date": "2026-12-06",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/cbic-digitises-customs-warehousing-from-january-1-sets-stage-for-major-trade-facilitation-reform/136492234",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136492245.cms?mod=2219274",
+      "summary": "Effective January 1, 2027, CBIC’s new customs warehousing regulations mandate electronic cargo tracking, digital inventory management and electronic reporting to strengthen oversight and trade efficiency.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
       "category": "Markets",
