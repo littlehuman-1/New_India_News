@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:39:33.149923+00:00",
+  "updatedAt": "2026-12-06T19:27:19.364036+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -45,6 +45,33 @@
       "tags": [
         "innovation",
         "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Will soon finalise good, first tranche of India-US bilateral trade pact: Goyal",
+      "category": "Markets",
+      "date": "2026-12-06",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-goyal/136499965",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136500094.cms?mod=94884",
+      "summary": "The discussions are going on continuously, Commerce and Industry Minister Piyush Goyal told reporters.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
       ],
       "isSample": false,
       "isFeatured": false,
