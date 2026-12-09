@@ -1,7 +1,304 @@
 {
-  "updatedAt": "2026-12-09T00:55:00.820218+00:00",
+  "updatedAt": "2026-12-09T13:01:01.787693+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "India seeks Canada investment pledge in return for market access in trade deal",
+      "category": "Markets",
+      "date": "2026-12-09",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal/136588301",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136588503.cms?mod=86792",
+      "summary": "India is negotiating a Comprehensive Economic Partnership Agreement with Canada, aiming for significant investment and market access. Prime Minister Narendra Modi's upcoming visit may facilitate this long-term investment commitment exceeding $100 billion.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India's cropped area, irrigation and women's land ownership rise in latest agriculture census: Govt",
+      "category": "Markets",
+      "date": "2026-12-09",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-cropped-area-irrigation-and-womens-land-ownership-rise-in-latest-agriculture-census-govt/136585677",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136585766.cms?mod=135878",
+      "summary": "India witnessed a 2.64 percent growth in cultivated land, totaling 161.99 million hectares from 2015-16 to 2021-22. The share of irrigated farmland has surged to 62.76 percent, enhancing agricultural sustainability.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "ADB raises India's FY27 growth forecast to 7.1% on strong domestic demand, exports",
+      "category": "Markets",
+      "date": "2026-12-09",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/adb-raises-indias-fy27-growth-forecast-to-7-1-on-strong-domestic-demand-exports/136586364",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136586412.cms?mod=285090",
+      "summary": "The Manila-based multilateral lender kept its growth projection for FY28 (April 2027 to March 2028 fiscal) unchanged at 7.1 per cent, according to its December 2026 edition of the Asian Development Outlook.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India strengthens digital signature security, prepares for transition to post-quantum cryptography",
+      "category": "Innovation",
+      "date": "2026-12-09",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/india-strengthens-digital-signature-security-prepares-for-transition-to-post-quantum-cryptography/136586556",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136586600.cms?mod=1741564",
+      "summary": "The CCA has mandated stronger cryptographic keys, infrastructure upgrades and one-year validity for fresh digital signature certificates, paving the way for India’s transition to post-quantum cryptography.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Beyond borders: Why India’s digital trade ambitions require international legal cooperation",
+      "category": "Development",
+      "date": "2026-12-09",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/beyond-borders-why-indias-digital-trade-ambitions-require-international-legal-cooperation/136581485",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136581546.cms?mod=1833553",
+      "summary": "India’s digital trade ambitions depend on cross-border legal recognition and technological interoperability, offering the next UN Secretary-General an opportunity to advance international cooperation.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Bengaluru North steps up road development, maps 2,500 km network using AI",
+      "category": "Development",
+      "date": "2026-12-09",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/bengaluru-north-steps-up-road-development-maps-2500-km-network-using-ai/136582736",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136582818.cms?mod=642884",
+      "summary": "BNCC's AI-led survey identifies around 13,000 potholes, over 100 km of dug-up roads and 100 km of undeveloped stretches",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India, Canada mega trade deal will be much more than reducing tariffs: Expert",
+      "category": "Markets",
+      "date": "2026-12-09",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/136580835",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136581020.cms?mod=4226605",
+      "summary": "India and Canada are set to announce a significant trade agreement following Prime Minister Modi's visit this week.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "The dolphin that sees with sound",
+      "category": "Development",
+      "date": "2026-12-09",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/short-article/2026/12/the-dolphin-that-sees-with-sound/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/08221255/dolphin-768x512.jpg",
+      "summary": "Ganges river dolphins may synchronise their activity with tides and lunar cycles. A month-long study in West Bengal’s Rupnarayan river recorded Ganges river dolphin underwater. While dolphin detections peaked at dawn and dusk, tidal height showed a stronger relationship than the time and lunar cycle. The Ganges river dolphin (Platanista gangetica) is a freshwater dolphin […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Why seasonal fires continue in India’s first eco-sensitive zone",
+      "category": "Development",
+      "date": "2026-12-09",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/why-seasonal-fires-continue-in-indias-first-eco-sensitive-zone/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/09021957/Screenshot-2026-12-08-at-2.41.53-PM-scaled-e1796764606889-768x512.png",
+      "summary": "Every dry season, fires sweep across the hills surrounding Panchgani and Mahabaleshwar in Maharashtra’s Satara district. Locally called vanva, these fires are often set to clear dry vegetation, allow fresh grass for grazing and help villagers spot wildlife easily. While the practice is rooted in generations of local land use, its ecological consequences are raising […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "ENGIE Enters Brazil’s Battery Storage Market With 370 MW Projects",
+      "category": "Innovation",
+      "date": "2026-12-09",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/09/engie-enters-brazils-battery-storage-market-with-370-mw-projects/",
+      "imageUrl": "",
+      "summary": "Representational image. Credit: Canva \" /> ENGIE will develop two battery storage projects in Bahia, Brazil, totaling nearly 370 MW and 1,450 MWh. Awarded 300 MW will receive 15-year contracts, with operations expected in August 2028. Connected to the national grid, the systems will enhance reliability by storing surplus renewable energy and releasing it during periods of higher demand. The post ENGIE Enters Brazil’s Battery Storage Market With 370 MW Projects appeared first on SolarQuarter .",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Indian Green Energy Stocks Trade Mixed As Battery Sector Outperforms Solar Stocks (09 December 2026)",
+      "category": "Innovation",
+      "date": "2026-12-09",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/09/indian-green-energy-stocks-trade-mixed-as-battery-sector-outperforms-solar-stocks-09-december-2026/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/indian-battery-and-solar-stocks-trading-mixed-6b194900aa5d9.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "Indian green energy stocks ended mixed on December 9, 2026, despite the SENSEX gaining 0.1%. Battery makers led, with Exide Industries, Kabra Extrusion, and Amara Raja Energy & Mobility advancing. IEX and IOC also rose modestly. Conversely, Borosil Renewables, Adani Green Energy, JSW Energy, GAIL, and Insolation Energy declined amid selling pressure. The post Indian Green Energy Stocks Trade Mixed As Battery Sector Outperforms Solar Stocks (09 December 2026) appeared first on SolarQuarter .",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Enterprises must reinvent themselves to drive innovation: Jayant Chaudhary",
       "category": "Markets",
