@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-09T13:01:01.787693+00:00",
+  "updatedAt": "2026-12-10T04:22:16.807745+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Eku Energy Secures NSW Approval For 130 MW Long-Duration Battery Storage Project",
+      "category": "Innovation",
+      "date": "2026-12-10",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/10/eku-energy-secures-nsw-approval-for-130-mw-long-duration-battery-storage-project/",
+      "imageUrl": "",
+      "summary": "Representational image. Credit: Canva \" /> Eku Energy’s Wongalea BESS near Armidale, NSW, was selected in Round 9 of the state’s long-duration storage tender. The project will provide 130 MW with over 10 hours of storage, potentially expanding to 300 MW. Expected online in 2029, it will support grid reliability, renewable integration, and coal retirement alongside Eku’s Griffith BESS. The post Eku Energy Secures NSW Approval For 130 MW Long-Duration Battery Storage Project appeared first on Sola",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "India seeks Canada investment pledge in return for market access in trade deal",
       "category": "Markets",
@@ -12,6 +39,33 @@
       "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal/136588301",
       "imageUrl": "https://etimg.etb2bimg.com/photo/136588503.cms?mod=86792",
       "summary": "India is negotiating a Comprehensive Economic Partnership Agreement with Canada, aiming for significant investment and market access. Prime Minister Narendra Modi's upcoming visit may facilitate this long-term investment commitment exceeding $100 billion.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Assam CM holds talks in Tokyo to strengthen ties with Japan, woo investors",
+      "category": "Markets",
+      "date": "2026-12-09",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/assam-cm-holds-talks-in-tokyo-to-strengthen-ties-with-japan-woo-investors/136598029",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136598080.cms?mod=276021",
+      "summary": "Assam Chief Minister Himanta Biswa Sarma had on Tuesday reached Tokyo on a four-day visit to Japan, as part of an Indian delegation led by Union Minister Ashwini Vaishnaw to attend a conference on the semiconductor industry.",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -1611,357 +1665,6 @@
       "tags": [
         "development",
         "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, US wrap up three-day talks on first phase of trade pact",
-      "category": "Markets",
-      "date": "2026-12-02",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/136379127",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136379084.cms?mod=2260594",
-      "summary": "The recent three-day negotiation session between India and the US on their bilateral trade agreement has concluded, highlighting key issues like the new tariffs introduced by the Trump administration. The discussions were led by Brendan Lynch and Darpan Jain, with the trade figures revealing a dip in India's surplus with the US.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "J&K CM inaugurates, lays foundation for 29 projects worth ₹138 crore in Rajouri",
-      "category": "Development",
-      "date": "2026-12-02",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/jk-cm-inaugurates-lays-foundation-for-29-projects-worth-138-crore-in-rajouri/136380188",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136380489.cms?mod=395887",
-      "summary": "During the visit, Jammu and Kashmir Chief Minister Omar Abdullah virtually inaugurated 19 development projects worth ₹78.44 crore and laid the foundations for 10 projects involving an estimated investment of ₹59.24 crore, taking the cumulative value of the projects to ₹137.68 crore, an official spokesman said.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India turning the page in its manufacturing journey: Shaktikanta Das",
-      "category": "Markets",
-      "date": "2026-12-02",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-turning-the-page-in-its-manufacturing-journey-shaktikanta-das/136373080",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136362900.cms?mod=71360",
-      "summary": "India is experiencing significant advancements in its manufacturing sector, with policy reforms enhancing growth and productivity. The government is encouraging the corporate sector to prioritize female workforce participation and leverage artificial intelligence.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, Philippines explore joint research, co-production of defence equipment at 6th JDCC meeting",
-      "category": "Innovation",
-      "date": "2026-12-02",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/india-philippines-explore-joint-research-co-production-of-defence-equipment-at-6th-jdcc-meeting/136372957",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136367269.cms?mod=386372",
-      "summary": "India and the Philippines explored opportunities to enhance joint research and co-production of defence equipment during a meeting. The meeting involved discussions on strengthening supply chains and fostering partnerships in the private sector.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Haryana secures MoUs worth ₹21,773 crore during CM's UK visit",
-      "category": "Markets",
-      "date": "2026-12-02",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/haryana-secures-mous-worth-21773-crore-during-cms-uk-visit/136378736",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136378915.cms?mod=891690",
-      "summary": "Haryana Chief Minister Nayab Singh Saini said the meaningful deliberations held with global industry representatives, investors, academicians and various institutions during the UK visit have opened new avenues for investment in Haryana.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Our plan is to build a 230 ship Navy with around 500 aircraft: Navy Chief",
-      "category": "Innovation",
-      "date": "2026-12-02",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/our-plan-is-to-build-a-230-ship-navy-with-around-500-aircraft-navy-chief/136373000",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136364933.cms?mod=100646",
-      "summary": "The Indian Navy aims to enhance its capabilities by expanding to 230 warships and over 500 aircraft. Navy Chief Admiral Krishna Swaminathan emphasized the need for continual review of long-term plans.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Gujarat govt raises drought aid for farmers in four districts to ₹11,000 per hectare",
-      "category": "Development",
-      "date": "2026-12-02",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/gujarat-govt-raises-drought-aid-for-farmers-in-four-districts-to-11000-per-hectare/136380208",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136380780.cms?mod=587218",
-      "summary": "The enhanced assistance will benefit farmers in Devbhumi Dwarka, Jamnagar, Porbandar and Kutch districts, which were declared drought-affected in October following a rainfall deficit.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Investment in judicial infrastructure is investment in speed, quality of justice delivery: CJI Surya Kant",
-      "category": "Development",
-      "date": "2026-12-02",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/investment-in-judicial-infrastructure-is-investment-in-speed-quality-of-justice-delivery-cji-surya-kant/136380298",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136381880.cms?mod=508958",
-      "summary": "Chief Justice of India Surya Kant also said access to justice does not begin when a case is called out for the hearing rather it starts at the building where the matter is pursued.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "The big cat with a mighty roar",
-      "category": "Development",
-      "date": "2026-12-02",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/short-article/2026/12/the-big-cat-with-a-mighty-roar/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/02140402/lion-768x512.jpg",
-      "summary": "Species File: Exploring India’s biodiversity, one species at a time. Asiatic lions in Gujarat are increasingly occupying new landscapes. A Gujarat Forest Department census found that many lions now live outside their core Gir landscape with their population growing from 674 individuals to 891 between 2020 and 2025. A 2024 study by Wildlife Institute of […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "A quiet warning in the teak forest [Commentary]",
-      "category": "Development",
-      "date": "2026-12-02",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/a-quiet-warning-in-the-teak-forest-commentary/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/02004103/5-scaled-e1796152381552-768x512.jpg",
-      "summary": "In May 2026, I walked through the teak forests of Tanda Beat of Gawasen Range in Madhya Pradesh’s Betul district. A few tall trees stood bare in the summer heat. Around them, other teak trees were still green. The dead trees had not fallen. They remained upright, their branches empty against the sky. What made […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Oman Targets 20.7 GW Renewable Energy Pipeline With 1,800 MW Wind Project By 2032",
-      "category": "Innovation",
-      "date": "2026-12-02",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/02/oman-targets-20-7-gw-renewable-energy-pipeline-with-1800-mw-wind-project-by-2032/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/10/renewable-1989416_640.jpg?fit=640%2C426&quality=89&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> Oman plans to expand renewable capacity from 1,550 MW in 2025 to nearly 20.7 GW by 2032, led by a 1,800 MW wind project and major solar developments. Hybrid projects with battery storage, plus planned utility-scale batteries and pumped hydro, will support grid stability. Renewables are targeted to supply 39% of electricity by 2032. The post Oman Targets 20.7 GW Renewable Energy Pipeline With 1,800 MW Wind Project By 2032 appeared first on SolarQuarter .",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India’s Solar Capacity Reaches 175 GW, Contributing 31% To Total Installed Power Capacity",
-      "category": "Innovation",
-      "date": "2026-12-02",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/02/indias-solar-capacity-reaches-175-gw-contributing-31-to-total-installed-power-capacity/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/27-1.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> India is rapidly expanding solar energy through rooftop adoption, government subsidies and initiatives such as PM Surya Ghar and PM-KUSUM. Solar capacity grew from about 10 GW in 2016 to over 175 GW by 2026, representing 31% of total installed capacity and 58% of renewable capacity. In November 2026, solar generated 53% of renewable electricity. The post India’s Solar Capacity Reaches 175 GW, Contributing 31% To Total Installed Power Capacity appeared f",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026)",
-      "category": "Innovation",
-      "date": "2026-12-02",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/02/indian-green-energy-stocks-trade-lower-as-sensex-drops-1-sectoral-selling-pressure-intensifies-02-december-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/indian-green-energy-stock-market-exchange-6b1002b036a94.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "Indian green energy stocks mostly declined on December 2, 2026, as broader market weakness pressured renewable energy, battery, and infrastructure shares. Borosil Renewables and Kabra Extrusion gained strongly, while Adani Green Energy edged higher. JSW Energy, Reliance Industries, Exide Industries, IOC, GAIL, and others recorded losses, leaving the sector broadly weaker. The post Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026)",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
       ],
       "isSample": false,
       "isFeatured": false,
