@@ -1,7 +1,331 @@
 {
-  "updatedAt": "2026-12-10T19:58:41.646628+00:00",
+  "updatedAt": "2026-12-11T10:29:14.761059+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "US-India Energy Security Partnership launched",
+      "category": "Markets",
+      "date": "2026-12-11",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/us-india-energy-security-partnership-launched/136642494",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136642594.cms?mod=66238",
+      "summary": "The US-India Energy Security Partnership has been launched to facilitate energy trade and attract investments. US envoy Sergio Gor stated this initiative will bring American innovation to India's energy sector.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "NIC’s 50-year journey and the road ahead: From digital transformation to AI and technology sovereignty",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/nics-50-year-journey-and-the-road-ahead-from-digital-transformation-to-ai-and-technology-sovereignty/136640948",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136640980.cms?mod=2274766",
+      "summary": "As NIC completes 50 years, its roadmap for the future focuses on artificial intelligence, technology sovereignty, cybersecurity and data protection, shaping the next phase of India’s digital governance.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Karnataka assures support to Canadian firms for investment, expansion: Minister",
+      "category": "Markets",
+      "date": "2026-12-11",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/karnataka-assures-support-to-canadian-firms-for-investment-expansion-minister/136642677",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136642765.cms?mod=55012",
+      "summary": "The Karnataka government is making strides to attract Canadian firms for investment across multiple sectors. M B Patil met with Ryan A Ward to discuss enhancing bilateral economic ties.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India, Czech Republic elevate ties to strategic partnership, set 5-year goal to triple bilateral trade",
+      "category": "Markets",
+      "date": "2026-12-11",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-czech-republic-elevate-ties-to-strategic-partnership-set-5-year-goal-to-triple-bilateral-trade/136642670",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136642876.cms?mod=85180",
+      "summary": "Prime Ministers Narendra Modi and Andrej Babis announce a strategic partnership and set a target to triple annual bilateral trade, currently over $4 billion, within five years.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Myristica swamps reveal freshwater biodiversity",
+      "category": "Development",
+      "date": "2026-12-11",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/myristica-swamps-reveal-freshwater-biodiversity/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/11135634/20897858710_a2653f73c0_o-scaled-e1796977987430-768x512.jpg",
+      "summary": "In recent years, Myristica swamps — tree-covered wetlands found in pockets within the Western Ghats — have attracted considerable scientific interest, with researchers documenting their unique biodiversity. A new study by researchers at St. Stephen’s College in Pathanapuram, Keralam, has recorded 124 benthic (bottom-dwelling) macroinvertebrate groups during a survey of the aquatic habitats in Myristica […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Irrigation can carry arsenic into rice, yet fixes stop at the tap [Commentary]",
+      "category": "Development",
+      "date": "2026-12-11",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/irrigation-can-carry-arsenic-into-rice-yet-fixes-stop-at-the-tap-commentary/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/11114140/AP18032476056268-768x512.jpg",
+      "summary": "In December 2024, the Union government made an important admission before the National Green Tribunal (NGT) saying that irrigation with arsenic-contaminated groundwater is the main way arsenic enters farm soil and food. It also said that rice from affected districts carries arsenic to people who live far from any contaminated well. In 2025, the NGT […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India’s Solar Capacity Reaches 180 GW With Nearly 45 GW Added In 2026",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/indias-solar-capacity-reaches-180-gw-with-nearly-45-gw-added-in-2026/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/10/renewable-1989416_640.jpg?fit=640%2C426&quality=89&ssl=1",
+      "summary": "Representational image. Credit: Canva \" /> India’s solar capacity reached approximately 180.537 GW by November 2026 after nearly 45 GW of additions during the year, representing 35.9% year-on-year growth. Rooftop and ground-mounted projects drove expansion, supported by growing domestic module and cell manufacturing. However, procurement constraints, policy deadlines, transmission delays, financing, land acquisition and storage availability remain key challenges. The post India’s Solar Capacity ",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Octopus Energy Acquires Majority Stake In Flock Energy To Launch India’s Largest Consumer-Led Virtual Power Plant",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/octopus-energy-acquires-majority-stake-in-flock-energy-to-launch-indias-largest-consumer-led-virtual-power-plant/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/consumer-led-virtual-power-plant-with-connected-homes-6b1bab061f2f4.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "A colourful infographic illustrates a consumer-led virtual power plant centred on a circular COMMUNITY VPP PLATFORM. Arrows connect homes, solar panels, batteries, smart appliances, electric vehicles and local businesses to the platform, with links to the wider electricity grid and the goal of grid reliability and revenue. The lower section highlights peak demand shaving and local generation and storage, while wind turbines, hills and blue-green community buildings create a clean-energy setting.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "OX2 Begins Construction Of 1,100 MWh Battery Energy Storage Projects In Finland",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/ox2-begins-construction-of-1100-mwh-battery-energy-storage-projects-in-finland/",
+      "imageUrl": "",
+      "summary": "OX2 will build Finland’s largest industrial-scale battery storage projects, totaling 275 MW/1,100 MWh, in Isojoki and Halsua alongside wind farms. Construction starts in 2027, with operations expected in 2029. Statkraft will optimize the facilities under a long-term agreement. The projects will enhance grid flexibility, share infrastructure, and expand OX2’s Finnish portfolio. The post OX2 Begins Construction Of 1,100 MWh Battery Energy Storage Projects In Finland appeared first on SolarQuarter ",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "DEWA Selects Masdar For 3,200 MW Solar And 1,600 MW BESS Project At Record-Low Tariff of 2.485 US Cents/kWh",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/dewa-selects-masdar-for-3200-mw-solar-and-1600-mw-bess-project-at-record-low-tariff-of-2-485-us-cents-kwh/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/large-dubai-solar-farm-with-bess-facility-6b1b9b14f092b.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "An aerial view shows vast rows of dark solar panels arranged across a sandy desert, alongside a large battery energy storage facility made up of white container units, substations and power infrastructure. Roads, transmission towers and service vehicles surround the site, while Dubai’s high-rise skyline and the Burj Khalifa appear on the horizon. A sign at the front identifies the development as the Dubai Solar BESS Project. \" /> DEWA selected Masdar as preferred bidder for the seventh phase of ",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "UPTik Directs 70% Of Lending Towards India’s Clean Energy And Sustainability Businesses",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/uptik-directs-70-of-lending-towards-indias-clean-energy-and-sustainability-businesses/",
+      "imageUrl": "",
+      "summary": "UpTik has allocated about 70% of its lending portfolio to India’s clean energy and sustainability sectors, financing businesses in renewable energy, electric mobility, waste management and related supply chains. Using invoice discounting and structured working-capital models, it connects investors with enterprises needing timely liquidity to support operations, growth and India’s energy transition. The post UPTik Directs 70% Of Lending Towards India’s Clean Energy And Sustainability Businesses a",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Terra Firma And Vector Logistics Expand Solar And Battery Storage Capacity To 4.6 MW In South Africa",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/terra-firma-and-vector-logistics-expand-solar-and-battery-storage-capacity-to-4-6-mw-in-south-africa/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/large-solar-farm-with-energy-storage-facility-6b1b8d9e2960a.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "Terra Firma and Vector Logistics are expanding solar and battery systems at cold-chain facilities in Cape Town and Durban, with completion expected in early 2027. The projects will raise Vector’s renewable capacity to 4.6 MW of solar and 4.1 MWh of storage, reduce grid dependence, generate 6.89 GWh annually, and avoid 7,200 tonnes of emissions. The post Terra Firma And Vector Logistics Expand Solar And Battery Storage Capacity To 4.6 MW In South Africa appeared first on SolarQuarter .",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "FTAs to open global markets for Indian MSMEs; boost competition, quality, says CEA Nageswaran",
       "category": "Markets",
@@ -192,7 +516,7 @@
       }
     },
     {
-      "title": "Union Minister G Kishan Reddy invites global investors to Rajasthan mining sector; highlights Centre's ₹34,000 cr national critical mineral mission",
+      "title": "G Kishan Reddy invites global investors to Rajasthan mining sector, highlights ₹34,000 crore critical minerals mission",
       "category": "Markets",
       "date": "2026-12-10",
       "source": "ET Government - Economy",
@@ -443,7 +767,7 @@
       "sourceUrl": "https://solarquarter.com/",
       "articleUrl": "https://solarquarter.com/2026/12/10/ntpc-invites-bids-for-2-4-mw-solar-pv-module-procurement-for-telangana-project/",
       "imageUrl": "",
-      "summary": "\", }\" /> NTPC has invited bids for 2,400 kW of 545 Wp solar PV modules for its Ramagundam station in Telangana. Bids close December 30, 2026, with delivery required within 90 days. The tender is reserved for Make in India Class 1 suppliers, requiring 50% local content, ₹5 lakh EMD, and 5% performance security. The post NTPC Invites Bids For 2.4 MW Solar PV Module Procurement For Telangana Project appeared first on SolarQuarter .",
+      "summary": "\" NTPC has invited bids for 2,400 kW of 545 Wp solar PV modules for its Ramagundam station in Telangana. Bids close December 30, 2026, with delivery required within 90 days. The tender is reserved for Make in India Class 1 suppliers, requiring 50% local content, ₹5 lakh EMD, and 5% performance security. The post NTPC Invites Bids For 2.4 MW Solar PV Module Procurement For Telangana Project appeared first on SolarQuarter .",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -1854,276 +2178,6 @@
       "tags": [
         "innovation",
         "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "ASEAN delegation visits West Bengal to explore trade, investment opportunities",
-      "category": "Markets",
-      "date": "2026-12-03",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/asean-delegation-visits-west-bengal-to-explore-trade-investment-opportunities/136423309",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136424029.cms?mod=223907",
-      "summary": "\"A cultural evening showcasing Bengal's rich artistic heritage was hosted by Chief Secretary Shri Manoj Kumar Agarwal, who also briefed the delegation on the policy priorities of the state and key sectors identified for partnerships,\" the MEA spokesperson posted.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India must leverage its diversity, talent and scale in global tech race: Jaishankar",
-      "category": "Innovation",
-      "date": "2026-12-03",
-      "source": "ET Government - Technology",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-jaishankar/136406284",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136406358.cms?mod=147178",
-      "summary": "External Affairs Minister S Jaishankar addressed the Global Technology Summit, emphasizing India's need to adapt to technological changes. He highlighted the importance of reliable supply chains and trusted partnerships in a dynamic global environment.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - technology"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Minister Samsudheen mulls law to regulate illegal tuition centres in Keralam",
-      "category": "Development",
-      "date": "2026-12-03",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/minister-samsudheen-mulls-law-to-regulate-illegal-tuition-centres-in-keralam/136403106",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136403170.cms?mod=160731",
-      "summary": "Keralam's General Education Minister N Samsudheen indicated that legislation to regulate tuition centres may be introduced soon. This response comes after complaints about institutions collecting fees without providing adequate services.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, South Africa sign USD 10 mn energy cooperation agreement",
-      "category": "Markets",
-      "date": "2026-12-03",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-south-africa-sign-usd-10-mn-energy-cooperation-agreement/136402883",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136402934.cms?mod=204728",
-      "summary": "NTPC Limited from India and Eskom Holdings from South Africa have signed a three-year cooperation agreement. This agreement, valued at approximately USD 10 million, aims to enhance power plant performance and reliability.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, US hold positive, forward-looking discussions on trade pact",
-      "category": "Markets",
-      "date": "2026-12-03",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-us-hold-positive-forward-looking-discussions-on-trade-pact/136405355",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136405523.cms?mod=454044",
-      "summary": "India and US officials held positive discussions on advancing the Bilateral Trade Agreement during a recent visit. The American delegation, led by Brendan Lynch, met with Indian officials from November 30 to December 2.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Rajesh Kumar Singh and Jagannath Nayak to steer India’s new defence R&D architecture",
-      "category": "Innovation",
-      "date": "2026-12-03",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/rajesh-kumar-singh-and-jagannath-nayak-to-steer-indias-new-defence-rd-architecture/136398806",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136398874.cms?mod=2103652",
-      "summary": "With Rajesh Kumar Singh overseeing the Department of Defence R&D and Jagannath Nayak heading DRDO, India’s new leadership structure seeks to separate policy oversight from scientific and technological execution.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India's envoy Kwatra meets US lawmakers, discusses bilateral ties",
-      "category": "Markets",
-      "date": "2026-12-03",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-envoy-kwatra-meets-us-lawmakers-discusses-bilateral-ties/136405644",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136405858.cms?mod=478019",
-      "summary": "Indian Ambassador Vinay Mohan Kwatra has been actively engaging with US lawmakers as the Democratic Party assumes control. Meetings included discussions on trade, technology partnerships, and energy security.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Tokhan Sahu calls for India-centric real estate development, affordable housing and clean technologies",
-      "category": "Development",
-      "date": "2026-12-03",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/tokhan-sahu-calls-for-india-centric-real-estate-development-affordable-housing-and-clean-technologies/136404058",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136404236.cms?mod=1203841",
-      "summary": "At the NAREDCO NextGen Leadership Conclave 2026, Union Minister Tokhan Sahu called for India-centric real estate development, affordable and rental housing, clean technologies and consumer protection.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Contiguous grasslands remain critical for lesser floricans in an increasingly fragmented habitat",
-      "category": "Development",
-      "date": "2026-12-03",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/contiguous-grasslands-remain-critical-for-lesser-floricans-in-an-increasingly-fragmented-habitat/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/03093727/lesser-florican-display-2-e1796271578989-768x512.jpg",
-      "summary": "The lesser florican, India’s smallest bustard and a critically endangered grassland specialist, has disappeared from much of the geographic area where it was found. Estimated to be a population of 3,530 birds in a 1999 survey, its numbers declined by approximately 80% to less than 500 individuals by 2018. The population drop was largely attributed […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Warming winters, erratic rainfall increase troubles for apricot farmers",
-      "category": "Development",
-      "date": "2026-12-03",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/warming-winters-erratic-rainfall-increase-troubles-for-apricot-farmers/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/03121726/Fresh-Apricots-damaged-due-to-incessant-rainfall-credits-Dawa-Dolma-jpeg-768x512.jpg",
-      "summary": "Padma Yangchan, 54, owns one kanal (~510 square metres) of apricot orchards in Sham Valley’s Nurla village, about 80 km away from Leh district headquarters in Ladakh. Sham Valley, often called Apricot Valley is a fertile, lower-altitude region situated in lower Ladakh, to the west of the capital city Leh along the Indus river. Here, […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
       ],
       "isSample": false,
       "isFeatured": false,
