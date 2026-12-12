@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-11T10:29:14.761059+00:00",
+  "updatedAt": "2026-12-12T04:24:35.748773+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "India is no longer the prize but the protagonist of the New Great Game: Gianni Vernetti",
+      "category": "Development",
+      "date": "2026-12-12",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/india-is-no-longer-the-prize-but-the-protagonist-of-the-new-great-game-gianni-vernetti/136671057",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136671089.cms?mod=1355401",
+      "summary": "Gianni Vernetti discusses India’s rise as a global power, its strategic partnership with Europe, defence cooperation with Italy, the future of IMEC and his proposal to expand the G7 to include India.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India, Israel conclude another round of talks for FTA",
+      "category": "Markets",
+      "date": "2026-12-11",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-israel-conclude-another-round-of-talks-for-fta/136655568",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136655550.cms?mod=253504",
+      "summary": "The issues that came up during the negotiations included trade in goods, trade in services, rules of origin, sanitary and phytosanitary measures, technical barriers to trade, customs procedures and trade facilitation, intellectual property rights, digital trade and technical cooperation, it said.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Goyal heads to Canada as two countries set to finalise CEPA negotiations",
+      "category": "Markets",
+      "date": "2026-12-11",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/goyal-heads-to-canada-as-two-countries-set-to-finalise-cepa-negotiations/136654798",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136654563.cms?mod=85208",
+      "summary": "Under CEPA, the two countries aim to strengthen economic ties by reducing and removing import/customs duties, promoting imports and exports, encouraging foreign investment, and making trade in goods and services easier.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India, Malaysia hold 11th Army-to-Army Staff Talks to deepen defence cooperation",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/india-malaysia-hold-11th-army-to-army-staff-talks-to-deepen-defence-cooperation/136654699",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136653599.cms?mod=215270",
+      "summary": "India and Malaysia concluded their 11th Army-to-Army Staff Talks in Jaipur, discussing deeper bilateral defence cooperation, joint training, and interoperability while showcasing indigenous Indian military equipment.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "US-India Energy Security Partnership launched",
       "category": "Markets",
@@ -93,6 +201,60 @@
       "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-czech-republic-elevate-ties-to-strategic-partnership-set-5-year-goal-to-triple-bilateral-trade/136642670",
       "imageUrl": "https://etimg.etb2bimg.com/photo/136642876.cms?mod=85180",
       "summary": "Prime Ministers Narendra Modi and Andrej Babis announce a strategic partnership and set a target to triple annual bilateral trade, currently over $4 billion, within five years.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Sancode Semi, Odisha government sign MoU for semiconductor packaging centre",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/sancode-semi-odisha-government-sign-mou-for-semiconductor-packaging-centre/136654838",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136649163.cms?mod=3213547",
+      "summary": "The facility will focus on chiplet integration, 2.5D and 3D packaging, with plans to train 3,000 engineers, create 500 jobs and support 50 startups over five years.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Generating employment opportunities is main objective of government: Gadkari",
+      "category": "Markets",
+      "date": "2026-12-11",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/generating-employment-opportunities-is-main-objective-of-government-gadkari/136650232",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136650342.cms?mod=60630",
+      "summary": "Union Minister Nitin Gadkari says capital investment and employment generation are essential to eradicating poverty and supporting economic growth.",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -282,6 +444,33 @@
       "articleUrl": "https://solarquarter.com/2026/12/11/uptik-directs-70-of-lending-towards-indias-clean-energy-and-sustainability-businesses/",
       "imageUrl": "",
       "summary": "UpTik has allocated about 70% of its lending portfolio to India’s clean energy and sustainability sectors, financing businesses in renewable energy, electric mobility, waste management and related supply chains. Using invoice discounting and structured working-capital models, it connects investors with enterprises needing timely liquidity to support operations, growth and India’s energy transition. The post UPTik Directs 70% Of Lending Towards India’s Clean Energy And Sustainability Businesses a",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Green Energy Stocks Trade Mixed Despite 1% Rise In Sensex As Renewable Shares Face Selling Pressure (11 December 2026)",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/green-energy-stocks-trade-mixed-despite-1-rise-in-sensex-as-renewable-shares-face-selling-pressure-11-december-2026/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/green-energy-stock-market-without-people-6b1bf2ee0d424.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "A bright modern office contains rows of computer monitors, with the central screen showing a rising Green Energy Index and green energy stock charts. Through the floor-to-ceiling windows, a city skyline, rooftop solar panels, and wind turbines are visible beneath a partly cloudy sky. The scene combines financial technology with renewable-energy infrastructure in a clean, contemporary setting. \" /> Indian green energy stocks showed mixed performance on December 11, 2026, despite the Sensex rising",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -1875,303 +2064,6 @@
       "articleUrl": "https://solarquarter.com/2026/12/05/grid-tie-inverter-manufacturing-in-india-market-%e2%82%b978000-subsidy-how-it-works-the-best-grid-tie-inverters-2026-guide/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Eastman-Grid-Tie-Inverter.jpeg?fit=2240%2C1260&quality=89&ssl=1",
       "summary": "Grid-tie inverters convert solar power into grid-synchronised electricity, exporting surplus energy through net metering without batteries. India’s market is expanding rapidly, supported by PM Surya Ghar subsidies of up to ₹78,000. Eastman offers Indian-made 3–110 kW inverters with high efficiency, surge protection, monitoring via Indian servers and a 10-year warranty. The post Grid Tie Inverter Manufacturing in India: Market, ₹78,000 Subsidy, How It Works & the Best Grid Tie Inverters (2026 Gui",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Assam CM inaugurates 10,000 litres per day milk processing unit in Bajali",
-      "category": "Development",
-      "date": "2026-12-04",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/assam-cm-inaugurates-10000-litres-per-day-milk-processing-unit-in-bajali/136461795",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136461911.cms?mod=147528",
-      "summary": "\"Our dairy farmers in Bajali and the Lower Assam region now don't have to travel to Guwahati to process their dairy. They will get it right next door, ensuring quality milk to consumers and reduced costs for farmers,\" Assam Chief Minister Himanta Biswa Sarma said.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "RBI allows limit-free corporate debt access for FPIs, NRIs, OCIs",
-      "category": "Markets",
-      "date": "2026-12-04",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/rbi-allows-limit-free-corporate-debt-access-for-fpis-nris-ocis/136444676",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136444765.cms?mod=78850",
-      "summary": "The Reserve Bank of India has introduced an investment framework aimed at simplifying corporate debt securities for foreign investors. This initiative allows NRIs and OCIs to invest freely in corporate debt and government securities.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, Australia call for decisive, concerted global efforts to combat terrorism comprehensively",
-      "category": "Innovation",
-      "date": "2026-12-04",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/india-australia-call-for-decisive-concerted-global-efforts-to-combat-terrorism-comprehensively/136452651",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136452811.cms?mod=482194",
-      "summary": "India and Australia recently condemned terrorism, urging decisive international efforts to combat the growing threat. They reiterated strong condemnation of specific terrorist attacks in Jammu and Kashmir, New Delhi, and Australia.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India’s GDP growth likely to slow to 6.9% in FY28; CAD may widen to 0.9% of GDP in FY27 on high energy prices: OECD",
-      "category": "Markets",
-      "date": "2026-12-04",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-gdp-growth-likely-to-slow-to-6-9-in-fy28-cad-may-widen-to-0-9-of-gdp-in-fy27-on-high-energy-prices-oecd/136452750",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136452597.cms?mod=147780",
-      "summary": "According to OECD’s December 2026 Economic Outlook report, India's inflation is projected to rise to 5.2 per cent in FY27 before easing to 4.8 per cent in FY28 and 4.1 per cent in FY29 as food and energy pressures recede.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Mumbai to be in 'rebuilding phase' till 2035, says CM Fadnavis; promises 'sustainable city'",
-      "category": "Development",
-      "date": "2026-12-04",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/mumbai-to-be-in-rebuilding-phase-till-2035-says-cm-fadnavis-promises-sustainable-city/136462243",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136462496.cms?mod=1451514",
-      "summary": "The government is focusing on both the redevelopment of the city and the creation of new infrastructure through new urban centres like 'Mumbai 3.0' and 'Mumbai 4.0', Maharashtra Chief Minister Devendra Fadnavis said.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "RBI raises FY27 inflation forecast to 5.3%, sees CPI above 6% in Q3, Q4 FY27",
-      "category": "Markets",
-      "date": "2026-12-04",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/rbi-raises-fy27-inflation-forecast-to-5-3-sees-cpi-above-6-in-q3-q4-fy27/136440904",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136440946.cms?mod=51716",
-      "summary": "The central bank has raised its full-year inflation estimate from 5.2% in October, with Q3 and Q4 projections revised upwards to 6.3% and 6.1%, respectively, amid broadening food and core price pressures.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1%, sees Q3 growth at 7.5%",
-      "category": "Markets",
-      "date": "2026-12-04",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/rbi-raises-fy27-gdp-growth-forecast-to-7-5-from-7-1-sees-q3-growth-at-7-5/136440809",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136440833.cms?mod=123342",
-      "summary": "The central bank has raised its full-year growth estimate by 40 bps from October, citing resilient private consumption, investment activity and robust manufacturing and services performance.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "RBI raises repo rate by 50 bps to 6%, retains calibrated tightening stance",
-      "category": "Markets",
-      "date": "2026-12-04",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance/136440581",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136440597.cms?mod=100874",
-      "summary": "The central bank flagged persistent inflation, geopolitical tensions and volatile global financial markets as key risks to the economic outlook.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Port plans cast a shadow over a century-old fishing ground",
-      "category": "Development",
-      "date": "2026-12-04",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/port-plans-cast-a-shadow-over-a-century-old-fishing-ground/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/03160929/IMG_2388-scaled-e1796294469711-768x512.jpg",
-      "summary": "Small-scale fishers at Dadanpatrabar in West Bengal’s Purba Medinipur district have begun another fishing season, this time under the shadow of a proposed deep-sea port. Many fear they may not have many seasons left at one of the state’s oldest fishing centres. In June, the state’s chief minister Suvendu Adhikari announced Dadanpatrabar as the new […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Tenaga Nasional And Google Explore Renewable Energy And AI Partnership In Malaysia",
-      "category": "Innovation",
-      "date": "2026-12-04",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/04/tenaga-nasional-and-google-explore-renewable-energy-and-ai-partnership-in-malaysia/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Google-AI.png?fit=1376%2C768&quality=80&ssl=1",
-      "summary": "Tenaga Nasional Berhad and Google will collaborate on renewable energy, AI and cybersecurity to support Malaysia’s clean energy transition and strengthen grid reliability. The partnership will explore renewable capacity under CRESS, round-the-clock power for potential data centres, and AI-driven grid monitoring. It aligns with Google’s major Malaysian investments and renewable energy requirements for data centres. The post Tenaga Nasional And Google Explore Renewable Energy And AI Partnership In",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "CleanMax And Saint-Gobain Expand Tamil Nadu Renewable Energy Partnership To 119 MW",
-      "category": "Innovation",
-      "date": "2026-12-04",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/04/cleanmax-and-saint-gobain-expand-tamil-nadu-renewable-energy-partnership-to-119-mw/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/16-2.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> CleanMax and Saint-Gobain India expanded their Tamil Nadu renewable energy partnership to approximately 119 MW, adding 34.65 MWp of solar and 13.2 MW of wind capacity. The hybrid projects will supply Saint-Gobain’s manufacturing operations under a long-term captive model, supporting its renewable electricity and net-zero goals while advancing CleanMax’s corporate clean energy growth. The post CleanMax And Saint-Gobain Expand Tamil Nadu Renewable Energy",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
