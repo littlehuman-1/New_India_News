@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-12T19:58:57.151487+00:00",
+  "updatedAt": "2026-12-13T08:49:20.835077+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "‘Historic milestone’: India, Canada seal mega trade pact, target $50 bn trade by 2030",
+      "category": "Markets",
+      "date": "2026-12-13",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/historic-milestone-india-canada-seal-mega-trade-pact-target-50-bn-trade-by-2030/136695021",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136694995.cms?mod=2385469",
+      "summary": "The Comprehensive Economic Partnership Agreement aims to raise bilateral trade to CAD 70 billion by 2030, while the two countries also agreed to expand cooperation in defence, energy, critical minerals, security and technology.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India-Canada CEPA to support India's $100 billion textile export ambition by 2030: CITI",
+      "category": "Markets",
+      "date": "2026-12-13",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-canada-cepa-to-support-indias-100-billion-textile-export-ambition-by-2030-citi/136694103",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136694070.cms?mod=276759",
+      "summary": "The industry body linked the pact to India’s $100 billion export ambition and market diversification by 2030, while urging support for small businesses facing regulatory and sustainability requirements.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India must win peace at sea every day: Admiral Krishna Swaminathan on India’s naval preparedness",
+      "category": "Innovation",
+      "date": "2026-12-13",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/india-must-win-peace-at-sea-every-day-admiral-krishna-swaminathan-on-indias-naval-preparedness/136693510",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136693526.cms?mod=1163327",
+      "summary": "Admiral Krishna Swaminathan outlines India’s maritime security challenges, operational readiness, emerging technologies, indigenous defence manufacturing and the Navy’s expanding international role.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Industry must own skilling to keep India globally competitive: Jayant Chaudhary",
       "category": "Markets",
@@ -57,15 +138,15 @@
       }
     },
     {
-      "title": "Industry leaders call for employment-led overhaul of India’s ITI ecosystem under PM-SETU",
+      "title": "Industry-led training key to bridging Rajasthan’s skill-employment gap: Rishav Mandal",
       "category": "Markets",
       "date": "2026-12-12",
       "source": "ET Government - Economy",
       "sourceShort": "ET ",
       "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/industry-leaders-call-for-employment-led-overhaul-of-indias-iti-ecosystem-under-pm-setu/136679934",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136680052.cms?mod=573932",
-      "summary": "At The Economic Times Skill Conclave 2026, industry leaders and experts highlighted the need to transform ITIs through deeper industry engagement, technology-led learning, apprenticeship expansion and structured international employment pathways.",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/industry-led-training-key-to-bridging-rajasthans-skill-employment-gap-rishav-mandal/136679713",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136679794.cms?mod=534027",
+      "summary": "Speaking at The Economic Times Skill Conclave 2026, Rishav Mandal, Commissioner, Skill, Employment & Entrepreneurship, Government of Rajasthan, and MD, RSLDC, highlighted the importance of employment-orientated training and practical competencies",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -84,21 +165,48 @@
       }
     },
     {
-      "title": "Industry-led training key to bridging Rajasthan’s skill-employment gap: Rishav Mandal",
+      "title": "Industry leaders call for employment-led overhaul of India’s ITI ecosystem under PM-SETU",
       "category": "Markets",
       "date": "2026-12-12",
       "source": "ET Government - Economy",
       "sourceShort": "ET ",
       "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/industry-led-training-key-to-bridging-rajasthans-skill-employment-gap-rishav-mandal/136679713",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136679794.cms?mod=534027",
-      "summary": "Speaking at The Economic Times Skill Conclave 2026, Rishav Mandal, Commissioner, Skill, Employment & Entrepreneurship, Government of Rajasthan, and MD, RSLDC, highlighted the importance of employment-orientated training and practical competencies",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/industry-leaders-call-for-employment-led-overhaul-of-indias-iti-ecosystem-under-pm-setu/136679934",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136695027.cms?mod=16070503",
+      "summary": "Industry leaders at the Economic Times Skill Conclave 2026 called for greater employer involvement in vocational training, courses aligned with industry demand and language support for candidates seeking jobs abroad.",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "AI literacy, human judgement key to preparing India’s future workforce, say experts at ET Skill Conclave 2026",
+      "category": "Innovation",
+      "date": "2026-12-12",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/ai-literacy-human-judgement-key-to-preparing-indias-future-workforce-say-experts-at-et-skill-conclave-2026/136680089",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136680230.cms?mod=555173",
+      "summary": "At the ET Skill Conclave 2026, held in Jodhpur, leaders from education, medical research, footwear design and hospitality called for stronger subject knowledge, sector-specific training and responsible use of AI.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -2043,195 +2151,6 @@
       "tags": [
         "markets",
         "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
-      "category": "Markets",
-      "date": "2026-12-05",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/136478761",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136478800.cms?mod=76916",
-      "summary": "Bank of Baroda Economics Research expects the RBI to raise the repo rate by another 25-50 basis points in two hikes, taking it to 6.25-6.5%, amid rising inflation risks from El Nino conditions, geopolitical uncertainty and volatile commodity prices. The forecast follows the RBI’s recent 50-basis-point hike to 6%.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Uttar Pradesh Energy Expo 2026 inaugurated in Varanasi to boost clean energy investment and growth",
-      "category": "Markets",
-      "date": "2026-12-05",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/uttar-pradesh-energy-expo-2026-inaugurated-in-varanasi-to-boost-clean-energy-investment-and-growth/136472049",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136471928.cms?mod=367796",
-      "summary": "The expo aims to bring together govt representatives, industry leaders, financial institutions, policymakers and renewable energy experts to explore investment and business opportunities in the clean energy sector.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "National PSU Residential Summit 2026: Charting the future of AI-ready public enterprises",
-      "category": "Development",
-      "date": "2026-12-05",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/national-psu-residential-summit-2026-charting-the-future-of-ai-ready-public-enterprises/136469246",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136469257.cms?mod=18343486",
-      "summary": "The National PSU Residential Summit in Kochi will explore AI adoption, digital sovereignty, cyber resilience, infrastructure modernisation and workforce transformation to build future-ready public enterprises.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Affordable housing, rising capital costs and the need for structural reforms in real estate",
-      "category": "Development",
-      "date": "2026-12-05",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/affordable-housing-rising-capital-costs-and-the-need-for-structural-reforms-in-real-estate/136473460",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136473530.cms?mod=1529402",
-      "summary": "Ravi Reddy discusses NAREDCO NextGen’s policy advocacy, alternatives to blanket construction bans, affordable housing challenges, rising capital costs, technology adoption and sustainable development.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Delhi govt to offer voluntary opt-out option for DJB water subsidy scheme",
-      "category": "Development",
-      "date": "2026-12-05",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/delhi-govt-to-offer-voluntary-opt-out-option-for-djb-water-subsidy-scheme/136472929",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136472950.cms?mod=72444",
-      "summary": "The Delhi Jal Board is set to introduce an option for consumers to voluntarily withdraw from the water subsidy scheme, encouraging responsible water consumption during resource limitations.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India moving from assembly-led manufacturing to indigenous innovation: MoS Jitendra Singh",
-      "category": "Markets",
-      "date": "2026-12-05",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-moving-from-assembly-led-manufacturing-to-indigenous-innovation-mos-jitendra-singh/136473287",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136473228.cms?mod=2260261",
-      "summary": "The minister urged greater private-sector investment in R&D and indigenous technologies, highlighting the ₹1 lakh crore RDI Fund and opportunities in emerging sectors.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Grid Tie Inverter Manufacturing in India: Market, ₹78,000 Subsidy, How It Works & the Best Grid Tie Inverters (2026 Guide)",
-      "category": "Innovation",
-      "date": "2026-12-05",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/05/grid-tie-inverter-manufacturing-in-india-market-%e2%82%b978000-subsidy-how-it-works-the-best-grid-tie-inverters-2026-guide/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Eastman-Grid-Tie-Inverter.jpeg?fit=2240%2C1260&quality=89&ssl=1",
-      "summary": "Grid-tie inverters convert solar power into grid-synchronised electricity, exporting surplus energy through net metering without batteries. India’s market is expanding rapidly, supported by PM Surya Ghar subsidies of up to ₹78,000. Eastman offers Indian-made 3–110 kW inverters with high efficiency, surge protection, monitoring via Indian servers and a 10-year warranty. The post Grid Tie Inverter Manufacturing in India: Market, ₹78,000 Subsidy, How It Works & the Best Grid Tie Inverters (2026 Gui",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
       ],
       "isSample": false,
       "isFeatured": false,
