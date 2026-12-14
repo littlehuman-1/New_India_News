@@ -1,7 +1,439 @@
 {
-  "updatedAt": "2026-12-14T01:11:45.552180+00:00",
+  "updatedAt": "2026-12-14T15:55:02.403131+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Cutting compliance time, costs vital for MSME competitiveness, investment: Bharat Khera",
+      "category": "Markets",
+      "date": "2026-12-14",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/cutting-compliance-time-costs-vital-for-msme-competitiveness-investment-bharat-khera/136727248",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136727404.cms?mod=50440",
+      "summary": "MSME Secretary Bharat Khera said simpler compliance and lower costs are vital to enterprise and national growth. He urged reforms to cut compliance time and make rules predictable, freeing businesses to invest, innovate, create jobs and expand.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion",
+      "category": "Markets",
+      "date": "2026-12-14",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-exports-rise-10-2-in-november-trade-deficit-widens-to-33-54-billion/136727319",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136727115.cms?mod=200070",
+      "summary": "India's total exports of goods and services rose 10.22 per cent in November, while imports increased 41.54 per cent. The faster import growth widened the overall trade deficit to $33.54 billion, compared with $7.74 billion a year earlier.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Defence Minister inaugurates ₹500 crore military drone hub at IIT Kanpur",
+      "category": "Innovation",
+      "date": "2026-12-14",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/defence-minister-inaugurates-500-crore-military-drone-hub-at-iit-kanpur/136727210",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136726435.cms?mod=908174",
+      "summary": "The National Military Drone Technology Hub will bring together the armed forces, DRDO, industry, startups and academia to develop indigenous drone and counter-drone technologies and establish common standards for military drones.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Himachal Pradesh to achieve financial self-reliance in 2027-28: CM Sukhu",
+      "category": "Markets",
+      "date": "2026-12-14",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/himachal-pradesh-to-achieve-financial-self-reliance-in-2027-28-cm-sukhu/136723281",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136723500.cms?mod=73208",
+      "summary": "Ahead of the state government's four-that his government had focused on bringing about what he described as 'Vyavastha Parivartan' (systemic transformation), alongside reforms in governance, public services and the rural economy.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India's wholesale inflation moderates to 11.92% in November 2026",
+      "category": "Markets",
+      "date": "2026-12-14",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-wholesale-inflation-moderates-to-11-92-in-november-2026/136721755",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136721858.cms?mod=185722",
+      "summary": "All India Wholesale Price Index (WPI) inflation moderated from 12.29 per cent in October 2026 to 11.92 per cent on a year-on-year (YoY) basis in November 2026, according to data released by the Ministry of Commerce and Industry.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India allows unrestricted duty-free raw sugar imports until July 2027",
+      "category": "Markets",
+      "date": "2026-12-14",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-allows-unrestricted-duty-free-raw-sugar-imports-until-july-2027/136721981",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136722062.cms?mod=4931277",
+      "summary": "India has allowed unrestricted duty-free imports of raw sugar by processors until July 31 next year, a government order showed on Saturday, a move to boost local supplies and cool prices in the world's biggest consumer of the",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Andhra Pradesh CM launches 'Swayam AP' signature stores to market DWCRA women's products",
+      "category": "Markets",
+      "date": "2026-12-14",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/andhra-pradesh-cm-launches-swayam-ap-signature-stores-to-market-dwcra-womens-products/136724883",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136725023.cms?mod=88590",
+      "summary": "Chief Minister N Chandrababu Naidu inaugurated a Swayam AP store at Vijayawada’s Bapu Museum on Monday. The outlet featured products made by DWCRA women, connecting their work with customers through retail sales.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Beyond defence and commerce: Gastronomy as an instrument of soft power in India–France relations",
+      "category": "Markets",
+      "date": "2026-12-14",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/beyond-defence-and-commerce-gastronomy-as-an-instrument-of-soft-power-in-indiafrance-relations/136723043",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136723151.cms?mod=115441",
+      "summary": "India’s evolving consumer aspirations offer new opportunities for French entrepreneurs, while gastronomy and cultural exchanges can deepen bilateral relations beyond defence, trade and strategic cooperation.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "UIDAI mandates post-quantum security upgrade for Aadhaar authentication, sets January 15 deadline",
+      "category": "Innovation",
+      "date": "2026-12-14",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/uidai-mandates-post-quantum-security-upgrade-for-aadhaar-authentication-sets-january-15-deadline/136713622",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136713644.cms?mod=208938",
+      "summary": "UIDAI has directed Aadhaar authentication agencies to adopt post-quantum cryptographic protocols by January 15, 2027, marking a significant step towards securing India’s critical digital infrastructure.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Rajasthan steps up focus on battery storage, grid infrastructure to boost renewables",
+      "category": "Development",
+      "date": "2026-12-14",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/rajasthan-steps-up-focus-on-battery-storage-grid-infrastructure-to-boost-renewables/136729440",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136730961.cms?mod=8399691",
+      "summary": "State targets 125 GW of clean energy by 2030 and plans 6,000 MW of battery storage capacity as transmission constraints and renewable energy curtailment pose challenges to expansion.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India-Canada trade pact to open avenues in nuclear energy, critical tech; boost energy security: CII",
+      "category": "Markets",
+      "date": "2026-12-14",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-canada-trade-pact-to-open-avenues-in-nuclear-energy-critical-tech-boost-energy-security-cii/136731291",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136731465.cms?mod=2674088",
+      "summary": "India and Canada concluded CEPA negotiations, with signing and implementation expected in 2027. The pact aims to raise bilateral trade from $17.5 billion to $50 billion by 2030.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Rajasthan banks on storage, policy incentives to accelerate renewable energy growth",
+      "category": "Development",
+      "date": "2026-12-14",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/rajasthan-banks-on-storage-policy-incentives-to-accelerate-renewable-energy-growth/136729116",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136729178.cms?mod=7331525",
+      "summary": "State targets 10 GW of energy storage by 2030 as it rolls out incentives for developers and addresses transmission bottlenecks, land conversion hurdles and discom debt.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Coastal aquifers face seawater intrusion risk",
+      "category": "Development",
+      "date": "2026-12-14",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/coastal-aquifers-face-seawater-intrusion-risk/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/14163956/AP23293679757861-768x512.jpg",
+      "summary": "Despite the municipal water supply and four yielding borewells in the society, the Challengers Cooperative Housing Society spends hundreds of thousands of rupees on water tankers to meet the society’s water reqiurements. “During the shortfall of water, we depend on water tankers. In the first half of November this year, we ordered 184 water tankers. […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Rising temperatures and erratic rainfall put India’s tea industry under pressure",
+      "category": "Development",
+      "date": "2026-12-14",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/rising-temperatures-and-erratic-rainfall-put-indias-tea-industry-under-pressure/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/14073930/Tea_Garden_nearby_the_park-768x512.jpg",
+      "summary": "A study over three decades has found that rising temperatures and uneven rainfall patterns are shifting the ideal conditions for tea cultivation across four major Indian tea-growing regions posing an immediate threat to the industry and associated livelihoods. Tea growers are not able to rely on the monsoon alone as they once did and the strength […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "BHP And Banjima Sign MoU To Explore Clean Energy Projects In Western Australia",
+      "category": "Innovation",
+      "date": "2026-12-14",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/14/bhp-and-banjima-sign-mou-to-explore-clean-energy-projects-in-western-australia/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/11-2.png?fit=1200%2C675&quality=80&ssl=1",
+      "summary": "Representational image. Credit: Canva \" /> BHP and Banjima Pty Ltd signed an MoU to explore renewable energy projects on Banjima Country in Western Australia’s Pilbara. The partnership aims to support BHP’s electrification and emissions reduction goals while creating lasting economic benefits and participation for the Banjima people. Future projects remain subject to assessment, negotiation and separate agreements. The post BHP And Banjima Sign MoU To Explore Clean Energy Projects In Western Aus",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Meghmani Group Signs 50 MW Renewable Energy PPA With GUVNL",
+      "category": "Innovation",
+      "date": "2026-12-14",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/14/meghmani-group-signs-50-mw-renewable-energy-ppa-with-guvnl/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/meghana.png?fit=1344%2C756&quality=80&ssl=1",
+      "summary": "Meghmani Group has signed a 50 MW Power Purchase Agreement with GUVNL, advancing its renewable energy expansion. The company targets a renewable portfolio of up to 10 GW by 2032, spanning solar, wind, hybrid projects, and battery storage. The agreement supports Gujarat’s clean power needs and aligns with India’s 2030 capacity and 2070 Net Zero goals. The post Meghmani Group Signs 50 MW Renewable Energy PPA With GUVNL appeared first on SolarQuarter .",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Industry must take a lead role in running ITIs under PM-SETU: Sandeep Verma",
       "category": "Markets",
@@ -624,33 +1056,6 @@
       }
     },
     {
-      "title": "India’s Solar Capacity Reaches 180 GW With Nearly 45 GW Added In 2026",
-      "category": "Innovation",
-      "date": "2026-12-11",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/11/indias-solar-capacity-reaches-180-gw-with-nearly-45-gw-added-in-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/10/renewable-1989416_640.jpg?fit=640%2C426&quality=89&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> India’s solar capacity reached approximately 180.537 GW by November 2026 after nearly 45 GW of additions during the year, representing 35.9% year-on-year growth. Rooftop and ground-mounted projects drove expansion, supported by growing domestic module and cell manufacturing. However, procurement constraints, policy deadlines, transmission delays, financing, land acquisition and storage availability remain key challenges. The post India’s Solar Capacity ",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
       "title": "Octopus Energy Acquires Majority Stake In Flock Energy To Launch India’s Largest Consumer-Led Virtual Power Plant",
       "category": "Innovation",
       "date": "2026-12-11",
@@ -660,60 +1065,6 @@
       "articleUrl": "https://solarquarter.com/2026/12/11/octopus-energy-acquires-majority-stake-in-flock-energy-to-launch-indias-largest-consumer-led-virtual-power-plant/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/consumer-led-virtual-power-plant-with-connected-homes-6b1bab061f2f4.jpg?fit=1376%2C768&quality=89&ssl=1",
       "summary": "A colourful infographic illustrates a consumer-led virtual power plant centred on a circular COMMUNITY VPP PLATFORM. Arrows connect homes, solar panels, batteries, smart appliances, electric vehicles and local businesses to the platform, with links to the wider electricity grid and the goal of grid reliability and revenue. The lower section highlights peak demand shaving and local generation and storage, while wind turbines, hills and blue-green community buildings create a clean-energy setting.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "OX2 Begins Construction Of 1,100 MWh Battery Energy Storage Projects In Finland",
-      "category": "Innovation",
-      "date": "2026-12-11",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/11/ox2-begins-construction-of-1100-mwh-battery-energy-storage-projects-in-finland/",
-      "imageUrl": "",
-      "summary": "OX2 will build Finland’s largest industrial-scale battery storage projects, totaling 275 MW/1,100 MWh, in Isojoki and Halsua alongside wind farms. Construction starts in 2027, with operations expected in 2029. Statkraft will optimize the facilities under a long-term agreement. The projects will enhance grid flexibility, share infrastructure, and expand OX2’s Finnish portfolio. The post OX2 Begins Construction Of 1,100 MWh Battery Energy Storage Projects In Finland appeared first on SolarQuarter ",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "DEWA Selects Masdar For 3,200 MW Solar And 1,600 MW BESS Project At Record-Low Tariff of 2.485 US Cents/kWh",
-      "category": "Innovation",
-      "date": "2026-12-11",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/11/dewa-selects-masdar-for-3200-mw-solar-and-1600-mw-bess-project-at-record-low-tariff-of-2-485-us-cents-kwh/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/large-dubai-solar-farm-with-bess-facility-6b1b9b14f092b.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "An aerial view shows vast rows of dark solar panels arranged across a sandy desert, alongside a large battery energy storage facility made up of white container units, substations and power infrastructure. Roads, transmission towers and service vehicles surround the site, while Dubai’s high-rise skyline and the Burj Khalifa appear on the horizon. A sign at the front identifies the development as the Dubai Solar BESS Project. \" /> DEWA selected Masdar as preferred bidder for the seventh phase of ",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -768,6 +1119,87 @@
       "articleUrl": "https://solarquarter.com/2026/12/11/green-energy-stocks-trade-mixed-despite-1-rise-in-sensex-as-renewable-shares-face-selling-pressure-11-december-2026/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/green-energy-stock-market-without-people-6b1bf2ee0d424.jpg?fit=1376%2C768&quality=89&ssl=1",
       "summary": "A bright modern office contains rows of computer monitors, with the central screen showing a rising Green Energy Index and green energy stock charts. Through the floor-to-ceiling windows, a city skyline, rooftop solar panels, and wind turbines are visible beneath a partly cloudy sky. The scene combines financial technology with renewable-energy infrastructure in a clean, contemporary setting. \" /> Indian green energy stocks showed mixed performance on December 11, 2026, despite the Sensex rising",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India’s Solar Capacity Reaches 180 GW With Nearly 45 GW Added In 2026",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/indias-solar-capacity-reaches-180-gw-with-nearly-45-gw-added-in-2026/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/10/renewable-1989416_640.jpg?fit=640%2C426&quality=89&ssl=1",
+      "summary": "Representational image. Credit: Canva \" /> India’s solar capacity reached approximately 180.537 GW by November 2026 after nearly 45 GW of additions during the year, representing 35.9% year-on-year growth. Rooftop and ground-mounted projects drove expansion, supported by growing domestic module and cell manufacturing. However, procurement constraints, policy deadlines, transmission delays, financing, land acquisition and storage availability remain key challenges. The post India’s Solar Capacity",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "OX2 Begins Construction Of 1,100 MWh Battery Energy Storage Projects In Finland",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/ox2-begins-construction-of-1100-mwh-battery-energy-storage-projects-in-finland/",
+      "imageUrl": "",
+      "summary": "OX2 will build Finland’s largest industrial-scale battery storage projects, totaling 275 MW/1,100 MWh, in Isojoki and Halsua alongside wind farms. Construction starts in 2027, with operations expected in 2029. Statkraft will optimize the facilities under a long-term agreement. The projects will enhance grid flexibility, share infrastructure, and expand OX2’s Finnish portfolio. The post OX2 Begins Construction Of 1,100 MWh Battery Energy Storage Projects In Finland appeared first on SolarQuarter",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "DEWA Selects Masdar For 3,200 MW Solar And 1,600 MW BESS Project At Record-Low Tariff of 2.485 US Cents/kWh",
+      "category": "Innovation",
+      "date": "2026-12-11",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/11/dewa-selects-masdar-for-3200-mw-solar-and-1600-mw-bess-project-at-record-low-tariff-of-2-485-us-cents-kwh/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/large-dubai-solar-farm-with-bess-facility-6b1b9b14f092b.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "An aerial view shows vast rows of dark solar panels arranged across a sandy desert, alongside a large battery energy storage facility made up of white container units, substations and power infrastructure. Roads, transmission towers and service vehicles surround the site, while Dubai’s high-rise skyline and the Burj Khalifa appear on the horizon. A sign at the front identifies the development as the Dubai Solar BESS Project. \" /> DEWA selected Masdar as preferred bidder for the seventh phase of",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
