@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-13T08:49:20.835077+00:00",
+  "updatedAt": "2026-12-14T01:11:45.552180+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Industry must take a lead role in running ITIs under PM-SETU: Sandeep Verma",
+      "category": "Markets",
+      "date": "2026-12-13",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/industry-must-take-a-lead-role-in-running-itis-under-pm-setu-sandeep-verma/136699497",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136699531.cms?mod=235218",
+      "summary": "\"Somewhere, industry also has not taken the leadership that it needs to take,” said Sandeep Verma, Additional Chief Secretary for Skill, Entrepreneurship and Employment, Government of Rajasthan, and Chairman of the Rajasthan Skill & Livelihoods Development Corporation.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "‘Historic milestone’: India, Canada seal mega trade pact, target $50 bn trade by 2030",
       "category": "Markets",
@@ -2070,87 +2097,6 @@
       "tags": [
         "innovation",
         "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Do not see inflation as a worry, Govt, RBI working to address it: FM Nirmala Sitharaman",
-      "category": "Markets",
-      "date": "2026-12-06",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/do-not-see-inflation-as-a-worry-govt-rbi-working-to-address-it-fm-nirmala-sitharaman/136494033",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136494370.cms?mod=3974564",
-      "summary": "\"Inflation has to be addressed -- there is no doubt about it... We will be addressing this from our side and the RBI from its own side. So I don't see it as a worry, but we will have to work on it,\" Finance Minister Nirmala Sitharaman told reporters.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "CBIC digitises customs warehousing from January 1, sets stage for major trade facilitation reform",
-      "category": "Innovation",
-      "date": "2026-12-06",
-      "source": "ET Government - Digital India",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/cbic-digitises-customs-warehousing-from-january-1-sets-stage-for-major-trade-facilitation-reform/136492234",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136492245.cms?mod=2219274",
-      "summary": "Effective January 1, 2027, CBIC’s new customs warehousing regulations mandate electronic cargo tracking, digital inventory management and electronic reporting to strengthen oversight and trade efficiency.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - digital india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Will soon finalise good, first tranche of India-US bilateral trade pact: Goyal",
-      "category": "Markets",
-      "date": "2026-12-06",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-goyal/136499965",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136500094.cms?mod=94884",
-      "summary": "The discussions are going on continuously, Commerce and Industry Minister Piyush Goyal told reporters.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
       ],
       "isSample": false,
       "isFeatured": false,
