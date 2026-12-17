@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:12:03.678818+00:00",
+  "updatedAt": "2026-12-17T00:26:02.126991+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -2637,60 +2637,6 @@
       "tags": [
         "innovation",
         "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India seeks Canada investment pledge in return for market access in trade deal",
-      "category": "Markets",
-      "date": "2026-12-09",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal/136588301",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136588503.cms?mod=86792",
-      "summary": "India is negotiating a Comprehensive Economic Partnership Agreement with Canada, aiming for significant investment and market access. Prime Minister Narendra Modi's upcoming visit may facilitate this long-term investment commitment exceeding $100 billion.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Assam CM holds talks in Tokyo to strengthen ties with Japan, woo investors",
-      "category": "Markets",
-      "date": "2026-12-09",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/assam-cm-holds-talks-in-tokyo-to-strengthen-ties-with-japan-woo-investors/136598029",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136598080.cms?mod=276021",
-      "summary": "Assam Chief Minister Himanta Biswa Sarma had on Tuesday reached Tokyo on a four-day visit to Japan, as part of an Indian delegation led by Union Minister Ashwini Vaishnaw to attend a conference on the semiconductor industry.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
       ],
       "isSample": false,
       "isFeatured": false,
