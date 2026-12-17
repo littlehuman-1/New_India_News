@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:33:34.679428+00:00",
+  "updatedAt": "2026-12-17T19:13:03.634548+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -138,6 +138,33 @@
       }
     },
     {
+      "title": "Kerala turns 44 rivers and dams into economic engines under new water policy",
+      "category": "Development",
+      "date": "2026-12-17",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/kerala-turns-44-rivers-and-dams-into-economic-engines-under-new-water-policy/136824815",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136824846.cms?mod=147950",
+      "summary": "Chief Minister V D Satheesan emphasised that Kerala’s 600-km coastline, 44 rivers, and network of lakes represent immense economic and social capital that must be preserved, maintained, and modernised.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
       "title": "Eastern India must emerge as a major engine of economic growth: Vice-President Radhakrishnan",
       "category": "Development",
       "date": "2026-12-17",
@@ -180,6 +207,33 @@
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Minister Mons Joseph unveils Keralam Water Conclave 2027 logo, outlines policy roadmap",
+      "category": "Development",
+      "date": "2026-12-17",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/minister-mons-joseph-unveils-keralam-water-conclave-2027-logo-outlines-policy-roadmap/136825049",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136825116.cms?mod=250686",
+      "summary": "Co-hosted with ETGovernment in Kochi in February 2027 under the theme “Reimagining Actionable Sustainability,” the conclave builds toward a new state water policy ahead of World Water Day.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -2631,60 +2685,6 @@
       "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/rajasthan-can-become-4-trillion-economy-by-2047-piyush-goyal/136627969",
       "imageUrl": "https://etimg.etb2bimg.com/photo/136628119.cms?mod=95354",
       "summary": "Addressing Pravasi Rajasthani Divas 2026, Union Commerce and Industry Minister Piyush Goyal said, \"Rajasthan brings together heritage and development, with its heritage forming the identity of the state and development reflecting the aspirations of generations.\"",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Trade deal must be implemented in full: UK Chancellor on Scotch whisky import",
-      "category": "Markets",
-      "date": "2026-12-10",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/trade-deal-must-be-implemented-in-full-uk-chancellor-on-scotch-whisky-import/136625165",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136622723.cms?mod=264786",
-      "summary": "John Healey announced that Indian customs have released 50,000 litres of Scotch whisky confiscated previously. Finance Minister Nirmala Sitharaman confirmed the return of all related financial guarantees and consignments.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India-UK trade ties deepen with £550 million investment announcements",
-      "category": "Markets",
-      "date": "2026-12-10",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-uk-trade-ties-deepen-with-550-million-investment-announcements/136624675",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136623253.cms?mod=2449344",
-      "summary": "New investments by Indian companies are expected to create more than 1,450 jobs in the UK, while British businesses plan to expand their presence in India across technology, financial services and food and drink.",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
