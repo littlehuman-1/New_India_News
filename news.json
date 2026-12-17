@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-17T06:20:44.203675+00:00",
+  "updatedAt": "2026-12-17T13:33:34.679428+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "From legacy supplier to engineering partner: The next move for TIL in Indian defence",
+      "category": "Innovation",
+      "date": "2026-12-17",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/news/from-legacy-supplier-to-engineering-partner-the-next-move-for-til-in-indian-defence/136813969",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136814323.cms?mod=233671",
+      "summary": "TIL has created a defence unit to deepen its engineering role in support of India’s armed forces. The company has supplied systems to programmes such as Akash and Pinaka, and its equipment helps transport and replenish missiles. After board approval in 2025, TIL secured orders for about 170 cranes. It now aims to develop equipment, modernize platforms, build partnerships and pursue exports backed by India-ready designs and lifecycle support.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "EU Foreign Policy Chief Kallas calls for deeper EU-India defence ties to counter 'coercive' power politics",
+      "category": "Innovation",
+      "date": "2026-12-17",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/eu-foreign-policy-chief-kallas-calls-for-deeper-eu-india-defence-ties-to-counter-coercive-power-politics/136815435",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136815526.cms?mod=32350",
+      "summary": "EU foreign policy chief Kaja Kallas has said India and Europe face interconnected security challenges, particularly due to China's growing military and economic influence in the Indo-Pacific. She called for stronger defence cooperation, intelligence sharing and joint efforts to protect maritime trade routes.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Karnataka Minister calls for cross-platform intelligence sharing to counter AI-enabled job scams",
+      "category": "Innovation",
+      "date": "2026-12-17",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/karnataka-minister-calls-for-cross-platform-intelligence-sharing-to-counter-ai-enabled-job-scams/136812063",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136812143.cms?mod=405857",
+      "summary": "Karnataka minister Priyank Kharge urged platforms and police to share intelligence against AI-enabled deceptive recruitment. He cited reports of a network using more than 60 digital platforms across 20 countries to recruit jobseekers.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "EU nations keen to attract young Indian talent; Goyal cites workers' law-abiding conduct",
       "category": "Markets",
@@ -111,6 +192,60 @@
       }
     },
     {
+      "title": "India’s FY28 capex to retain its focus on electricity, roads and highways: Axis Bank",
+      "category": "Markets",
+      "date": "2026-12-17",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-fy28-capex-to-retain-its-focus-on-electricity-roads-and-highways-axis-bank/136820404",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136820364.cms?mod=259910",
+      "summary": "The bank projects 7.2 per cent GDP growth in FY28, another 50 bps RBI rate hike to 6.50%, and the rupee weakening to 100 against the US dollar by Dec 2027.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Not in my backyard, say Maharashtra villagers to chemical plant",
+      "category": "Development",
+      "date": "2026-12-17",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/not-in-my-backyard-say-maharashtra-villagers-to-chemical-plant/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/17104835/2-1-768x512.jpg",
+      "summary": "Fifty seven-year-old Sandeep Ghag was at work late last year when a viral video caught his attention. It was about a chemical company that manufactures per- and poly-fluoro alkyl substances (PFAS), also known as “forever chemicals”, near his village, Songaon, in Maharashtra’s Ratnagiri district. The video cited a Guardian investigation in late 2025 on Miteni, […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
       "title": "CERC Classifies Indian Railways As Embedded Entity In DVC Area, Directs Review Of Deviation Charges",
       "category": "Innovation",
       "date": "2026-12-17",
@@ -174,6 +309,114 @@
       "articleUrl": "https://solarquarter.com/2026/12/17/acme-solar-commissions-25-59-mw-102-36-mwh-battery-storage-capacity-in-rajasthan/",
       "imageUrl": "",
       "summary": "Representational image. Credit: Canva \" /> ACME Solar Holdings has commissioned 25.59 MW/102.36 MWh of battery storage in Rajasthan through its subsidiary, ACME Hybrid Urja. The facility, part of a larger NHPC-backed FDRE project, began operations on December 16, 2026. It raises the subsidiary’s cumulative commissioned storage capacity to 89.37 MW/357.48 MWh, supporting renewable integration. The post ACME Solar Commissions 25.59 MW/102.36 MWh Battery Storage Capacity in Rajasthan appeared first",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "AirTrunk And European Energy Advance 650 MW Renewable Energy And Storage Projects In Victoria",
+      "category": "Innovation",
+      "date": "2026-12-17",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/17/airtrunk-and-european-energy-advance-650-mw-renewable-energy-and-storage-projects-in-victoria/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/renewable-energy-projects-with-battery-storage-facilities-6b23dd985acf0.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "An aerial view shows a large solar farm, rows of wind turbines and a battery energy storage facility on a grassy coastal site. The storage compound contains numerous grey containers, electrical equipment and access roads, with power lines connecting the installation. The low sun casts warm golden light across the panels, while blue and purple clouds create a dramatic sunset sky over the sea and distant cliffs. \" /> AirTrunk and European Energy Australia will advance two Victorian renewable proje",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Indian Green Energy Stocks See Selective Buying As Top Gainer Rises 4.05% On December 17",
+      "category": "Innovation",
+      "date": "2026-12-17",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/17/indian-green-energy-stocks-see-selective-buying-as-top-gainer-rises-4-05-on-december-17/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/animated-green-energy-stock-market-scene-without-company-6b23ca25daa0a.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "A colourful editorial illustration presents an ornate market board titled “December 17: India Green Energy Index – Mixed Trade”. The board compares Insolation Energy, Borosil Renewables, IEX and Adani Green using solar panels, wind turbines, arrows and contrasting green and red charts, including gains of +30% and +35% and declines of -25%, -10% and -3%. Investors and members of the public hold tablets in a landscaped Indian urban plaza, surrounded by trees, modern buildings, solar panels, wind t",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "POWERGRID Acquires Maharashtra Transmission Project SPV For INR 4.18 Crore",
+      "category": "Innovation",
+      "date": "2026-12-17",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/17/powergrid-acquires-maharashtra-transmission-project-spv-for-inr-4-18-crore/",
+      "imageUrl": "",
+      "summary": "Representational image. Credit: Canva \" /> Power Grid Corporation of India Limited acquired 100% of Pune West Power Transmission Limited for approximately ₹4.18 crore on December 15, 2026. The SPV will develop a 765/400 kV GIS substation and associated transmission lines in Maharashtra. The project aims to strengthen electricity transmission capacity and network reliability, subject to MERC approvals. The post POWERGRID Acquires Maharashtra Transmission Project SPV For INR 4.18 Crore appeared fi",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "YESS Power Signs 140 MW/280 MWh Battery Storage Contract In Romania",
+      "category": "Innovation",
+      "date": "2026-12-17",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/17/yess-power-signs-140-mw-280-mwh-battery-storage-contract-in-romania/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/YESS-Power-site-picture.png?fit=1287%2C720&quality=80&ssl=1",
+      "summary": "YESS Power will develop a 140 MW/280 MWh standalone battery storage project near Calafat, Romania, for operation by June 2027. Using Cubenergy technology, the company will provide engineering, integration, installation, commissioning, and maintenance. The project supports renewable integration and grid flexibility while advancing YESS Power’s goal of securing 1 GWh of Romanian storage capacity by 2027. The post YESS Power Signs 140 MW/280 MWh Battery Storage Contract In Romania appeared first on",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -2448,249 +2691,6 @@
       "tags": [
         "markets",
         "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Education ties set to anchor next phase of India-Canada partnership: Canadian expert",
-      "category": "Markets",
-      "date": "2026-12-10",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/education-ties-set-to-anchor-next-phase-of-india-canada-partnership-canadian-expert/136613660",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136613779.cms?mod=413644",
-      "summary": "India and Canada are prioritizing education cooperation ahead of Prime Minister Narendra Modi's visit to Ottawa. Colleges and Institutes Canada is advocating for workforce alignment to meet industrial needs.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "MLFF implementation on NHs to add ₹15,000 crore to NHAI's kitty: Gadkari",
-      "category": "Development",
-      "date": "2026-12-10",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/mlff-implementation-on-nhs-to-add-15000-crore-to-nhais-kitty-gadkari/136625786",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136618750.cms?mod=60630",
-      "summary": "The Union Minister of Road Transport and Highways has revealed the launch of a multi-lane free flow tolling system, which is projected to raise an impressive ₹15,000 crore in annual revenue for the NHAI.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Maryland Lt Governor Aruna Miller to lead investment and trade mission to India from Dec 13-18",
-      "category": "Markets",
-      "date": "2026-12-10",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/maryland-lt-governor-aruna-miller-to-lead-investment-and-trade-mission-to-india-from-dec-13-18/136611073",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136611158.cms?mod=120984",
-      "summary": "Maryland's Lt Governor Aruna Miller is set to embark on a mission to India from December 13 to 18, aimed at encouraging investments in burgeoning sectors like quantum computing and life sciences.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "G Kishan Reddy invites global investors to Rajasthan mining sector, highlights ₹34,000 crore critical minerals mission",
-      "category": "Markets",
-      "date": "2026-12-10",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/union-minister-g-kishan-reddy-invites-global-investors-to-rajasthan-mining-sector-highlights-centres-34000-cr-national-critical-mineral-mission/136625166",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136618626.cms?mod=290184",
-      "summary": "Union Minister of Coal and Mines G Kishan Reddy on Thursday highlighted Rajasthan's mineral wealth, the nation's energy security, and investment opportunities within the mining sector.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India-EU trade deal gets final nod from EU Council, signing scheduled for December 16",
-      "category": "Markets",
-      "date": "2026-12-10",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-eu-trade-deal-gets-final-nod-from-eu-council-signing-scheduled-for-december-16/136624703",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136621605.cms?mod=2128800",
-      "summary": "The agreement, covering bilateral trade worth around €180 billion annually, will lower tariffs on a wide range of goods and expand market access for businesses on both sides.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Green Gas targets 1 lakh billed PNG connections in Lucknow by March 2027",
-      "category": "Development",
-      "date": "2026-12-10",
-      "source": "ET Government - Smart Infrastructure",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/green-gas-targets-1-lakh-billed-png-connections-in-lucknow-by-march-2027/136624440",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136624491.cms?mod=112314",
-      "summary": "The company has invested ₹777 crore in city gas distribution infrastructure in the city; seeks VAT rationalisation to improve affordability and adoption of natural gas.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "A national bioclimatic atlas to support ecological research",
-      "category": "Development",
-      "date": "2026-12-10",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/short-article/2026/12/a-national-bioclimatic-atlas-to-support-ecological-research/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/10132226/AP26323409971198-768x512.jpg",
-      "summary": "Researchers at IIT, Delhi have developed a high-resolution climate dataset, IPEDClim, that provides 19 bioclimatic variables which are climate measurements usually derived from monthly temperature and rainfall data. These bioclimatic variables are useful for ecological research as they translate raw temperature and precipitation measurements into indicators such as mean annual temperature, diurnal temperature range, seasonality, and […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Three years on, the Aravalli Green Wall exists mostly on paper",
-      "category": "Development",
-      "date": "2026-12-10",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/three-years-on-the-aravalli-green-wall-exists-mostly-on-paper/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/10142114/IMG_3362-768x512.jpg",
-      "summary": "Over three years ago, Union Environment Minister Bhupender Yadav planted the first seed of the Aravalli Green Wall Initiative in Tikli village, Gurugram, Haryana. The gesture marked the launch of an ambitious plan to create a 1,400 kilometre long green belt across Delhi, Haryana, Rajasthan, and Gujarat — the four states home to the ancient […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "More swamp deer but fewer fawns in Manas’ growing population",
-      "category": "Development",
-      "date": "2026-12-10",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/more-swamp-deer-but-fewer-fawns-in-manas-growing-population/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/10114132/Adult-males-made-up-20.83_-of-the-population.-Photo-Credit-Nazrul-Islam-768x512.jpeg",
-      "summary": "The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park. Its population has grown from 62 in 2017 to 174 in April 2023, according to a study published in Scientific Reports. The recovery is striking given the park’s history. Wildlife numbers in the park dropped because of poaching and civil unrest […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
       ],
       "isSample": false,
       "isFeatured": false,
