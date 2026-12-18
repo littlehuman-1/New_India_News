@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:58:37.032085+00:00",
+  "updatedAt": "2026-12-18T02:35:40.306428+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -2637,60 +2637,6 @@
       "tags": [
         "innovation",
         "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "FTAs to open global markets for Indian MSMEs; boost competition, quality, says CEA Nageswaran",
-      "category": "Markets",
-      "date": "2026-12-10",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/ftas-to-open-global-markets-for-indian-msmes-boost-competition-quality-says-cea-nageswaran/136627989",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136617360.cms?mod=305596",
-      "summary": "India's Chief Economic Adviser pointed out how free trade agreements can empower small enterprises. The forthcoming India-European Union agreement is set to significantly enhance market access. He also noted the promising role of e-commerce in increasing exports from $27 billion to an projected $80 billion.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Rajasthan can become $4 trillion economy by 2047: Piyush Goyal",
-      "category": "Markets",
-      "date": "2026-12-10",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/rajasthan-can-become-4-trillion-economy-by-2047-piyush-goyal/136627969",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136628119.cms?mod=95354",
-      "summary": "Addressing Pravasi Rajasthani Divas 2026, Union Commerce and Industry Minister Piyush Goyal said, \"Rajasthan brings together heritage and development, with its heritage forming the identity of the state and development reflecting the aspirations of generations.\"",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
       ],
       "isSample": false,
       "isFeatured": false,
