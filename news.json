@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:55:43.863852+00:00",
+  "updatedAt": "2026-12-18T16:27:11.302655+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -18,6 +18,60 @@
       "tags": [
         "development",
         "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Maharashtra has 60% of India's data centre capacity, aims to emerge as global hub: CM Fadnavis",
+      "category": "Innovation",
+      "date": "2026-12-18",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/maharashtra-has-60-of-indias-data-centre-capacity-aims-to-emerge-as-global-hub-cm-fadnavis/136855698",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136855902.cms?mod=2291281",
+      "summary": "\"Data is no longer merely a commodity to be stored. Data sovereignty has become important, as data is now being weaponised. Misuse of data could disrupt aviation and banking systems and enable individual profiling and targeted manipulation through social media,\" the CM said.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India receives $250 billion FDI commitment from Canada under trade deal: Goyal",
+      "category": "Markets",
+      "date": "2026-12-18",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-receives-250-billion-fdi-commitment-from-canada-under-trade-deal-goyal/136850531",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136850809.cms?mod=610835",
+      "summary": "On the India-Canada trade agreement, Commerce and Industry Minister Piyush Goyal said that the pact will help strengthen the bilateral partnerships in critical minerals and nuclear energy sectors, while the two countries will also hold discussions to link payment systems.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -57,6 +111,33 @@
       }
     },
     {
+      "title": "India must move from 'pharmacy of the world' to global pharma powerhouse by 2047: Lok Sabha Speaker Om Birla",
+      "category": "Markets",
+      "date": "2026-12-18",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-must-move-from-pharmacy-of-the-world-to-global-pharma-powerhouse-by-2047-lok-sabha-speaker-om-birla/136852997",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136853212.cms?mod=207914",
+      "summary": "Addressing the inaugural ceremony of the 75th Indian Pharmaceutical Congress, Lok Sabha Speaker Om Birla said Indian medicines have earned recognition in more than 190 countries and is a leading global supplier of generic medicines, including to the US and Europe.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
       "title": "Three trade deals with US, EU, Canada will propel economy to new heights: PM Modi",
       "category": "Markets",
       "date": "2026-12-18",
@@ -72,6 +153,60 @@
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "AIGGPA, MPSEDC hold consultation on making Madhya Pradesh a product-led technology hub",
+      "category": "Innovation",
+      "date": "2026-12-18",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/aiggpa-mpsedc-hold-consultation-on-making-madhya-pradesh-a-product-led-technology-hub/136855469",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136855511.cms?mod=205870",
+      "summary": "The consultation brought together leading IT and technology organisations, emerging startups and academic institutions to deliberate opportunities to strengthen Madhya Pradesh’s technology and innovation ecosystem.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Navy commissions anti-submarine craft Amini in Visakhapatnam",
+      "category": "Innovation",
+      "date": "2026-12-18",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/navy-commissions-anti-submarine-craft-amini-in-visakhapatnam/136847917",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136847970.cms?mod=81216",
+      "summary": "India's Navy commissioned Amini, an anti-submarine warfare craft, and diving support craft DSC A22 in Visakhapatnam. Vice Admiral Sanjay Bhalla presided as both indigenously built vessels entered service.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -126,6 +261,33 @@
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Uttar Pradesh cabinet approves Lucknow metro land transfer, ₹2,268 crore Kanpur loop line",
+      "category": "Development",
+      "date": "2026-12-18",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/uttar-pradesh-cabinet-approves-lucknow-metro-land-transfer-2268-crore-kanpur-loop-line/136853015",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136852836.cms?mod=231222",
+      "summary": "The identified locations include Chowk Metro Station, Medical Chauraha, Charbagh, Gautam Buddha Marg Metro Station and Jal Nigam Thakurganj Metro Station, among others.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -309,6 +471,60 @@
       "articleUrl": "https://solarquarter.com/2026/12/18/cserc-proposes-major-revision-of-regulatory-fees-with-new-tariff-and-licensing-charges-for-2026/",
       "imageUrl": "",
       "summary": "Representational image. Credit: Canva \" /> CSERC has proposed its first major fee overhaul since 2009, aligning charges with inflation, CPI, salaries and rising professional costs. The draft expands digital payment options, introduces a 0.04% daily late fee, and revises licensing, trading, tariff, review and miscellaneous petition charges. The amendments will take effect after Chhattisgarh Rajpatra notification. The post CSERC Proposes Major Revision Of Regulatory Fees With New Tariff And Licens",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "KSERC Flags Transmission Project Delays, Directs KSEB To Strengthen Northern Kerala’s Power Grid",
+      "category": "Innovation",
+      "date": "2026-12-18",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/18/kserc-flags-transmission-project-delays-directs-kseb-to-strengthen-northern-keralas-power-grid/",
+      "imageUrl": "",
+      "summary": "Representational image. Credit: Canva \" /> KSERC has ordered KSEB Limited to accelerate delayed transmission and distribution projects in northern Kerala, especially Kasaragod, following industrial complaints about voltage fluctuations and outages. The Commission highlighted prolonged delays in major corridors, substations, and battery storage projects, while requiring improved reactive-power management, monthly progress disclosures, and accountability for future lapses. The post KSERC Flags Tra",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Tata Power Solaroof Expands Community-Led Rooftop Solar Initiative Across 100+ Indian Villages",
+      "category": "Innovation",
+      "date": "2026-12-18",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/18/tata-power-solaroof-expands-community-led-rooftop-solar-initiative-across-100-indian-villages/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/8.png?fit=1200%2C675&quality=80&ssl=1",
+      "summary": "Representational image. Credit: Canva \" /> Tata Power Solaroof, part of Tata Power Renewable Energy Limited (TPREL), is expanding its community-driven rooftop solar initiative, ‘Mera Gaon Mera Solar’, to accelerate clean energy adoption across rural India. […] The post Tata Power Solaroof Expands Community-Led Rooftop Solar Initiative Across 100+ Indian Villages appeared first on SolarQuarter .",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -2469,222 +2685,6 @@
       "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/jaishankar-highlights-potential-of-responsible-ai-at-canada-india-hackathon/136674867",
       "imageUrl": "https://etimg.etb2bimg.com/photo/136674963.cms?mod=421859",
       "summary": "At a Canada-India hackathon in Toronto, Jaishankar spotlighted how responsible AI can expand healthcare access and reduce inequality.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - technology"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, Israel conclude another round of talks for FTA",
-      "category": "Markets",
-      "date": "2026-12-11",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-israel-conclude-another-round-of-talks-for-fta/136655568",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136655550.cms?mod=253504",
-      "summary": "The issues that came up during the negotiations included trade in goods, trade in services, rules of origin, sanitary and phytosanitary measures, technical barriers to trade, customs procedures and trade facilitation, intellectual property rights, digital trade and technical cooperation, it said.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Goyal heads to Canada as two countries set to finalise CEPA negotiations",
-      "category": "Markets",
-      "date": "2026-12-11",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/goyal-heads-to-canada-as-two-countries-set-to-finalise-cepa-negotiations/136654798",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136654563.cms?mod=85208",
-      "summary": "Under CEPA, the two countries aim to strengthen economic ties by reducing and removing import/customs duties, promoting imports and exports, encouraging foreign investment, and making trade in goods and services easier.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, Malaysia hold 11th Army-to-Army Staff Talks to deepen defence cooperation",
-      "category": "Innovation",
-      "date": "2026-12-11",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/india-malaysia-hold-11th-army-to-army-staff-talks-to-deepen-defence-cooperation/136654699",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136653599.cms?mod=215270",
-      "summary": "India and Malaysia concluded their 11th Army-to-Army Staff Talks in Jaipur, discussing deeper bilateral defence cooperation, joint training, and interoperability while showcasing indigenous Indian military equipment.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "US-India Energy Security Partnership launched",
-      "category": "Markets",
-      "date": "2026-12-11",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/us-india-energy-security-partnership-launched/136642494",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136642594.cms?mod=66238",
-      "summary": "The US-India Energy Security Partnership has been launched to facilitate energy trade and attract investments. US envoy Sergio Gor stated this initiative will bring American innovation to India's energy sector.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "NIC’s 50-year journey and the road ahead: From digital transformation to AI and technology sovereignty",
-      "category": "Innovation",
-      "date": "2026-12-11",
-      "source": "ET Government - Digital India",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/nics-50-year-journey-and-the-road-ahead-from-digital-transformation-to-ai-and-technology-sovereignty/136640948",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136640980.cms?mod=2274766",
-      "summary": "As NIC completes 50 years, its roadmap for the future focuses on artificial intelligence, technology sovereignty, cybersecurity and data protection, shaping the next phase of India’s digital governance.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - digital india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Karnataka assures support to Canadian firms for investment, expansion: Minister",
-      "category": "Markets",
-      "date": "2026-12-11",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/karnataka-assures-support-to-canadian-firms-for-investment-expansion-minister/136642677",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136642765.cms?mod=55012",
-      "summary": "The Karnataka government is making strides to attract Canadian firms for investment across multiple sectors. M B Patil met with Ryan A Ward to discuss enhancing bilateral economic ties.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, Czech Republic elevate ties to strategic partnership, set 5-year goal to triple bilateral trade",
-      "category": "Markets",
-      "date": "2026-12-11",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-czech-republic-elevate-ties-to-strategic-partnership-set-5-year-goal-to-triple-bilateral-trade/136642670",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136642876.cms?mod=85180",
-      "summary": "Prime Ministers Narendra Modi and Andrej Babis announce a strategic partnership and set a target to triple annual bilateral trade, currently over $4 billion, within five years.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Sancode Semi, Odisha government sign MoU for semiconductor packaging centre",
-      "category": "Innovation",
-      "date": "2026-12-11",
-      "source": "ET Government - Technology",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/sancode-semi-odisha-government-sign-mou-for-semiconductor-packaging-centre/136654838",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136649163.cms?mod=3213547",
-      "summary": "The facility will focus on chiplet integration, 2.5D and 3D packaging, with plans to train 3,000 engineers, create 500 jobs and support 50 startups over five years.",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
