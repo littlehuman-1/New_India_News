@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-19T06:34:26.807245+00:00",
+  "updatedAt": "2026-12-19T13:28:08.650703+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip design",
+      "category": "Innovation",
+      "date": "2026-12-19",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/ashwini-vaishnaw-launches-design-pillar-under-semicon-2-0-to-boost-indigenous-chip-design/136871605",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136871652.cms?mod=73814",
+      "summary": "Ashwini Vaishnaw launched Semicon 2.0's Design Pillar, setting targets for India's chip-design workforce and companies. The programme aims for India to hold 40 per cent of global chip-design jobs by 2032. It also seeks an Indian chip-design company among the world's five largest by 2037, according to MeitY.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "L Murugan discusses Tamil Nadu Defence Industrial Corridor investment and job creation with Rajnath Singh",
       "category": "Innovation",
@@ -45,6 +72,33 @@
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "UIDAI’s deactivation of 3 crore Aadhaar numbers puts the focus on digital identity integrity",
+      "category": "Innovation",
+      "date": "2026-12-19",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/uidais-deactivation-of-3-crore-aadhaar-numbers-puts-the-focus-on-digital-identity-integrity/136871074",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136871203.cms?mod=2043566",
+      "summary": "UIDAI’s deactivation of over three crore Aadhaar numbers of deceased individuals highlights the importance of digital identity management, fraud prevention, welfare efficiency and database interoperability.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -2637,60 +2691,6 @@
       "tags": [
         "markets",
         "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Industry leaders call for employment-led overhaul of India’s ITI ecosystem under PM-SETU",
-      "category": "Markets",
-      "date": "2026-12-12",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/industry-leaders-call-for-employment-led-overhaul-of-indias-iti-ecosystem-under-pm-setu/136679934",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136695027.cms?mod=16070503",
-      "summary": "Industry leaders at the Economic Times Skill Conclave 2026 called for greater employer involvement in vocational training, courses aligned with industry demand and language support for candidates seeking jobs abroad.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "AI literacy, human judgement key to preparing India’s future workforce, say experts at ET Skill Conclave 2026",
-      "category": "Innovation",
-      "date": "2026-12-12",
-      "source": "ET Government - Technology",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/ai-literacy-human-judgement-key-to-preparing-indias-future-workforce-say-experts-at-et-skill-conclave-2026/136680089",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136680230.cms?mod=555173",
-      "summary": "At the ET Skill Conclave 2026, held in Jodhpur, leaders from education, medical research, footwear design and hospitality called for stronger subject knowledge, sector-specific training and responsible use of AI.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - technology"
       ],
       "isSample": false,
       "isFeatured": false,
