@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-19T00:46:44.847110+00:00",
+  "updatedAt": "2026-12-19T06:34:26.807245+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "L Murugan discusses Tamil Nadu Defence Industrial Corridor investment and job creation with Rajnath Singh",
+      "category": "Innovation",
+      "date": "2026-12-19",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/l-murugan-discusses-tamil-nadu-defence-industrial-corridor-investment-and-job-creation-with-rajnath-singh/136869599",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136869666.cms?mod=52569",
+      "summary": "In Delhi, L. Murugan met Defence Minister Rajnath Singh to discuss speeding up Tamil Nadu’s Defence Industrial Corridor. They reviewed implementation plans, investment opportunities, defence manufacturers and infrastructure needs.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Fadnavis invites global Hindu entrepreneurs to invest in Maharashtra; calls for ethical AI use",
+      "category": "Markets",
+      "date": "2026-12-19",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/fadnavis-invites-global-hindu-entrepreneurs-to-invest-in-maharashtra-calls-for-ethical-ai-use/136869815",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136869889.cms?mod=2291281",
+      "summary": "Fadnavis called on entrepreneurs and business leaders worldwide to invest in Maharashtra and help drive its next phase of growth. He noted that the state’s economy had reached $660 billion, with a target of $1 trillion by 2030.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Semicon 2.0: India turns state investor to build domestic chip design and intellectual property",
+      "category": "Innovation",
+      "date": "2026-12-19",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/semicon-2-0-india-turns-state-investor-to-build-domestic-chip-design-and-intellectual-property/136867228",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136867259.cms?mod=25596",
+      "summary": "Semicon 2.0 combines government equity investment, seed funding, royalty financing and sales-linked incentives to strengthen domestic semiconductor IP ownership and accelerate commercial deployment.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Odisha targets faster industrial growth with plug-and-play parks, MSME support, port-led manufacturing",
       "category": "Development",
@@ -2604,87 +2685,6 @@
       "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/ai-literacy-human-judgement-key-to-preparing-indias-future-workforce-say-experts-at-et-skill-conclave-2026/136680089",
       "imageUrl": "https://etimg.etb2bimg.com/photo/136680230.cms?mod=555173",
       "summary": "At the ET Skill Conclave 2026, held in Jodhpur, leaders from education, medical research, footwear design and hospitality called for stronger subject knowledge, sector-specific training and responsible use of AI.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - technology"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India is no longer the prize but the protagonist of the New Great Game: Gianni Vernetti",
-      "category": "Development",
-      "date": "2026-12-12",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/india-is-no-longer-the-prize-but-the-protagonist-of-the-new-great-game-gianni-vernetti/136671057",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136671089.cms?mod=1355401",
-      "summary": "Gianni Vernetti discusses India’s rise as a global power, its strategic partnership with Europe, defence cooperation with Italy, the future of IMEC and his proposal to expand the G7 to include India.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India, Sri Lanka, their Air Forces share enduring friendship: SLAF Commander",
-      "category": "Innovation",
-      "date": "2026-12-12",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/india-sri-lanka-their-air-forces-share-enduring-friendship-slaf-commander/136675876",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136676006.cms?mod=8638046",
-      "summary": "Sri Lankan Air Force Commander V B Edirisinghe praised India’s support and air force cooperation. At the academy near Hyderabad, he recalled India’s response to Sri Lanka’s cyclone last year.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Jaishankar highlights potential of responsible AI at Canada-India hackathon",
-      "category": "Innovation",
-      "date": "2026-12-12",
-      "source": "ET Government - Technology",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/jaishankar-highlights-potential-of-responsible-ai-at-canada-india-hackathon/136674867",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136674963.cms?mod=421859",
-      "summary": "At a Canada-India hackathon in Toronto, Jaishankar spotlighted how responsible AI can expand healthcare access and reduce inequality.",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
