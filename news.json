@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-20T06:42:25.188876+00:00",
+  "updatedAt": "2026-12-20T13:37:50.006610+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "FTAs could boost India's exports by $162 billion, support 90 million jobs: CII",
+      "category": "Markets",
+      "date": "2026-12-20",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/ftas-could-boost-indias-exports-by-162-billion-support-90-million-jobs-cii/136893327",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136893408.cms?mod=3238363",
+      "summary": "As India moves towards the centenary of its Independence in 2047, achieving the ambition of becoming a $30 trillion economy would require a compound annual growth rate (CAGR) of about 10 per cent, CII said.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "The Green Revolution was a sovereignty gain, not merely a scientific experiment: Priyambada Jayakumar",
       "category": "Development",
@@ -18,6 +45,33 @@
       "tags": [
         "development",
         "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India summons Pakistan diplomat over Punjab infiltration; Pakistan protests 'civilian' killing",
+      "category": "Innovation",
+      "date": "2026-12-20",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/india-summons-pakistan-diplomat-over-punjab-infiltration-pakistan-protests-civilian-killing/136896100",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136896131.cms?mod=393795",
+      "summary": "In Islamabad, Pakistan also summoned the Indian deputy high commissioner to lodge a protest over the killing of a person, who it claimed was a civilian, in firing by Indian security forces on the border.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
       ],
       "isSample": false,
       "isFeatured": false,
