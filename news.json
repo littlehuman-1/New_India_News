@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-21T02:25:26.491317+00:00",
+  "updatedAt": "2026-12-21T09:22:32.786978+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "NICSI’s AI modernisation push: Can artificial intelligence transform India’s legacy government systems?",
+      "category": "Innovation",
+      "date": "2026-12-21",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/nicsis-ai-modernisation-push-can-artificial-intelligence-transform-indias-legacy-government-systems/136909650",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136909668.cms?mod=387520",
+      "summary": "NICSI’s AI-enabled modernisation initiative establishes a procurement framework for upgrading legacy government applications, with implications for cybersecurity, interoperability and service delivery.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Operation Gaja shows Karnataka’s elephant management needs long-term vision",
+      "category": "Development",
+      "date": "2026-12-21",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/operation-gaja-shows-why-elephant-management-needs-long-term-vision/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/21123453/PHOTO-2026-12-20-18-09-52-2-768x512.jpg",
+      "summary": "The death of Pencil Kore, an adult bull elephant from Karnataka’s Hassan district, during a capture and translocation attempt by the Forest Department on December 11, has brought Operation Gaja to an abrupt halt. Following public uproar, the department has set up a fact-finding team headed by the Additional Principal Chief Conservator of Forests (APCCF), […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "El Niño puts India’s climate readiness to the test [Editor’s review]",
+      "category": "Development",
+      "date": "2026-12-21",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/el-nino-puts-indias-climate-readiness-to-the-test-editors-review/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/21105056/AP26127510560860-scaled-e1797831260913-768x512.jpg",
+      "summary": "Nature does not obey political boundaries. Nature also does not obey boundaries set by calendars. Even then, by the time I write the editor’s review in the last weeks of every year, there is usually a sense of closure. The climate change conference of parties, timed in November-December, usually provides the final crescendo before the […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "FTAs could boost India's exports by $162 billion, support 90 million jobs: CII",
       "category": "Markets",
