@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-21T09:22:32.786978+00:00",
+  "updatedAt": "2026-12-21T19:19:21.819805+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "India's core sector growth slows to 4.5% in November as fertiliser, cement output contracts",
+      "category": "Markets",
+      "date": "2026-12-21",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-core-sector-growth-slows-to-4-5-in-november-as-fertiliser-cement-output-contracts/136925596",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136925570.cms?mod=305596",
+      "summary": "India’s core industries expanded 4.5 per cent in November, slowing from October’s revised 11.6 per cent. Electricity recorded the strongest growth at 12.1 per cent, alongside gains in iron ore, coal, refinery products and steel. Fertiliser output plunged 20.5 per cent, while natural gas, crude oil and cement also declined.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India needs AI-led tourism push, seamless payments to attract more foreign visitors: Visa report",
+      "category": "Innovation",
+      "date": "2026-12-21",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/india-needs-ai-led-tourism-push-seamless-payments-to-attract-more-foreign-visitors-visa-report/136923042",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136923091.cms?mod=1173586",
+      "summary": "The report, AI for Tourism: Supporting India's Inbound Travel Economy, prepared by FTI Consulting, identifies gaps across the international visitor journey, from discovering and booking experiences to making payments and navigating entry procedures.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Delhi Assembly passes GST Bill, CM says move to benefit traders, businesses in Delhi",
+      "category": "Markets",
+      "date": "2026-12-21",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/delhi-assembly-passes-gst-bill-cm-says-move-to-benefit-traders-businesses-in-delhi/136919058",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136919155.cms?mod=5087177",
+      "summary": "Delhi’s Assembly passed the amendment bill on Monday, as Chief Minister Rekha Gupta pointed to support from traders. The measure updates GST provisions to make compliance simpler, increase transparency, and assist businesses of all sizes.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Switzerland confident that $100 bn investment under EFTA pact will come ahead of 15-year timeline: Goyal",
+      "category": "Markets",
+      "date": "2026-12-21",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/switzerland-confident-that-100-bn-investment-under-efta-pact-will-come-ahead-of-15-year-timeline-goyal/136919760",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136919736.cms?mod=68604",
+      "summary": "Swiss official Helene Budliger Artieda said India and EFTA could meet their commitment before its 15-year deadline. The pact targets $100 billion in FDI and one million jobs, with $29 billion already visible.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "NICSI’s AI modernisation push: Can artificial intelligence transform India’s legacy government systems?",
       "category": "Innovation",
@@ -18,6 +126,87 @@
       "tags": [
         "innovation",
         "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "FTA boost: Piyush Goyal says India's 10 trade deals open access to $60 trillion markets",
+      "category": "Markets",
+      "date": "2026-12-21",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/fta-boost-piyush-goyal-says-indias-10-trade-deals-open-access-to-60-trillion-markets/136919999",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136919983.cms?mod=139126",
+      "summary": "Commerce minister Piyush Goyal says agreements with 39 countries have widened preferential market access, with ongoing negotiations expected to extend it to nearly 75 per cent of the global economy.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Cairo seeks stronger defence manufacturing ties with India: Egypt's Defence Minister",
+      "category": "Innovation",
+      "date": "2026-12-21",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/cairo-seeks-stronger-defence-manufacturing-ties-with-india-egypts-defence-minister/136926659",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136926040.cms?mod=107056",
+      "summary": "Zaher told Singh that the countries’ strategic partnership could unlock industrial opportunities, while pointing to shared security concerns and calling for consultations.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Indian Coast Guard commissions Goa Shipyard-built patrol vessel Aparajit",
+      "category": "Innovation",
+      "date": "2026-12-21",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/indian-coast-guard-commissions-goa-shipyard-built-patrol-vessel-aparajit/136922793",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136922775.cms?mod=2215968",
+      "summary": "The vessel will support maritime law enforcement, coastal security, search and rescue operations and marine environmental protection.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -2502,168 +2691,6 @@
       "tags": [
         "development",
         "et government - smart infrastructure"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India-Canada trade pact to open avenues in nuclear energy, critical tech; boost energy security: CII",
-      "category": "Markets",
-      "date": "2026-12-14",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-canada-trade-pact-to-open-avenues-in-nuclear-energy-critical-tech-boost-energy-security-cii/136731291",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136731465.cms?mod=2674088",
-      "summary": "India and Canada concluded CEPA negotiations, with signing and implementation expected in 2027. The pact aims to raise bilateral trade from $17.5 billion to $50 billion by 2030.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Rajasthan banks on storage, policy incentives to accelerate renewable energy growth",
-      "category": "Development",
-      "date": "2026-12-14",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/rajasthan-banks-on-storage-policy-incentives-to-accelerate-renewable-energy-growth/136729116",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136729178.cms?mod=7331525",
-      "summary": "State targets 10 GW of energy storage by 2030 as it rolls out incentives for developers and addresses transmission bottlenecks, land conversion hurdles and discom debt.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Coastal aquifers face seawater intrusion risk",
-      "category": "Development",
-      "date": "2026-12-14",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/coastal-aquifers-face-seawater-intrusion-risk/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/14163956/AP23293679757861-768x512.jpg",
-      "summary": "Despite the municipal water supply and four yielding borewells in the society, the Challengers Cooperative Housing Society spends hundreds of thousands of rupees on water tankers to meet the society’s water reqiurements. “During the shortfall of water, we depend on water tankers. In the first half of November this year, we ordered 184 water tankers. […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Rising temperatures and erratic rainfall put India’s tea industry under pressure",
-      "category": "Development",
-      "date": "2026-12-14",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/rising-temperatures-and-erratic-rainfall-put-indias-tea-industry-under-pressure/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/14073930/Tea_Garden_nearby_the_park-768x512.jpg",
-      "summary": "A study over three decades has found that rising temperatures and uneven rainfall patterns are shifting the ideal conditions for tea cultivation across four major Indian tea-growing regions posing an immediate threat to the industry and associated livelihoods. Tea growers are not able to rely on the monsoon alone as they once did and the strength […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "BHP And Banjima Sign MoU To Explore Clean Energy Projects In Western Australia",
-      "category": "Innovation",
-      "date": "2026-12-14",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/14/bhp-and-banjima-sign-mou-to-explore-clean-energy-projects-in-western-australia/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/11-2.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> BHP and Banjima Pty Ltd signed an MoU to explore renewable energy projects on Banjima Country in Western Australia’s Pilbara. The partnership aims to support BHP’s electrification and emissions reduction goals while creating lasting economic benefits and participation for the Banjima people. Future projects remain subject to assessment, negotiation and separate agreements. The post BHP And Banjima Sign MoU To Explore Clean Energy Projects In Western Aus",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Meghmani Group Signs 50 MW Renewable Energy PPA With GUVNL",
-      "category": "Innovation",
-      "date": "2026-12-14",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/14/meghmani-group-signs-50-mw-renewable-energy-ppa-with-guvnl/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/meghana.png?fit=1344%2C756&quality=80&ssl=1",
-      "summary": "Meghmani Group has signed a 50 MW Power Purchase Agreement with GUVNL, advancing its renewable energy expansion. The company targets a renewable portfolio of up to 10 GW by 2032, spanning solar, wind, hybrid projects, and battery storage. The agreement supports Gujarat’s clean power needs and aligns with India’s 2030 capacity and 2070 Net Zero goals. The post Meghmani Group Signs 50 MW Renewable Energy PPA With GUVNL appeared first on SolarQuarter .",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
       ],
       "isSample": false,
       "isFeatured": false,
