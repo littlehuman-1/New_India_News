@@ -1,7 +1,142 @@
 {
-  "updatedAt": "2026-12-22T01:42:16.850834+00:00",
+  "updatedAt": "2026-12-22T09:17:05.514041+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Beyond the grid: Building AI-ready, resilient and future-ready power utilities for Viksit Bharat",
+      "category": "Development",
+      "date": "2026-12-22",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/news/beyond-the-grid-building-ai-ready-resilient-and-future-ready-power-utilities-for-viksit-bharat/136940177",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136940533.cms?mod=363837",
+      "summary": "India’s changing energy landscape is bringing new demands for power utilities. At Power Confluence, leading voices from the power sector and technology industry leaders discussed how AI, integrated data architectures and stronger cybersecurity can help utilities navigate the challenges of renewable integration, grid stability, operational efficiency, managing AT&C losses, and becoming future-ready.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Amaravati to become global manufacturing hub for quantum tech products: Official",
+      "category": "Innovation",
+      "date": "2026-12-22",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/amaravati-to-become-global-manufacturing-hub-for-quantum-tech-products-official/136944161",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136943900.cms?mod=2429215",
+      "summary": "Amaravati Quantum Valley will connect researchers, startups, laboratories and industries, accelerating innovation and product development. The event will feature 17 initiatives and 24 agreements, including a 10-qubit superconducting quantum processor.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "IAF inducts indigenous HTT- 40 basic trainer aircraft 'Ankur'",
+      "category": "Innovation",
+      "date": "2026-12-22",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/iaf-inducts-indigenous-htt-40-basic-trainer-aircraft-ankur/136942404",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136942478.cms?mod=472040",
+      "summary": "The Indian Air Force inducted its HTT-40 trainer, Ankur, at Tambaram Air Force Station on Tuesday, with Air Chief Marshal Dixit and Air Marshal Shrinivas attending the ceremony.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "The year climate impacts outpaced climate talks",
+      "category": "Development",
+      "date": "2026-12-22",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/the-year-climate-impacts-outpaced-climate-talks/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/22111959/AP26341524751990-768x512.jpg",
+      "summary": "On November 19, the planet began a spell it had never seen before. Global temperatures rose more than 2°C above pre-industrial levels and stayed there for 12 days in a row. Under the Paris Agreement, countries have pledged to keep global warming well below this threshold. That same day, climate negotiators who were gathered at […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Hoymiles Powers India’s Residential Solar Growth with 600+MW in Microinverter Tender Wins",
+      "category": "Innovation",
+      "date": "2026-12-22",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/22/hoymiles-powers-indias-residential-solar-growth-with-600mw-in-microinverter-tender-wins/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Featured-Image.png?fit=1672%2C941&quality=80&ssl=1",
+      "summary": "Hoymiles surpassed 600 MW in Indian residential solar tender wins in 2026, including a 360 MW partnership supporting Andhra Pradesh’s major rooftop programme. It entered utility-scale energy storage with new 5 MWh and 6.25 MWh systems, expanded distribution partnerships and industry engagement, and strengthened its presence through notable installations and BEE certification. The post Hoymiles Powers India’s Residential Solar Growth with 600+MW in Microinverter Tender Wins appeared first on Sola",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "India's core sector growth slows to 4.5% in November as fertiliser, cement output contracts",
       "category": "Markets",
