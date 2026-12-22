@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:17:05.514041+00:00",
+  "updatedAt": "2026-12-22T17:02:23.777069+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -18,6 +18,60 @@
       "tags": [
         "development",
         "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "PLI schemes generate exports worth ₹15.89 lakh crore, create over 15 lakh jobs: Commerce Ministry",
+      "category": "Markets",
+      "date": "2026-12-22",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/pli-schemes-generate-exports-worth-15-89-lakh-crore-create-over-15-lakh-jobs-commerce-ministry/136947146",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136947405.cms?mod=93504",
+      "summary": "India's Production Linked Incentive (PLI) schemes have generated exports worth ₹15.89 lakh crore and employment for 15.11 lakh people, attracting actual investments exceeding ₹2.82 lakh crore across 14 key sectors, as per a statement by the Ministry of Commerce and Industry.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "About 40% of India's exports may be exempted from US additional tariffs, 53% may face 17% duty: GTRI",
+      "category": "Markets",
+      "date": "2026-12-22",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/about-40-of-indias-exports-may-be-exempted-from-us-additional-tariffs-53-may-face-17-duty-gtri/136946220",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136946188.cms?mod=2058464",
+      "summary": "GTRI says 40 per cent of Indian exports to the US may avoid extra tariffs, while 53 per cent could face a 17 per cent Section 301 duty under the proposed interim deal. Energy, medicines, selected electronics and some farm goods may retain standard MFN rates.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -57,6 +111,168 @@
       }
     },
     {
+      "title": "Need reforms to make Indian firms competitive: Former CEA Subramanian",
+      "category": "Markets",
+      "date": "2026-12-22",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/need-reforms-to-make-indian-firms-competitive-former-cea-subramanian/136948531",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136948606.cms?mod=1210230",
+      "summary": "Former chief economic adviser Krishnamurthy V Subramanian said Indian firms need reforms to offset high operating costs and compete globally. He flagged land, labour, power, logistics and capital, saying states must lead on most changes.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Trade deals part of strategy to boost manufacturing, exports, investments, jobs: Goyal",
+      "category": "Markets",
+      "date": "2026-12-22",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/trade-deals-part-of-strategy-to-boost-manufacturing-exports-investments-jobs-goyal/136947836",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136947900.cms?mod=138734",
+      "summary": "India’s trade agreements aim to advance manufacturing, exports, investment, jobs and competitiveness, Minister Piyush Goyal told Parliament. He said pacts with the United States, European Union and Canada could boost textile exports.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Passport Seva, DigiYatra and eSanjeevani lead citizen experience among India’s digital public platforms: Report",
+      "category": "Innovation",
+      "date": "2026-12-22",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/passport-seva-digiyatra-and-esanjeevani-lead-citizen-experience-among-indias-digital-public-platforms-report/136949038",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136949108.cms?mod=70480",
+      "summary": "Digital Public Infrastructure enters India’s CX rankings in eighth place at 3.35 out of 5, the only sector where service clearly outscores brand; grievance resolution, language access and frontline capability remain the gaps.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Sri Lanka seeks more Indian investment to meet $36 billion export target by 2030",
+      "category": "Markets",
+      "date": "2026-12-22",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/sri-lanka-seeks-more-indian-investment-to-meet-36-billion-export-target-by-2030/136945789",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136945991.cms?mod=71850",
+      "summary": "Sri Lanka seeks Indian investment to help achieve its $36 billion export target by 2030. Bilateral trade reached $5.37 billion in 2025, with imports from India substantially exceeding exports.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "CM Samrat reviews major infrastructure projects under Bihar Gati, calls for faster completion",
+      "category": "Development",
+      "date": "2026-12-22",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/cm-samrat-reviews-major-infrastructure-projects-under-bihar-gati-calls-for-faster-completion/136953185",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136953027.cms?mod=104505",
+      "summary": "CM Samrat Choudhary further asked district magistrates (DMs) and the industries department to speed up the creation of a land bank to ensure land availability for future development projects.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Tenure of joint panel on FCRA Bill extended till last week of Budget session",
+      "category": "Development",
+      "date": "2026-12-22",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/tenure-of-joint-panel-on-fcra-bill-extended-till-last-week-of-budget-session/136947526",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136947657.cms?mod=109214",
+      "summary": "The parliamentary committee reviewing the Foreign Contribution Regulation Amendment Bill has been granted additional time, with its report now expected during the 2027 Budget session.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
       "title": "IAF inducts indigenous HTT- 40 basic trainer aircraft 'Ankur'",
       "category": "Innovation",
       "date": "2026-12-22",
@@ -72,6 +288,87 @@
       "tags": [
         "innovation",
         "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Govt clears ₹638 crore for smart traffic management on 2,447 km of highways in Rajasthan",
+      "category": "Development",
+      "date": "2026-12-22",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/govt-clears-638-crore-for-smart-traffic-management-on-2447-km-of-highways-in-rajasthan/136950529",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136950318.cms?mod=97040",
+      "summary": "The project will use AI-enabled incident detection systems and 25 local control centres to support round-the-clock surveillance and faster emergency response.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "BEL bags ₹440 crore order to supply Shakti electronic warfare systems to Indian Navy",
+      "category": "Innovation",
+      "date": "2026-12-22",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/bel-bags-440-crore-order-to-supply-shakti-electronic-warfare-systems-to-indian-navy/136951315",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136951267.cms?mod=3398779",
+      "summary": "The defence ministry will procure two indigenously developed systems under the contract, which is expected to involve 75 MSMEs.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "PLI schemes attract ₹2.82 lakh crore investment, generate ₹24.77 lakh crore in production: DPIIT year-end report",
+      "category": "Markets",
+      "date": "2026-12-22",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/pli-schemes-attract-2-82-lakh-crore-investment-generate-24-77-lakh-crore-in-production-dpiit-year-end-report/136950775",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136950543.cms?mod=2100304",
+      "summary": "The 14-sector incentive programme has also generated exports of ₹15.89 lakh crore and employment for 15.11 lakh people.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -120,6 +417,60 @@
       "articleUrl": "https://solarquarter.com/2026/12/22/hoymiles-powers-indias-residential-solar-growth-with-600mw-in-microinverter-tender-wins/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Featured-Image.png?fit=1672%2C941&quality=80&ssl=1",
       "summary": "Hoymiles surpassed 600 MW in Indian residential solar tender wins in 2026, including a 360 MW partnership supporting Andhra Pradesh’s major rooftop programme. It entered utility-scale energy storage with new 5 MWh and 6.25 MWh systems, expanded distribution partnerships and industry engagement, and strengthened its presence through notable installations and BEE certification. The post Hoymiles Powers India’s Residential Solar Growth with 600+MW in Microinverter Tender Wins appeared first on Sola",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "REMAKE India 2026 Brings Together Industry Leaders to Accelerate India’s Clean Energy Manufacturing Ambitions",
+      "category": "Innovation",
+      "date": "2026-12-22",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/22/remake-india-2026-brings-together-industry-leaders-to-accelerate-indias-clean-energy-manufacturing-ambitions/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Speaker-at-the-REMAKE-INDIA-lectern.png?fit=1733%2C907&quality=80&ssl=1",
+      "summary": "REMAKE India 2026 concluded in New Delhi on 9–10 December, uniting clean-energy manufacturers, policymakers, investors and technology providers. Organised by FirstVIEW and powered by SolarQuarter and Energy Storage Pro, the event explored PV, battery and hydrogen manufacturing, resilient supply chains, recycling, automation and global competitiveness, while fostering business partnerships and industrial innovation. The post REMAKE India 2026 Brings Together Industry Leaders to Accelerate India’s",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Juno Joule Secures Nearly €30 Million German Government Grant for Green Hydrogen and Ammonia Project in Andhra Pradesh",
+      "category": "Innovation",
+      "date": "2026-12-22",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/22/juno-joule-secures-nearly-e30-million-german-government-grant-for-green-hydrogen-and-ammonia-project-in-andhra-pradesh/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Juno-Joule-Marks-a-Historic-Milestone-for-Indias-Green-Energy-Sector-with-E30-Million-in-Non-Repayable-Capital-Investment-Grant-from-German-Government_Andhra-Pradesh-Pic-1-2.jpg?fit=5000%2C3333&quality=89&ssl=1",
+      "summary": "Juno Joule Marks a Historic Milestone for India’s Green Energy Sector with €30 Million in Non-Repayable Capital Investment Grant from German Government_Andha Pradesh \" /> Juno Joule Europe GmbH has secured a non-repayable grant of up to €29.97 million from Germany’s BMWE for its green hydrogen and ammonia project at Andhra Pradesh’s Pudimadaka hub. Phase I will include a 260 MW electrolyser and 600 TPD ammonia facility, targeting operations by Q4 2029 and exports, particularly to Europe. The pos",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -2340,222 +2691,6 @@
       "tags": [
         "markets",
         "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India and EU set to sign landmark free trade agreement on Wednesday",
-      "category": "Markets",
-      "date": "2026-12-15",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-and-eu-set-to-sign-landmark-free-trade-agreement-on-wednesday/136751359",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136751468.cms?mod=40065",
-      "summary": "India and the European Union are preparing to sign a trade agreement in Brussels that would widen market access and lower tariffs on most exports.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "A tiger’s capture exposes fault lines in wildlife conservation and communication",
-      "category": "Development",
-      "date": "2026-12-15",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/a-tigers-capture-exposes-fault-lines-in-wildlife-conservation-and-communication/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/15130354/Screenshot-2026-12-15-130307-e1797321328912-768x512.png",
-      "summary": "After eight days of intense search, the 12-year-old male tiger, identified as T37 or GFD-22, was finally captured by the Tamil Nadu Forest Department on the morning of December 13. The fear and frenzy surrounding the injured tiger moving around in the Vandalur Reserve Forest, in the suburbs of Chennai, had divided civil society groups, […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Recognising community forest rights has potential for conservation at scale [Commentary]",
-      "category": "Development",
-      "date": "2026-12-15",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/recognising-community-forest-rights-has-potential-for-conservation-at-scale-commentary/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/15115333/4_Nets-set-up-under-a-Mahua-tree-in-Titri-village--768x512.jpeg",
-      "summary": "The Forest Rights Act (FRA) turns 20 this December. One would think that 20 years is long enough for not only the implementation of an Act but also for the dissipation of any knee-jerk opposition to a progressive law. Unfortunately, not only is the implementation of the FRA’s incomplete and virtually stalled, but it also […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Green Energy Stocks Witness Mixed Trading As Select Gains Offset Heavy Selling Pressure (15 December 2026)",
-      "category": "Innovation",
-      "date": "2026-12-15",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/15/green-energy-stocks-witness-mixed-trading-as-select-gains-offset-heavy-selling-pressure-15-december-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/renewable-energy-stock-charts-in-trading-office-6b21343c6de07.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "A person sits at a desk in a glass-walled office surrounded by multiple monitors displaying renewable energy, solar index and wind power charts. Beyond the windows, a dense city skyline is bordered by wind turbines and rows of solar panels under a cool evening sky. The blue-toned scene combines financial monitoring with clean-energy infrastructure, creating a modern, technology-focused atmosphere. \" /> Green energy stocks posted a mixed performance on December 15, 2026, amid a nearly flat Indian",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Mulilo Achieves Financial Close for 77 MW Rooikoppies Battery Storage Project in South Africa",
-      "category": "Innovation",
-      "date": "2026-12-15",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/15/mulilo-achieves-financial-close-for-77-mw-rooikoppies-battery-storage-project-in-south-africa/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/South-Africa.png?fit=1344%2C756&quality=80&ssl=1",
-      "summary": "Mulilo has reached financial close on its 77 MW Rooikoppies Battery Energy Storage System in South Africa, advancing the project toward construction and operation. The facility will store renewable electricity and release it during periods of higher demand, strengthening grid flexibility, supporting solar and wind integration, and contributing to the country’s expanding utility-scale storage infrastructure. The post Mulilo Achieves Financial Close for 77 MW Rooikoppies Battery Storage Project in",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "SWELECT HHV Solar and Caelux Partner to Bring Hybrid-Tandem Solar Modules to India, Targeting Up to 29% Efficiency",
-      "category": "Innovation",
-      "date": "2026-12-15",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/15/swelect-hhv-solar-and-caelux-partner-to-bring-hybrid-tandem-solar-modules-to-india-targeting-up-to-29-efficiency/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Tandem-Solar-Module-Factory-Banner.png?fit=1672%2C941&quality=80&ssl=1",
-      "summary": "SHPV and Caelux have signed a multi-year, multi-gigawatt agreement to develop Hybrid-Tandem solar modules combining perovskite Energy Producing Glass with TOPCon technology. Using SHPV’s 2 GW Coimbatore facility, the partners target efficiencies of up to 29% and 30% more electricity from the same footprint, with Indian commercial production planned for 2028. The post SWELECT HHV Solar and Caelux Partner to Bring Hybrid-Tandem Solar Modules to India, Targeting Up to 29% Efficiency appeared first",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Ceigall India Commissions 23 MW Solar Projects In Maharashtra",
-      "category": "Innovation",
-      "date": "2026-12-15",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/15/ceigall-india-commissions-23-mw-solar-projects-in-maharashtra/",
-      "imageUrl": "",
-      "summary": "\" Ceigall India has commissioned 23 MW of solar capacity in Maharashtra through its subsidiary, bringing operational capacity in the state to 33 MW against a planned 337 MW. The projects in Shrigonda and Kopargaon were completed ahead of schedule, qualifying for MSKVY 2.0 incentives and supporting the company’s renewable energy expansion strategy. The post Ceigall India Commissions 23 MW Solar Projects In Maharashtra appeared first on SolarQuarter .",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "N.A.N. Silox GreenMet Announces INR 1,800 Crore Expansion Investment In Andhra Pradesh, Takes Total Commitment To INR 3,200 Crore",
-      "category": "Innovation",
-      "date": "2026-12-15",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/15/n-a-n-silox-greenmet-announces-inr-1800-crore-expansion-investment-in-andhra-pradesh-takes-total-commitment-to-inr-3200-crore/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Silox.png?fit=1344%2C756&quality=80&ssl=1",
-      "summary": "N.A.N. Silox GreenMet has signed a Memorandum of Understanding (MoU) with the Government of Andhra Pradesh for an additional investment of ₹1,800 crore to expand its battery recycling and battery […] The post N.A.N. Silox GreenMet Announces INR 1,800 Crore Expansion Investment In Andhra Pradesh, Takes Total Commitment To INR 3,200 Crore appeared first on SolarQuarter .",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
       ],
       "isSample": false,
       "isFeatured": false,
