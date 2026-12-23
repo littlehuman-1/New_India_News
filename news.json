@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-23T10:32:55.933398+00:00",
+  "updatedAt": "2026-12-23T18:01:51.176068+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Gujarat CM launches Rabi Krushi Mahotsav, Sujalam Sufalam Jal Abhiyan 3.0",
+      "category": "Development",
+      "date": "2026-12-23",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/gujarat-cm-launches-rabi-krushi-mahotsav-sujalam-sufalam-jal-abhiyan-3-0/136987344",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136987508.cms?mod=6704316",
+      "summary": "Addressing the programme at Gondal in Rajkot district, Gujarat Chief Minister Bhupendra Patel said the Krushi Mahotsav initiative, started in 2005 when Narendra Modi was Chief Minister, had helped Gujarat emerge as a leading state in agricultural development.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "MoD inks ₹440 cr contract to procure Shakti electronic warfare systems for Navy",
       "category": "Innovation",
@@ -246,33 +273,6 @@
       }
     },
     {
-      "title": "Government Strengthens Grid Infrastructure To Integrate 900 GW Of Non-Fossil Energy Capacity By 2035-36",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/government-strengthens-grid-infrastructure-to-integrate-900-gw-of-non-fossil-energy-capacity-by-2035-36/",
-      "imageUrl": "",
-      "summary": "\", }\" /> India is expanding transmission networks, Green Energy Corridors, storage systems and grid-management measures to integrate rapidly growing renewables. Despite 318 GW of non-fossil capacity, PSA and transmission delays affect 33,146 MW of awarded projects, while 24 GW relies on temporary access. Rising wind and solar curtailment underscores the need for faster infrastructure, flexibility and storage. The post Government Strengthens Grid Infrastructure To Integrate 900 GW Of Non-Fossil E",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
       "title": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure",
       "category": "Innovation",
       "date": "2026-12-23",
@@ -309,6 +309,87 @@
       "articleUrl": "https://solarquarter.com/2026/12/23/remake-india-2026-awards-celebrates-the-innovators-and-manufacturing-leaders-powering-indias-clean-energy-future/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/DSC_3470.jpg?fit=4528%2C3024&quality=89&ssl=1",
       "summary": "The inaugural REMAKE India Awards 2026 recognised leading companies and professionals advancing India’s clean energy manufacturing sector. Honours covered technological innovation, manufacturing excellence, automation, components, localisation and indigenous engineering. Winners included Premier Energies, Sungrow, Adani Solar, Vikram Solar and Sineng Electric, highlighting progress towards integrated, self-reliant and globally competitive domestic supply chains. The post REMAKE India 2026 Awards",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "SolarQuarter Power List 2026 – India Edition",
+      "category": "Innovation",
+      "date": "2026-12-23",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/23/solarquarter-power-list-2026-india-edition/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/SolarQuarter_Power_List_2026_India_Full_Feature.pdf-1.png?fit=1414%2C2000&quality=80&ssl=1",
+      "summary": "SolarQuarter’s Power List 2026 – India Edition recognises 21 leaders advancing India’s clean energy transition. Across asset development, technology, executive leadership and manufacturing, the publication profiles innovators driving progress in solar, storage, digital solutions and integrated energy. It celebrates their vision, expertise and execution in building a resilient, competitive and sustainable renewable energy ecosystem. The post SolarQuarter Power List 2026 – India Edition appeared f",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Government Strengthens Grid Infrastructure To Integrate 900 GW Of Non-Fossil Energy Capacity By 2035-36",
+      "category": "Innovation",
+      "date": "2026-12-23",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/23/government-strengthens-grid-infrastructure-to-integrate-900-gw-of-non-fossil-energy-capacity-by-2035-36/",
+      "imageUrl": "",
+      "summary": "\" India is expanding transmission networks, Green Energy Corridors, storage systems and grid-management measures to integrate rapidly growing renewables. Despite 318 GW of non-fossil capacity, PSA and transmission delays affect 33,146 MW of awarded projects, while 24 GW relies on temporary access. Rising wind and solar curtailment underscores the need for faster infrastructure, flexibility and storage. The post Government Strengthens Grid Infrastructure To Integrate 900 GW Of Non-Fossil E",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Nextpower to Provide Solar Trackers for Evren’s 431 MW Project in Andhra Pradesh",
+      "category": "Innovation",
+      "date": "2026-12-23",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/23/nextpower-to-provide-solar-trackers-for-evrens-431-mw-project-in-andhra-pradesh/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Nextpower.jpg?fit=4032%2C2268&quality=89&ssl=1",
+      "summary": "default \" /> Project marks Company’s first utility-scale deployment of terrain-following solar tracker technology in India Nextpower™, a leading provider of clean power technology solutions, announced that it will provide its advanced solar […] The post Nextpower to Provide Solar Trackers for Evren’s 431 MW Project in Andhra Pradesh appeared first on SolarQuarter .",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -2604,87 +2685,6 @@
       "articleUrl": "https://solarquarter.com/2026/12/16/zimbabwe-clean-energy-week-2026-marks-a-successful-fifth-edition-uniting-key-stakeholders-to-drive-industry-dialogue-innovation-and-collaboration-for-a-sustainable-energy-future/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Zimbabwe-Clean-Energy-Week-Highlights.png?fit=1735%2C907&quality=80&ssl=1",
       "summary": "Zimbabwe Clean Energy Week 2026 concluded its fifth edition in Harare, uniting policymakers, regulators, developers, financiers, engineers and industrial users. Discussions focused on utility-scale renewables, storage, distributed energy, rooftop solar, project finance and industrial decarbonisation. Panels and roundtables highlighted grid readiness, customer needs, investment risks and collaboration required to deliver reliable, affordable clean power. The post Zimbabwe Clean Energy Week 2026 M",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "ADB Signs $200 Million Financing Agreement With AU Small Finance Bank To Boost Agricultural Solar And MSME Lending",
-      "category": "Innovation",
-      "date": "2026-12-16",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/16/adb-signs-200-million-financing-agreement-with-au-small-finance-bank-to-boost-agricultural-solar-and-msme-lending/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/10-4.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "ADB and AU Small Finance Bank have signed a $200 million agreement to expand agricultural solar projects and affordable MSME financing in India. Funding will support PM-KUSUM, solar irrigation, businesses in underserved states, and women entrepreneurs. Additional grants and technical assistance will strengthen lending, resilience, employment, rural livelihoods, and inclusive clean-energy development. The post ADB Signs $200 Million Financing Agreement With AU Small Finance Bank To Boost Agricult",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Green Energy Stocks Trade Mixed Amid Broader Market Decline (16 December 2026)",
-      "category": "Innovation",
-      "date": "2026-12-16",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/16/green-energy-stocks-trade-mixed-amid-broader-market-decline-16-december-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/indian-green-energy-market-chart-6b2283f2612e5.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "A modern financial trading office overlooks a city skyline through large windows. Foreground monitors display an Indian Market Snapshot with NIFTY 50, SENSEX, Reliance Industries and TCS figures, while additional screens show stock tables and financial headlines. Glass desks, keyboards, office chairs and a glass of water create a professional, quiet atmosphere, with red and green market indicators providing vivid colour against the cool blue-grey setting. \" /> Green energy stocks traded mixed on",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Intersolar Mexico 2027 Expands Its Focus on Integrated Energy Solutions",
-      "category": "Innovation",
-      "date": "2026-12-16",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/16/intersolar-mexico-2027-expands-its-focus-on-integrated-energy-solutions/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/6b0e962b7d6d7171c65e6b18.jpg?fit=1500%2C1007&quality=89&ssl=1",
-      "summary": "Intersolar Mexico 2027 will expand beyond photovoltaics to showcase integrated energy solutions, including storage, electric mobility and intelligent energy management. Held in Mexico City from 7–9 September 2027, the event will feature dedicated ees, Power2Drive and EM-Power exhibits. The expansion reflects Mexico’s growing renewable generation, battery storage, charging infrastructure and grid investment needs. The post Intersolar Mexico 2027 Expands Its Focus on Integrated Energy Solutions ap",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
