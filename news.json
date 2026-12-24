@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-24T11:47:33.228485+00:00",
+  "updatedAt": "2026-12-24T19:02:09.309518+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Beyond AI pilots: Building the foundations for India's next phase of public-sector transformation",
+      "category": "Innovation",
+      "date": "2026-12-24",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/news/beyond-ai-pilots-building-the-foundations-for-indias-next-phase-of-public-sector-transformation/137006289",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137014596.cms?mod=261744",
+      "summary": "At an ETGovernment roundtable held in association with Microsoft, public-sector leaders explored the foundations for moving AI from pilots to enterprise-wide adoption, including data readiness, security, governance, predictable economics, sovereign choice and measurable public value. The roundtable explored how public institutions at different stages of AI maturity can scale adoption while maintaining accountability, security by design and control over their technology environments.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Online platforms must move beyond traditional business models and become the voice of Indian citizens: Vaishnaw",
+      "category": "Development",
+      "date": "2026-12-24",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/online-platforms-must-move-beyond-traditional-business-models-and-become-the-voice-of-indian-citizens-vaishnaw/137014504",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137014464.cms?mod=2044768",
+      "summary": "IT Minister Ashwini Vaishnaw calls on online service providers to take down harmful content immediately and initiate legal proceedings against perpetrators of sextortion, digital arrest, deepfakes and other cybercrimes targeting women, children and senior citizens.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "India’s infrastructure ambitions demand better planning, smarter technology and policy reforms",
       "category": "Development",
@@ -147,6 +201,33 @@
       "articleUrl": "https://solarquarter.com/2026/12/24/resonia-strengthens-southern-grid-with-1000-mw-udupi-kasargod-transmission-project/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Resonia-Udupi-Kasargod-Power-Project.png?fit=1672%2C941&quality=80&ssl=1",
       "summary": "Resonia Ltd has commissioned a 232-circuit-kilometre transmission project linking Karnataka and Keralam, creating 1,000 MW of power evacuation capacity across five states. The UKTL project includes a 400 kV transmission line, GIS substation and reactors. Technology-led construction and route planning conserved over 6,100 trees while supporting safety, reliability and sustainable development. The post Resonia Strengthens Southern Grid with 1,000 MW Udupi-Kasargod Transmission Project appeared fir",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Redefining Solar Performance in Africa: JinkoSolar’s Joanna Zhuo on Tiger Neo 3.0 and the 2027 Outlook",
+      "category": "Innovation",
+      "date": "2026-12-24",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/24/redefining-solar-performance-in-africa-jinkosolars-joanna-zhuo-on-tiger-neo-3-0-and-the-2027-outlook/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/JinkoSolar-Africa-Growth-Interview-Banner.png?fit=1672%2C941&quality=80&ssl=1",
+      "summary": "JinkoSolar’s Solar Technology Provider of the Year recognition reflects Africa’s growing influence on solar innovation. Its Tiger Neo 3.0 modules address the continent’s heat, dust and challenging conditions while improving yield and reducing lifecycle costs. By 2027, JinkoSolar aims to strengthen bankability, local partnerships, market reach, quality assurance and sustainable solar growth across Sub-Saharan Africa. The post Redefining Solar Performance in Africa: JinkoSolar’s Joanna Zhuo on Tig",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
