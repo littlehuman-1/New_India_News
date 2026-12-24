@@ -1,7 +1,169 @@
 {
-  "updatedAt": "2026-12-24T03:33:00.315785+00:00",
+  "updatedAt": "2026-12-24T11:47:33.228485+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "India’s infrastructure ambitions demand better planning, smarter technology and policy reforms",
+      "category": "Development",
+      "date": "2026-12-24",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/indias-infrastructure-ambitions-demand-better-planning-smarter-technology-and-policy-reforms/137004324",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137004516.cms?mod=1664281",
+      "summary": "AI-led engineering, procurement reforms, skilled manpower and greater private investment can help India overcome project delays, reduce cost overruns and build resilient, high-quality infrastructure.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "FM introduces banking reforms bill to hike FDI in PSU banks; referred to Standing Committee",
+      "category": "Markets",
+      "date": "2026-12-24",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-referred-to-standing-committee/137008561",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137008651.cms?mod=135872",
+      "summary": "It would lift the foreign direct investment cap from 20 to 49 per cent, retain public ownership, and limit individual holdings and voting rights to five per cent without prior Reserve Bank approval.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Industries must focus on quality to benefit from growing trade opportunities: Haryana CM Saini",
+      "category": "Markets",
+      "date": "2026-12-24",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/industries-must-focus-on-quality-to-benefit-from-growing-trade-opportunities-haryana-cm-saini/137003245",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137003433.cms?mod=891690",
+      "summary": "Saini urged Haryana industries to raise quality, packaging and standards to compete globally. He connected Made in India products with entrepreneurs’ role in national development and export growth.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Translating environmental negotiations to action on the ground [Commentary]",
+      "category": "Development",
+      "date": "2026-12-24",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/translating-environmental-negotiations-to-action-on-the-ground-commentary/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/23201129/Machine_cleaning_water_weed_in_Powai_Lake_Mumbai-768x512.jpg",
+      "summary": "In 2016, I authored a report for the United Nations Environment Programme (UNEP) focusing on the need for enhancing cooperation and synergies among the Multilateral Environmental Agreements (MEAs) belonging to Rio, biodiversity and chemical clusters. That same year, a paper I wrote on the role of multilateral environmental agreements in achieving the Sustainable Development Goals […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India’s Energy Storage Tendering Nearly Doubles to 197 GWh in 2026, Tariffs Stabilise Under VGF: Report",
+      "category": "Innovation",
+      "date": "2026-12-24",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/24/indias-energy-storage-tendering-nearly-doubles-to-197-gwh-in-2026-tariffs-stabilise-under-vgf-report/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/battery-storage-facility-in-india-at-sunrise-6b2cd88c68d3d.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "A fenced grid-scale battery energy storage facility occupies the foreground, with rows of white and dark container units connected by visible overhead and ground-level conduits. Solar panels, electrical substations and numerous high-voltage pylons extend across the surrounding dry, shrub-covered landscape. The low setting sun casts warm golden light across distant hills, while layered clouds create a dramatic blue, peach and orange sky. \" /> India’s energy storage market took a major step toward",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Resonia Strengthens Southern Grid with 1,000 MW Udupi-Kasargod Transmission Project",
+      "category": "Innovation",
+      "date": "2026-12-24",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/24/resonia-strengthens-southern-grid-with-1000-mw-udupi-kasargod-transmission-project/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Resonia-Udupi-Kasargod-Power-Project.png?fit=1672%2C941&quality=80&ssl=1",
+      "summary": "Resonia Ltd has commissioned a 232-circuit-kilometre transmission project linking Karnataka and Keralam, creating 1,000 MW of power evacuation capacity across five states. The UKTL project includes a 400 kV transmission line, GIS substation and reactors. Technology-led construction and route planning conserved over 6,100 trees while supporting safety, reliability and sustainable development. The post Resonia Strengthens Southern Grid with 1,000 MW Udupi-Kasargod Transmission Project appeared fir",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Gujarat CM launches Rabi Krushi Mahotsav, Sujalam Sufalam Jal Abhiyan 3.0",
       "category": "Development",
@@ -585,6 +747,33 @@
       "tags": [
         "innovation",
         "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Goa launches AI-powered citizen help kiosks to simplify access to government schemes and services",
+      "category": "Innovation",
+      "date": "2026-12-22",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/goa-launches-ai-powered-citizen-help-kiosks-to-simplify-access-to-government-schemes-and-services/136941454",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/136941492.cms?mod=104899",
+      "summary": "Goa has launched multilingual AI-powered citizen help kiosks and QR-based digital services to simplify access to government schemes, bridge language barriers and reduce visits to government offices.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
       ],
       "isSample": false,
       "isFeatured": false,
