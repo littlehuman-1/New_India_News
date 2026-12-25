@@ -1,7 +1,142 @@
 {
-  "updatedAt": "2026-12-24T23:41:13.737941+00:00",
+  "updatedAt": "2026-12-25T06:35:21.638544+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "India’s remarkable biodiversity discoveries in 2026",
+      "category": "Development",
+      "date": "2026-12-25",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/indias-remarkable-biodiversity-discoveries-in-2026/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/09055113/Image-13-2048x1201-1-768x512.jpg",
+      "summary": "A frog that had not been seen for four decades. A plant that resurfaced after 180 years. Two tiny, blind fish found in wells. And a spider living in grasslands that are often dismissed as barren. These are among the discoveries and rediscoveries that were added to India’s biodiversity records in 2026. From the Western […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "SECI Awards 1,200 MW FDRE Capacity At Tariffs Between ₹6.12 and ₹6.15/kWh",
+      "category": "Innovation",
+      "date": "2026-12-25",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/25/seci-awards-1200-mw-fdre-capacity-at-tariffs-between-%e2%82%b96-12-and-%e2%82%b96-15-kwh/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/solar-power-park-at-sunrise-with-distant-wind-turbines-6b2e086192bf4.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "An expansive solar farm covers the foreground and middle distance, with long, orderly rows of blue photovoltaic panels following the gently rolling terrain. The sun is setting near the horizon, casting warm golden light across the panels and surrounding grassland. A line of wind turbines stands in the distance beneath a softly clouded sky, highlighting a broad renewable energy landscape. \" /> SECI has awarded its 1,200 MW Tranche X FDRE tender to seven developers at tariffs ranging from ₹6.12 to",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India Meets Record 271 GW Peak Power Demand As Energy Shortage Falls To 0.2% In 2026",
+      "category": "Innovation",
+      "date": "2026-12-25",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/25/india-meets-record-271-gw-peak-power-demand-as-energy-shortage-falls-to-0-2-in-2026/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Capture-1-1.png?fit=1344%2C756&quality=80&ssl=1",
+      "summary": "India’s power sector made substantial progress in 2026, meeting record demand while reducing energy shortages to 0.2%. Installed capacity surpassed 563 GW, with renewables driving expansion and non-fossil sources reaching 55.45%. Investments in storage, transmission, hydropower, distribution reforms, smart metering, and cybersecurity strengthened reliability, access, efficiency, and future readiness. The post India Meets Record 271 GW Peak Power Demand As Energy Shortage Falls To 0.2% In 2026 ap",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Ministry Of Power Introduces National Electricity Data Sharing Framework 2026 To Strengthen Power Sector Data Governance",
+      "category": "Innovation",
+      "date": "2026-12-25",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/25/ministry-of-power-introduces-national-electricity-data-sharing-framework-2026-to-strengthen-power-sector-data-governance/",
+      "imageUrl": "",
+      "summary": "Representational image. Credit: Canva \" /> India’s Ministry of Power introduced the voluntary National Electricity Data Sharing Framework, 2026, to enable secure, transparent and standardised electricity-sector data exchange. It establishes dataset classifications, machine-readable formats, APIs and governance committees, while promoting AI innovation and domestic startups. The framework requires compliance with data-protection and cybersecurity laws and regulations. The post Ministry Of Power I",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India Achieves 569 GW Power Capacity, Targets 1,121 GW by 2035-36",
+      "category": "Innovation",
+      "date": "2026-12-25",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/25/india-achieves-569-gw-power-capacity-targets-1121-gw-by-2035-36/",
+      "imageUrl": "",
+      "summary": "\", }\" /> India’s power sector has shifted from deficit to sufficiency, with installed capacity reaching 569 GW by November 2026 and energy shortages nearly eliminated. Planning projects 1,121 GW capacity by FY 2035-36 to meet rising demand. Government initiatives support storage, renewables, transmission, distribution modernization, electrification, and improved daily electricity availability nationwide. The post India Achieves 569 GW Power Capacity, Targets 1,121 GW by 2035-36 appeared first on",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Beyond AI pilots: Building the foundations for India's next phase of public-sector transformation",
       "category": "Innovation",
@@ -381,33 +516,6 @@
       }
     },
     {
-      "title": "India’s Renewable Energy Outlook 2027: Industry Leaders Highlight Energy Storage, Grid Integration And Domestic Manufacturing After Record Growth In 2026",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/indias-renewable-energy-outlook-2027-industry-leaders-highlight-energy-storage-grid-integration-and-domestic-manufacturing-after-record-growth-in-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/india-renewable-energy-outlook-for-2027-6b2b861cb4803.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "A large illuminated infographic stands in a renewable energy landscape featuring solar panels, wind turbines and battery storage units beneath a bright blue sky. It presents India’s 2027 renewable energy outlook, including projected solar, wind, small hydro and biomass capacity targets, renewable shares in installed capacity, investment growth and job creation. The right panel highlights national green hydrogen, battery storage, grid modernisation, domestic manufacturing incentives and improved ",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
       "title": "India Achieves 318.48 GW Non-Fossil Capacity, Advances Towards 500 GW Target By 2030",
       "category": "Innovation",
       "date": "2026-12-23",
@@ -579,6 +687,33 @@
       "articleUrl": "https://solarquarter.com/2026/12/23/solarquarter-power-list-2026-india-edition/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/SolarQuarter_Power_List_2026_India_Full_Feature.pdf-1.png?fit=1414%2C2000&quality=80&ssl=1",
       "summary": "SolarQuarter’s Power List 2026 – India Edition recognises 21 leaders advancing India’s clean energy transition. Across asset development, technology, executive leadership and manufacturing, the publication profiles innovators driving progress in solar, storage, digital solutions and integrated energy. It celebrates their vision, expertise and execution in building a resilient, competitive and sustainable renewable energy ecosystem. The post SolarQuarter Power List 2026 – India Edition appeared f",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India’s Renewable Energy Outlook 2027: Industry Leaders Highlight Energy Storage, Grid Integration And Domestic Manufacturing After Record Growth In 2026",
+      "category": "Innovation",
+      "date": "2026-12-23",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/23/indias-renewable-energy-outlook-2027-industry-leaders-highlight-energy-storage-grid-integration-and-domestic-manufacturing-after-record-growth-in-2026/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/india-renewable-energy-outlook-for-2027-6b2b861cb4803.jpg?fit=1376%2C768&quality=89&ssl=1",
+      "summary": "A large illuminated infographic stands in a renewable energy landscape featuring solar panels, wind turbines and battery storage units beneath a bright blue sky. It presents India’s 2027 renewable energy outlook, including projected solar, wind, small hydro and biomass capacity targets, renewable shares in installed capacity, investment growth and job creation. The right panel highlights national green hydrogen, battery storage, grid modernisation, domestic manufacturing incentives and improved",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -2172,492 +2307,6 @@
       "articleUrl": "https://solarquarter.com/2026/12/18/tata-power-solaroof-expands-community-led-rooftop-solar-initiative-across-100-indian-villages/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/8.png?fit=1200%2C675&quality=80&ssl=1",
       "summary": "Representational image. Credit: Canva \" /> Tata Power Solaroof, part of Tata Power Renewable Energy Limited (TPREL), is expanding its community-driven rooftop solar initiative, ‘Mera Gaon Mera Solar’, to accelerate clean energy adoption across rural India. […] The post Tata Power Solaroof Expands Community-Led Rooftop Solar Initiative Across 100+ Indian Villages appeared first on SolarQuarter .",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "From legacy supplier to engineering partner: The next move for TIL in Indian defence",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/news/from-legacy-supplier-to-engineering-partner-the-next-move-for-til-in-indian-defence/136813969",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136814323.cms?mod=233671",
-      "summary": "TIL has created a defence unit to deepen its engineering role in support of India’s armed forces. The company has supplied systems to programmes such as Akash and Pinaka, and its equipment helps transport and replenish missiles. After board approval in 2025, TIL secured orders for about 170 cranes. It now aims to develop equipment, modernize platforms, build partnerships and pursue exports backed by India-ready designs and lifecycle support.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "EU Foreign Policy Chief Kallas calls for deeper EU-India defence ties to counter 'coercive' power politics",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/eu-foreign-policy-chief-kallas-calls-for-deeper-eu-india-defence-ties-to-counter-coercive-power-politics/136815435",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136815526.cms?mod=32350",
-      "summary": "EU foreign policy chief Kaja Kallas has said India and Europe face interconnected security challenges, particularly due to China's growing military and economic influence in the Indo-Pacific. She called for stronger defence cooperation, intelligence sharing and joint efforts to protect maritime trade routes.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Karnataka Minister calls for cross-platform intelligence sharing to counter AI-enabled job scams",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "ET Government - Technology",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/karnataka-minister-calls-for-cross-platform-intelligence-sharing-to-counter-ai-enabled-job-scams/136812063",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136812143.cms?mod=405857",
-      "summary": "Karnataka minister Priyank Kharge urged platforms and police to share intelligence against AI-enabled deceptive recruitment. He cited reports of a network using more than 60 digital platforms across 20 countries to recruit jobseekers.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - technology"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "EU nations keen to attract young Indian talent; Goyal cites workers' law-abiding conduct",
-      "category": "Markets",
-      "date": "2026-12-17",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/eu-nations-keen-to-attract-young-indian-talent-goyal-cites-workers-law-abiding-conduct/136811101",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136811220.cms?mod=2678744",
-      "summary": "Goyal said EU countries sought Indian workers, pointing to their compliance with local laws and return after assignments. The India-EU agreement established mobility pathways but left migration rules under national control.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Aadhaar App crosses 8.5 crore downloads, over 1 crore residents update mobile numbers digitally",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "ET Government - Digital India",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/aadhaar-app-crosses-8-5-crore-downloads-over-1-crore-residents-update-mobile-numbers-digitally/136807293",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136807351.cms?mod=1185035",
-      "summary": "With 8.5 crore downloads, the Aadhaar App has facilitated over 1 crore mobile number updates, 26 lakh address updates and 5.6 crore biometric lock and unlock transactions, expanding digital self-service.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - digital india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Kerala turns 44 rivers and dams into economic engines under new water policy",
-      "category": "Development",
-      "date": "2026-12-17",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/kerala-turns-44-rivers-and-dams-into-economic-engines-under-new-water-policy/136824815",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136824846.cms?mod=147950",
-      "summary": "Chief Minister V D Satheesan emphasised that Kerala’s 600-km coastline, 44 rivers, and network of lakes represent immense economic and social capital that must be preserved, maintained, and modernised.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Eastern India must emerge as a major engine of economic growth: Vice-President Radhakrishnan",
-      "category": "Development",
-      "date": "2026-12-17",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/eastern-india-must-emerge-as-a-major-engine-of-economic-growth-vice-president-radhakrishnan/136807770",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136807812.cms?mod=1073213",
-      "summary": "Vice-President C. P. Radhakrishnan called for Eastern India’s industrial transformation, stronger industry-government partnerships, local enterprise development and industry-aligned skill development.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India concludes 3 major trade agreements in 6 days, says Goyal",
-      "category": "Markets",
-      "date": "2026-12-17",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-concludes-3-major-trade-agreements-in-6-days-says-goyal/136811249",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136811312.cms?mod=119828",
-      "summary": "Canada talks concluded December 12, followed by the first tranche of a US trade agreement on December 14. India and the EU signed legal documents completing their free trade agreement on December 16.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Minister Mons Joseph unveils Keralam Water Conclave 2027 logo, outlines policy roadmap",
-      "category": "Development",
-      "date": "2026-12-17",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/minister-mons-joseph-unveils-keralam-water-conclave-2027-logo-outlines-policy-roadmap/136825049",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136825116.cms?mod=250686",
-      "summary": "Co-hosted with ETGovernment in Kochi in February 2027 under the theme “Reimagining Actionable Sustainability,” the conclave builds toward a new state water policy ahead of World Water Day.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India’s FY28 capex to retain its focus on electricity, roads and highways: Axis Bank",
-      "category": "Markets",
-      "date": "2026-12-17",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-fy28-capex-to-retain-its-focus-on-electricity-roads-and-highways-axis-bank/136820404",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136820364.cms?mod=259910",
-      "summary": "The bank projects 7.2 per cent GDP growth in FY28, another 50 bps RBI rate hike to 6.50%, and the rupee weakening to 100 against the US dollar by Dec 2027.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Not in my backyard, say Maharashtra villagers to chemical plant",
-      "category": "Development",
-      "date": "2026-12-17",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/not-in-my-backyard-say-maharashtra-villagers-to-chemical-plant/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/17104835/2-1-768x512.jpg",
-      "summary": "Fifty seven-year-old Sandeep Ghag was at work late last year when a viral video caught his attention. It was about a chemical company that manufactures per- and poly-fluoro alkyl substances (PFAS), also known as “forever chemicals”, near his village, Songaon, in Maharashtra’s Ratnagiri district. The video cited a Guardian investigation in late 2025 on Miteni, […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "CERC Classifies Indian Railways As Embedded Entity In DVC Area, Directs Review Of Deviation Charges",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/17/cerc-classifies-indian-railways-as-embedded-entity-in-dvc-area-directs-review-of-deviation-charges/",
-      "imageUrl": "",
-      "summary": "Representational image. Credit: Canva \" /> CERC ruled that Indian Railways is an embedded, not regional, entity within DVC’s network. Its deviation charges remain governed by the 2017 bilateral agreement, subject to regulations. CERC directed DVC to file a stakeholder-inclusive petition examining fair charge allocation, considering regional and individual deviations, market purchases, and surplus power. The post CERC Classifies Indian Railways As Embedded Entity In DVC Area, Directs Review Of De",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Masdar And ScottishPower Deliver First Power From 1.4 GW East Anglia THREE Offshore Windfarm To UK Grid",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/17/masdar-and-scottishpower-deliver-first-power-from-1-4-gw-east-anglia-three-offshore-windfarm-to-uk-grid/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/08/Website-blog-banner-design-2026-08-31T120522.224.jpg?fit=2240%2C1260&quality=89&ssl=1",
-      "summary": "ScottishPower Renewables and Masdar have delivered first power from the 1.4 GW East Anglia THREE offshore windfarm, with full operation expected soon. Using HVDC technology, the £4 billion project will power over 1.3 million UK homes, strengthen energy security, support clean-energy targets, create jobs and stimulate substantial UK supply-chain investment. The post Masdar And ScottishPower Deliver First Power From 1.4 GW East Anglia THREE Offshore Windfarm To UK Grid appeared first on SolarQuart",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "ACME Solar Commissions 25.59 MW/102.36 MWh Battery Storage Capacity in Rajasthan",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/17/acme-solar-commissions-25-59-mw-102-36-mwh-battery-storage-capacity-in-rajasthan/",
-      "imageUrl": "",
-      "summary": "Representational image. Credit: Canva \" /> ACME Solar Holdings has commissioned 25.59 MW/102.36 MWh of battery storage in Rajasthan through its subsidiary, ACME Hybrid Urja. The facility, part of a larger NHPC-backed FDRE project, began operations on December 16, 2026. It raises the subsidiary’s cumulative commissioned storage capacity to 89.37 MW/357.48 MWh, supporting renewable integration. The post ACME Solar Commissions 25.59 MW/102.36 MWh Battery Storage Capacity in Rajasthan appeared first",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "AirTrunk And European Energy Advance 650 MW Renewable Energy And Storage Projects In Victoria",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/17/airtrunk-and-european-energy-advance-650-mw-renewable-energy-and-storage-projects-in-victoria/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/renewable-energy-projects-with-battery-storage-facilities-6b23dd985acf0.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "An aerial view shows a large solar farm, rows of wind turbines and a battery energy storage facility on a grassy coastal site. The storage compound contains numerous grey containers, electrical equipment and access roads, with power lines connecting the installation. The low sun casts warm golden light across the panels, while blue and purple clouds create a dramatic sunset sky over the sea and distant cliffs. \" /> AirTrunk and European Energy Australia will advance two Victorian renewable proje",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Indian Green Energy Stocks See Selective Buying As Top Gainer Rises 4.05% On December 17",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/17/indian-green-energy-stocks-see-selective-buying-as-top-gainer-rises-4-05-on-december-17/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/animated-green-energy-stock-market-scene-without-company-6b23ca25daa0a.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "A colourful editorial illustration presents an ornate market board titled “December 17: India Green Energy Index – Mixed Trade”. The board compares Insolation Energy, Borosil Renewables, IEX and Adani Green using solar panels, wind turbines, arrows and contrasting green and red charts, including gains of +30% and +35% and declines of -25%, -10% and -3%. Investors and members of the public hold tablets in a landscaped Indian urban plaza, surrounded by trees, modern buildings, solar panels, wind t",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "POWERGRID Acquires Maharashtra Transmission Project SPV For INR 4.18 Crore",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/17/powergrid-acquires-maharashtra-transmission-project-spv-for-inr-4-18-crore/",
-      "imageUrl": "",
-      "summary": "Representational image. Credit: Canva \" /> Power Grid Corporation of India Limited acquired 100% of Pune West Power Transmission Limited for approximately ₹4.18 crore on December 15, 2026. The SPV will develop a 765/400 kV GIS substation and associated transmission lines in Maharashtra. The project aims to strengthen electricity transmission capacity and network reliability, subject to MERC approvals. The post POWERGRID Acquires Maharashtra Transmission Project SPV For INR 4.18 Crore appeared fi",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "YESS Power Signs 140 MW/280 MWh Battery Storage Contract In Romania",
-      "category": "Innovation",
-      "date": "2026-12-17",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/17/yess-power-signs-140-mw-280-mwh-battery-storage-contract-in-romania/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/YESS-Power-site-picture.png?fit=1287%2C720&quality=80&ssl=1",
-      "summary": "YESS Power will develop a 140 MW/280 MWh standalone battery storage project near Calafat, Romania, for operation by June 2027. Using Cubenergy technology, the company will provide engineering, integration, installation, commissioning, and maintenance. The project supports renewable integration and grid flexibility while advancing YESS Power’s goal of securing 1 GWh of Romanian storage capacity by 2027. The post YESS Power Signs 140 MW/280 MWh Battery Storage Contract In Romania appeared first on",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
