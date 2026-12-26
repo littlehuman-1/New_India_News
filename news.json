@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-26T01:27:03.723674+00:00",
+  "updatedAt": "2026-12-26T07:37:15.395222+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Bangladesh’s J-10CE fighter deal with China: A new strategic challenge on India’s eastern flank",
+      "category": "Innovation",
+      "date": "2026-12-26",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/bangladeshs-j-10ce-fighter-deal-with-china-a-new-strategic-challenge-on-indias-eastern-flank/137052124",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137052165.cms?mod=173488",
+      "summary": "Bangladesh’s procurement of Chinese J-10CE fighters amid domestic political instability deepens Beijing’s military influence and presents new strategic and security challenges for India’s eastern flank.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Railways Bill proposes ₹3,000 on-the-spot fine for linen theft",
+      "category": "Development",
+      "date": "2026-12-26",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/railways-bill-proposes-3000-on-the-spot-fine-for-linen-theft/137054699",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137054688.cms?mod=891667",
+      "summary": "The proposed Railways Amendment Bill would target theft and damage with penalties for stealing linen, stone-pelting, obstructing trains, setting fires, and placing objects or appliances near operations.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India-UK trade deal implementation strengthens bilateral ties in 2026",
+      "category": "Markets",
+      "date": "2026-12-26",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-uk-trade-deal-implementation-strengthens-bilateral-ties-in-2026/137055012",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137055180.cms?mod=71732",
+      "summary": "In 2026, India and Britain strengthened trade ties even as policy and market-access challenges persisted. The CETA agreement took effect in July, allowing Indian goods to enter Britain duty-free.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Govt proposes messaging app interoperability, user verification to curb fake accounts",
+      "category": "Innovation",
+      "date": "2026-12-26",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/govt-proposes-messaging-app-interoperability-user-verification-to-curb-fake-accounts/137054023",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137054065.cms?mod=149971",
+      "summary": "The government has proposed rules that could let users in India exchange messages across different apps and keep access when moving between providers.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Mizoram’s counter-insurgency centre has trained over 4.36 lakh defence, security personnel",
       "category": "Innovation",
