@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-26T23:51:24.670675+00:00",
+  "updatedAt": "2026-12-27T06:06:57.688168+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation",
+      "category": "Innovation",
+      "date": "2026-12-27",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/does-india-need-an-ai-law-meity-opens-debate-on-safety-accountability-and-innovation/137075751",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137075766.cms?mod=114966",
+      "summary": "MeitY’s consultation paper examines the need for dedicated AI legislation, developer accountability, autonomous agent safeguards and critical infrastructure protection while preserving innovation.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Bangladesh’s J-10CE fighter deal with China: A new strategic challenge on India’s eastern flank",
       "category": "Innovation",
@@ -1989,141 +2016,6 @@
       "tags": [
         "innovation",
         "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip design",
-      "category": "Innovation",
-      "date": "2026-12-19",
-      "source": "ET Government - Technology",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/ashwini-vaishnaw-launches-design-pillar-under-semicon-2-0-to-boost-indigenous-chip-design/136871605",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136871652.cms?mod=73814",
-      "summary": "Ashwini Vaishnaw launched Semicon 2.0's Design Pillar, setting targets for India's chip-design workforce and companies. The programme aims for India to hold 40 per cent of global chip-design jobs by 2032. It also seeks an Indian chip-design company among the world's five largest by 2037, according to MeitY.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - technology"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "L Murugan discusses Tamil Nadu Defence Industrial Corridor investment and job creation with Rajnath Singh",
-      "category": "Innovation",
-      "date": "2026-12-19",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/l-murugan-discusses-tamil-nadu-defence-industrial-corridor-investment-and-job-creation-with-rajnath-singh/136869599",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136869666.cms?mod=52569",
-      "summary": "In Delhi, L. Murugan met Defence Minister Rajnath Singh to discuss speeding up Tamil Nadu’s Defence Industrial Corridor. They reviewed implementation plans, investment opportunities, defence manufacturers and infrastructure needs.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Fadnavis invites global Hindu entrepreneurs to invest in Maharashtra; calls for ethical AI use",
-      "category": "Markets",
-      "date": "2026-12-19",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/fadnavis-invites-global-hindu-entrepreneurs-to-invest-in-maharashtra-calls-for-ethical-ai-use/136869815",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136869889.cms?mod=2291281",
-      "summary": "Fadnavis called on entrepreneurs and business leaders worldwide to invest in Maharashtra and help drive its next phase of growth. He noted that the state’s economy had reached $660 billion, with a target of $1 trillion by 2030.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "UIDAI’s deactivation of 3 crore Aadhaar numbers puts the focus on digital identity integrity",
-      "category": "Innovation",
-      "date": "2026-12-19",
-      "source": "ET Government - Digital India",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/uidais-deactivation-of-3-crore-aadhaar-numbers-puts-the-focus-on-digital-identity-integrity/136871074",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136871203.cms?mod=2043566",
-      "summary": "UIDAI’s deactivation of over three crore Aadhaar numbers of deceased individuals highlights the importance of digital identity management, fraud prevention, welfare efficiency and database interoperability.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - digital india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Semicon 2.0: India turns state investor to build domestic chip design and intellectual property",
-      "category": "Innovation",
-      "date": "2026-12-19",
-      "source": "ET Government - Digital India",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/semicon-2-0-india-turns-state-investor-to-build-domestic-chip-design-and-intellectual-property/136867228",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136867259.cms?mod=25596",
-      "summary": "Semicon 2.0 combines government equity investment, seed funding, royalty financing and sales-linked incentives to strengthen domestic semiconductor IP ownership and accelerate commercial deployment.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - digital india"
       ],
       "isSample": false,
       "isFeatured": false,
