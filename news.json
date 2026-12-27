@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-27T06:06:57.688168+00:00",
+  "updatedAt": "2026-12-27T13:44:17.602257+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "CM Shivakumar launches online TDR exchange platform in Karnataka",
+      "category": "Development",
+      "date": "2026-12-27",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/cm-shivakumar-launches-online-tdr-exchange-platform-in-karnataka/137078787",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137079311.cms?mod=128528",
+      "summary": "The initiative is expected to facilitate the transparent transfer and utilisation of development rights, while enabling property owners who surrender land for public infrastructure projects to receive compensation through TDR.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation",
       "category": "Innovation",
@@ -18,6 +45,87 @@
       "tags": [
         "innovation",
         "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India Inc's export push gathers steam in 2026 as electronics, engineering goods lead the charge",
+      "category": "Markets",
+      "date": "2026-12-27",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-incs-export-push-gathers-steam-in-2026-as-electronics-engineering-goods-lead-the-charge/137079377",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137079366.cms?mod=2100304",
+      "summary": "India's total exports reached $645.07 billion during April-November 2026-27, registering a growth of 15.26 per cent over $559.69 billion in the corresponding period of the previous financial year.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5",
+      "category": "Markets",
+      "date": "2026-12-27",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/govt-to-draw-up-action-plan-to-boost-fta-utilisation-plans-month-long-outreach-from-jan-5/137077425",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137077363.cms?mod=162370",
+      "summary": "Sessions will unpack tariffs, product eligibility, origin criteria, standards, certification, labelling and customs, supported by government bodies, diplomatic missions and industry groups.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Railway connectivity to reach Bilawar-Basohli-Bani-Bhaderwah belt of J&K soon? Jitendra Singh takes up proposal with Vaishnaw",
+      "category": "Development",
+      "date": "2026-12-27",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/railway-connectivity-to-reach-bilawar-basohli-bani-bhaderwah-belt-of-jk-soon-jitendra-singh-takes-up-proposal-with-vaishnaw/137082479",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137082464.cms?mod=2126759",
+      "summary": "Final Location Surveys for two proposed railway lines in Jammu & Kashmir are being sanctioned, Dr. Jitendra Singh said.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
       ],
       "isSample": false,
       "isFeatured": false,
