@@ -1,7 +1,223 @@
 {
-  "updatedAt": "2026-12-28T03:01:27.441393+00:00",
+  "updatedAt": "2026-12-28T11:59:19.645419+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Manipur must contribute actively to Viksit Bharat 2047 vision: CM",
+      "category": "Markets",
+      "date": "2026-12-28",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/manipur-must-contribute-actively-to-viksit-bharat-2047-vision-cm/137106923",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137107133.cms?mod=5881582",
+      "summary": "Manipur Chief Minister Y Khemchand Singh observed that the government alone cannot provide employment to every household and stressed the need to develop different sectors of the economy to create sustainable livelihood opportunities and alternative sources of income.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
+      "category": "Innovation",
+      "date": "2026-12-28",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/137103480",
+      "imageUrl": "https://etimg.etb2bimg.com/thumb/img-size-14021/137103480.cms",
+      "summary": "IT Secretary S. Krishnan said cybersecurity remained a government priority across financial and other sectors, with resources promised. Recent cyber incidents at Indian banks raised concerns and sparked discussions at RBI meetings.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Govt introduces Bill to modernise Tobacco Board, ease regulatory burden on farmers",
+      "category": "Development",
+      "date": "2026-12-28",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/govt-introduces-bill-to-modernise-tobacco-board-ease-regulatory-burden-on-farmers/137102930",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137103020.cms?mod=136710",
+      "summary": "The government introduced a bill in the Lok Sabha to amend the Tobacco Board Act, 1975, on Monday. The proposal sought to update regulation, improve governance, simplify compliance and address challenges faced by tobacco farmers.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India-Argentina trade nears $7 billion in 2026 as ties deepen in lithium, energy and agriculture",
+      "category": "Markets",
+      "date": "2026-12-28",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/india-argentina-trade-nears-7-billion-in-2026-as-ties-deepen-in-lithium-energy-and-agriculture/137098604",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137098630.cms?mod=23191",
+      "summary": "India and Argentina recorded $7 billion in trade in 2026, deepening ties in agriculture, energy and critical minerals. Ambassador Mariano Caucino cited complementary economies, shared values and growing alignment.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Trade topping on a turbulent year marked by US tariff threats, anti-India rhetoric",
+      "category": "Markets",
+      "date": "2026-12-28",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/trade-topping-on-a-turbulent-year-marked-by-us-tariff-threats-anti-india-rhetoric/137098793",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137098837.cms?mod=172866",
+      "summary": "India and the United States announced an interim trade framework in 2026 after tariff disputes. Talks resumed when the Supreme Court invalidated tariff authority, prompting Washington to explore alternatives.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Industrial production growth slips to 2.8% in Nov: Govt data",
+      "category": "Markets",
+      "date": "2026-12-28",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/industrial-production-growth-slips-to-2-8-in-nov-govt-data/137107914",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137107819.cms?mod=496932",
+      "summary": "In the Manufacturing sector, 13 out of 23 industry groups have recorded positive growth in November 2026 over the same period last year.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "The short-toed snake eagle’s reptile appetite extends beyond just snakes",
+      "category": "Development",
+      "date": "2026-12-28",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/the-short-toed-snake-eagles-reptile-appetite-extends-beyond-just-snakes/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/28124211/Nest-camera-showing-an-adult-male-short-toed-snake-eagle-delivering-a-snake-768x512.jpg",
+      "summary": "The short-toed snake eagle (Circaetus gallicus) is a specialist reptile predator, but its feeding ecology in India’s arid landscapes remains poorly understood. A new study from the Thar Desert’s Pokhran landscape examines the bird’s feeding ecology and local perceptions of its role, with implications for conserving both the raptor and its habitat. “While the short-toed […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "LONGi Signs 20 MW Hi-MO X10 Solar Module Supply Agreements with Strategic Partner Global in Oman",
+      "category": "Innovation",
+      "date": "2026-12-28",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/28/longi-signs-20-mw-hi-mo-x10-solar-module-supply-agreements-with-strategic-partner-global-in-oman/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Global.jpeg?fit=1920%2C1080&quality=89&ssl=1",
+      "summary": "LONGi Solar and Omani partner Global have signed agreements for 20 MW of Hi-MO X10 solar modules, strengthening cooperation in Oman’s expanding renewable energy market. Featuring advanced Back Contact technology, the modules deliver high efficiency by reducing front-side shading. The partnership supports reliable solar projects, wider technology adoption and Oman’s transition to clean energy. The post LONGi Signs 20 MW Hi-MO X10 Solar Module Supply Agreements with Strategic Partner Global in Oma",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "CM Shivakumar launches online TDR exchange platform in Karnataka",
       "category": "Development",
