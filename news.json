@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-29T04:48:01.303176+00:00",
+  "updatedAt": "2026-12-29T13:48:34.277180+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Gadkari's two amendment bills referred to standing committee",
+      "category": "Development",
+      "date": "2026-12-29",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/gadkaris-two-amendment-bills-referred-to-standing-committee/137133885",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137134049.cms?mod=93678",
+      "summary": "The Lok Sabha has sent two proposed bills on highways and motor vehicles to a parliamentary committee for review. Introduced by Minister Nitin Gadkari on Monday, the measures address land acquisition, compensation deadlines, and payment disputes.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Ministry rules out Sports passport for OCI and PIO card-holders despite AIFF proposal",
+      "category": "Development",
+      "date": "2026-12-29",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/ministry-rules-out-sports-passport-for-oci-and-pio-card-holders-despite-aiff-proposal/137131779",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137131917.cms?mod=588941",
+      "summary": "The Sports Ministry has rejected the AIFF’s request to allow OCI and PIO cardholders to represent India nationally. After consulting the Home and External Affairs ministries, it kept the citizenship requirement for national-team players.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Technical issues reported during digital Census 2027 being actively examined, resolved: Govt in LS",
+      "category": "Innovation",
+      "date": "2026-12-29",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/technical-issues-reported-during-digital-census-2027-being-actively-examined-resolved-govt-in-ls/137137052",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137137191.cms?mod=669479",
+      "summary": "Officials told the Lok Sabha that technical problems affecting Census 2027’s digital enumeration are being addressed. House-listing has concluded nationwide except in Manipur, and population enumeration is complete in northern regions.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India’s electronics exports jump 30% to ₹4.24 lakh crore in FY26",
+      "category": "Markets",
+      "date": "2026-12-29",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-electronics-exports-jump-30-to-4-24-lakh-crore-in-fy26/137137896",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137137238.cms?mod=135220",
+      "summary": "Electronics exports have increased more than threefold from ₹1.17 lakh crore in FY22 to ₹4.24 lakh crore in FY26, while manufacturing output over the same period more than doubled, rising from ₹6.41 lakh crore to ₹13.11 lakh crore.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "What are RBI’s new digital payment protections? Refund deadlines, compensation, customer rights",
       "category": "Innovation",
@@ -12,6 +120,33 @@
       "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/what-are-rbis-new-digital-payment-protections-refund-deadlines-compensation-customer-rights/137125851",
       "imageUrl": "https://etimg.etb2bimg.com/photo/137125962.cms?mod=2370049",
       "summary": "RBI’s consolidated digital payment directions specify refund deadlines, automatic compensation of ₹100 per day for eligible delays, customer rights and grievance redressal obligations for payment providers.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Aadhaar App crosses 10 crore downloads, marking a new phase in India’s digital public infrastructure",
+      "category": "Innovation",
+      "date": "2026-12-29",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/aadhaar-app-crosses-10-crore-downloads-marking-a-new-phase-in-indias-digital-public-infrastructure/137137443",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137137640.cms?mod=37716",
+      "summary": "The Aadhaar App’s reported 10 crore downloads signal a shift towards citizen-centric digital identity management, with implications for public service delivery, cybersecurity, privacy and digital inclusion.",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
@@ -99,6 +234,114 @@
       "tags": [
         "development",
         "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Food, faith and waste lead to Darjeeling’s monkey troubles",
+      "category": "Development",
+      "date": "2026-12-29",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/food-faith-and-waste-lead-to-darjeelings-monkey-troubles/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/29141858/Screenshot-2026-12-29-141033-768x512.jpg",
+      "summary": "Abishek Pradhan, 28, was returning home from work in Darjeeling’s Meadow Bank area when he noticed 20 monkeys around an informal waste dumping spot he passes every day. He crossed it without much thought when a monkey suddenly lunged at him and bit his arm. “Ironically, it was June 5, 2025, World Environment Day,” recalls […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India Considers Energy Storage Integration Under PM Surya Ghar 2.0, Eyes Higher Targets and Financial Outlay",
+      "category": "Innovation",
+      "date": "2026-12-29",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/29/india-considers-energy-storage-integration-under-pm-surya-ghar-2-0-eyes-higher-targets-and-financial-outlay/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Indias-Solar-Storage-Outlook.png?fit=1672%2C941&quality=80&ssl=1",
+      "summary": "India’s renewable energy ministry is considering adding battery storage to a second phase of the PM Surya Ghar scheme, alongside higher rooftop solar targets and increased funding. The existing programme has benefited around 7.5 million households and enabled 22 GW of capacity. The proposed expansion remains under evaluation, with details yet to be announced. The post India Considers Energy Storage Integration Under PM Surya Ghar 2.0, Eyes Higher Targets and Financial Outlay appeared first on So",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Kairus Energies Raises ₹2.41 Crore to Scale Advanced Battery and Energy Storage Solutions",
+      "category": "Innovation",
+      "date": "2026-12-29",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/29/kairus-energies-raises-%e2%82%b92-41-crore-to-scale-advanced-battery-and-energy-storage-solutions/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/16-4.png?fit=1200%2C675&quality=80&ssl=1",
+      "summary": "Representational image. Credit: Canva \" /> Pune-based Kairus Energies has raised ₹2.41 crore from Campus Angels Network to scale its indigenous lithium-ion battery and energy storage technologies. Founded in 2023, the company serves renewable energy, industrial, electric mobility, marine and defence sectors. The investment highlights growing demand for domestic deep-tech solutions amid India’s expanding electrification and energy storage needs. The post Kairus Energies Raises ₹2.41 Crore to Scal",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India’s Power Sector 2026 Review: Installed Capacity Reaches 563 GW, Non-Fossil Share Hits 55.45%, 92 GWh Storage VGF Scheme Approved",
+      "category": "Innovation",
+      "date": "2026-12-29",
+      "source": "SolarQuarter",
+      "sourceShort": "SOL",
+      "sourceUrl": "https://solarquarter.com/",
+      "articleUrl": "https://solarquarter.com/2026/12/29/indias-power-sector-2026-review-installed-capacity-reaches-563-gw-non-fossil-share-hits-55-45-92-gwh-storage-vgf-scheme-approved/",
+      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Indias-Power-Sector-2026-Review-1.png?fit=1672%2C941&quality=80&ssl=1",
+      "summary": "India’s power sector made substantial progress in 2026, meeting record demand while reducing shortages and improving electricity access. Installed capacity reached 563.11 GW, with non-fossil sources exceeding 55%. Major investments targeted solar, storage, transmission and distribution reform, including expanded battery and pumped-storage capacity to support renewable integration and future demand. The post India’s Power Sector 2026 Review: Installed Capacity Reaches 563 GW, Non-Fossil Share Hit",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "solarquarter"
       ],
       "isSample": false,
       "isFeatured": false,
@@ -956,7 +1199,7 @@
       "sourceUrl": "https://solarquarter.com/",
       "articleUrl": "https://solarquarter.com/2026/12/25/green-energy-stocks-witness-mixed-trading-as-select-renewable-shares-gain-despite-market-decline-25-december-2026/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/stock-exchange-display-with-renewable-energy-infrastructure-6b2e662172d76.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "Indian green energy stocks delivered mixed results on December 24, 2026, despite a 1% Sensex decline. Kabra Extrusion, Inox Wind, Adani Green Energy, Exide Industries and Amara Raja gained, led by Kabra’s 4.9% rise. Conversely, Olectra Greentech, Insolation Energy and JSW Energy fell sharply, highlighting selective investor interest across renewable and battery companies. The post Green Energy Stocks Witness Mixed Trading as Select Renewable Shares Gain Despite Market Decline (25 December 2026) ",
+      "summary": "Indian green energy stocks delivered mixed results on December 24, 2026, despite a 1% Sensex decline. Kabra Extrusion, Inox Wind, Adani Green Energy, Exide Industries and Amara Raja gained, led by Kabra’s 4.9% rise. Conversely, Olectra Greentech, Insolation Energy and JSW Energy fell sharply, highlighting selective investor interest across renewable and battery companies. The post Green Energy Stocks Witness Mixed Trading as Select Renewable Shares Gain Despite Market Decline (25 December 2026)",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
