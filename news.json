@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:48:34.277180+00:00",
+  "updatedAt": "2026-12-29T21:26:17.065201+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -99,6 +99,33 @@
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "CM Khandu launches infrastructure projects worth ₹237 crore in Arunachal's Tali",
+      "category": "Development",
+      "date": "2026-12-29",
+      "source": "ET Government - Smart Infrastructure",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/smart-infra/cm-khandu-launches-infrastructure-projects-worth-237-crore-in-arunachals-tali/137142598",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137142456.cms?mod=134475",
+      "summary": "Arunachal Pradesh Chief Minister Pema Khandu credited local MLA Jikke Tako, former legislators, community leaders, welfare organisations, panchayat representatives and residents for their contributions to the region's development.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - smart infrastructure"
       ],
       "isSample": false,
       "isFeatured": false,
