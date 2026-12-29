@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-28T22:48:37.219448+00:00",
+  "updatedAt": "2026-12-29T04:48:01.303176+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "What are RBI’s new digital payment protections? Refund deadlines, compensation, customer rights",
+      "category": "Innovation",
+      "date": "2026-12-29",
+      "source": "ET Government - Digital India",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/what-are-rbis-new-digital-payment-protections-refund-deadlines-compensation-customer-rights/137125851",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137125962.cms?mod=2370049",
+      "summary": "RBI’s consolidated digital payment directions specify refund deadlines, automatic compensation of ₹100 per day for eligible delays, customer rights and grievance redressal obligations for payment providers.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - digital india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "From Good Samaritan Law to road engineering and trauma care: A roadmap for reducing road crash fatalities",
+      "category": "Development",
+      "date": "2026-12-29",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/from-good-samaritan-law-to-road-engineering-and-trauma-care-a-roadmap-for-reducing-road-crash-fatalities/137114845",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137115070.cms?mod=3210474",
+      "summary": "An examination of India's road safety challenges, with insights into systemic reforms, zero fatality districts, institutional coordination, trauma care and evidence-based public policy interventions.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Snow leopard conservation in Sikkim thrives on science and local governance",
+      "category": "Development",
+      "date": "2026-12-29",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/snow-leopard-conservation-in-sikkim-thrives-on-science-and-local-governance/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/29000819/IMG_5613-scaled-e1798483153717-768x512.jpg",
+      "summary": "According to a May 2025 report, Sikkim is home to an estimated 21 snow leopards. This was the state’s first scientific population assessment conducted as part of the Snow Leopard Population Assessment in India (SPAI) framework in 2022. The State Forest and Environment Department and WWF-India also conducted distribution surveys across nearly 5,179 square kilometres […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India tightens animal import rules under CITES, but questions over past acquisitions remain",
+      "category": "Development",
+      "date": "2026-12-29",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/india-tightens-animal-import-rules-under-cites-but-questions-over-past-acquisitions-remain/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/28154853/SnowLeopard_zoo-768x512.jpg",
+      "summary": "More than a year after clearing Vantara of any wrongdoing, the Indian Supreme Court has ordered a fresh probe into the zoo’s acquisitions, as the “subsequent arrival, quarantine and custody” of animals needed to be verified. In September 2025, the Supreme Court ruled that Vantara had not violated any laws when it imported over 35,000 […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Manipur must contribute actively to Viksit Bharat 2047 vision: CM",
       "category": "Markets",
@@ -2070,276 +2178,6 @@
       "tags": [
         "innovation",
         "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India's core sector growth slows to 4.5% in November as fertiliser, cement output contracts",
-      "category": "Markets",
-      "date": "2026-12-21",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-core-sector-growth-slows-to-4-5-in-november-as-fertiliser-cement-output-contracts/136925596",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136925570.cms?mod=305596",
-      "summary": "India’s core industries expanded 4.5 per cent in November, slowing from October’s revised 11.6 per cent. Electricity recorded the strongest growth at 12.1 per cent, alongside gains in iron ore, coal, refinery products and steel. Fertiliser output plunged 20.5 per cent, while natural gas, crude oil and cement also declined.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India needs AI-led tourism push, seamless payments to attract more foreign visitors: Visa report",
-      "category": "Innovation",
-      "date": "2026-12-21",
-      "source": "ET Government - Technology",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/india-needs-ai-led-tourism-push-seamless-payments-to-attract-more-foreign-visitors-visa-report/136923042",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136923091.cms?mod=1173586",
-      "summary": "The report, AI for Tourism: Supporting India's Inbound Travel Economy, prepared by FTI Consulting, identifies gaps across the international visitor journey, from discovering and booking experiences to making payments and navigating entry procedures.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - technology"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Delhi Assembly passes GST Bill, CM says move to benefit traders, businesses in Delhi",
-      "category": "Markets",
-      "date": "2026-12-21",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/delhi-assembly-passes-gst-bill-cm-says-move-to-benefit-traders-businesses-in-delhi/136919058",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136919155.cms?mod=5087177",
-      "summary": "Delhi’s Assembly passed the amendment bill on Monday, as Chief Minister Rekha Gupta pointed to support from traders. The measure updates GST provisions to make compliance simpler, increase transparency, and assist businesses of all sizes.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Switzerland confident that $100 bn investment under EFTA pact will come ahead of 15-year timeline: Goyal",
-      "category": "Markets",
-      "date": "2026-12-21",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/switzerland-confident-that-100-bn-investment-under-efta-pact-will-come-ahead-of-15-year-timeline-goyal/136919760",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136919736.cms?mod=68604",
-      "summary": "Swiss official Helene Budliger Artieda said India and EFTA could meet their commitment before its 15-year deadline. The pact targets $100 billion in FDI and one million jobs, with $29 billion already visible.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "NICSI’s AI modernisation push: Can artificial intelligence transform India’s legacy government systems?",
-      "category": "Innovation",
-      "date": "2026-12-21",
-      "source": "ET Government - Digital India",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/nicsis-ai-modernisation-push-can-artificial-intelligence-transform-indias-legacy-government-systems/136909650",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136909668.cms?mod=387520",
-      "summary": "NICSI’s AI-enabled modernisation initiative establishes a procurement framework for upgrading legacy government applications, with implications for cybersecurity, interoperability and service delivery.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - digital india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "FTA boost: Piyush Goyal says India's 10 trade deals open access to $60 trillion markets",
-      "category": "Markets",
-      "date": "2026-12-21",
-      "source": "ET Government - Economy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/fta-boost-piyush-goyal-says-indias-10-trade-deals-open-access-to-60-trillion-markets/136919999",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136919983.cms?mod=139126",
-      "summary": "Commerce minister Piyush Goyal says agreements with 39 countries have widened preferential market access, with ongoing negotiations expected to extend it to nearly 75 per cent of the global economy.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "markets",
-        "et government - economy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Cairo seeks stronger defence manufacturing ties with India: Egypt's Defence Minister",
-      "category": "Innovation",
-      "date": "2026-12-21",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/cairo-seeks-stronger-defence-manufacturing-ties-with-india-egypts-defence-minister/136926659",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136926040.cms?mod=107056",
-      "summary": "Zaher told Singh that the countries’ strategic partnership could unlock industrial opportunities, while pointing to shared security concerns and calling for consultations.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Indian Coast Guard commissions Goa Shipyard-built patrol vessel Aparajit",
-      "category": "Innovation",
-      "date": "2026-12-21",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/indian-coast-guard-commissions-goa-shipyard-built-patrol-vessel-aparajit/136922793",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136922775.cms?mod=2215968",
-      "summary": "The vessel will support maritime law enforcement, coastal security, search and rescue operations and marine environmental protection.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Operation Gaja shows Karnataka’s elephant management needs long-term vision",
-      "category": "Development",
-      "date": "2026-12-21",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/operation-gaja-shows-why-elephant-management-needs-long-term-vision/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/21123453/PHOTO-2026-12-20-18-09-52-2-768x512.jpg",
-      "summary": "The death of Pencil Kore, an adult bull elephant from Karnataka’s Hassan district, during a capture and translocation attempt by the Forest Department on December 11, has brought Operation Gaja to an abrupt halt. Following public uproar, the department has set up a fact-finding team headed by the Additional Principal Chief Conservator of Forests (APCCF), […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "El Niño puts India’s climate readiness to the test [Editor’s review]",
-      "category": "Development",
-      "date": "2026-12-21",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/2026/12/el-nino-puts-indias-climate-readiness-to-the-test-editors-review/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/21105056/AP26127510560860-scaled-e1797831260913-768x512.jpg",
-      "summary": "Nature does not obey political boundaries. Nature also does not obey boundaries set by calendars. Even then, by the time I write the editor’s review in the last weeks of every year, there is usually a sense of closure. The climate change conference of parties, timed in November-December, usually provides the final crescendo before the […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
       ],
       "isSample": false,
       "isFeatured": false,
