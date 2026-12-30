@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-30T02:03:56.523898+00:00",
+  "updatedAt": "2026-12-30T09:39:17.224912+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "The deer that can outweigh a lion",
+      "category": "Development",
+      "date": "2026-12-30",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/short-article/2026/12/the-deer-that-can-outweigh-a-lion/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/30111326/sambar-768x512.jpg",
+      "summary": "Species File: Exploring India’s biodiversity, one species at a time. In November 2026, two persons were arrested for allegedly killing a sambar deer by laying a live wire trap in Odisha’s Bargarh district, and for possessing 20 kg of sambar meat. Similar cases were reported in Tamil Nadu and Karnataka, highlighting the threats faced by […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Gadkari's two amendment bills referred to standing committee",
       "category": "Development",
