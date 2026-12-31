@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:33:28.352241+00:00",
+  "updatedAt": "2026-12-31T22:02:14.328392+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -45,6 +45,60 @@
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Odisha to deny Subhadra Yojana benefits to families indulging in child marriage: Deputy CM",
+      "category": "Development",
+      "date": "2026-12-31",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/odisha-to-deny-subhadra-yojana-benefits-to-families-indulging-in-child-marriage-deputy-cm/137204117",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137204219.cms?mod=446790",
+      "summary": "Odisha Deputy Chief Minister Pravati Parida said child marriage is not merely a social evil but a serious violation of children's rights, dignity, health and education, stressing that women's empowerment must begin in childhood.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Manipur cabinet approves ₹5.5 crore welfare scheme for sportspersons",
+      "category": "Development",
+      "date": "2026-12-31",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/manipur-cabinet-approves-5-5-crore-welfare-scheme-for-sportspersons/137203816",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137203856.cms?mod=172320",
+      "summary": "The cabinet also approved a 4 per cent hike in Dearness Allowance (DA) for state government employees and Dearness Relief (DR) for pensioners, taking it from 45 per cent to 49 per cent with effect from January 1, 2027.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
       ],
       "isSample": false,
       "isFeatured": false,
