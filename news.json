@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-30T23:52:13.102090+00:00",
+  "updatedAt": "2026-12-31T06:57:29.289972+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Private capex showing signs of revival, envisaged spends jump to ₹3.2 lakh cr in FY27: RBI",
+      "category": "Markets",
+      "date": "2026-12-31",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/private-capex-showing-signs-of-revival-envisaged-spends-jump-to-3-2-lakh-cr-in-fy27-rbi/137188504",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137188549.cms?mod=92304",
+      "summary": "The RBI reported signs of revival in private investment, while gross fixed capital formation grew in Q2. Manufacturing capacity utilisation reached 76.3 per cent in Q1 FY27, up from 75.2 per cent in March.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Chhattisgarh cabinet approves proposed Mahanadi river water sharing agreement with Odisha",
+      "category": "Development",
+      "date": "2026-12-31",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/chhattisgarh-cabinet-approves-proposed-mahanadi-river-water-sharing-agreement-with-odisha/137188671",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137188733.cms?mod=29556",
+      "summary": "After talks between state chief ministers chaired by Union Home Minister Amit Shah on December 28, the documents will go to the Mahanadi tribunal in an affidavit filed by Chhattisgarh’s chief secretary.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Between mineral riches and denied rights, Adivasis protest",
+      "category": "Development",
+      "date": "2026-12-31",
+      "source": "Mongabay India",
+      "sourceShort": "MON",
+      "sourceUrl": "https://india.mongabay.com/",
+      "articleUrl": "https://india.mongabay.com/2026/12/between-mineral-riches-and-denied-rights-adivasis-protest/",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/31114613/WhatsApp-Image-2026-12-28-at-6.28.25-PM-1200x800-1-768x512.jpeg",
+      "summary": "After tribal protesters stormed into the Legislative Assembly of Chhattisgarh on December 15, cyber teams in the police department are scrutinising CCTV footage and WhatsApp group communications to make arrests. Meanwhile, in many villages of the state, there is a growing unrest within the tribal communities regarding fundamental issues surrounding their identity, reservation and the […]",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "mongabay india"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: Jitin Prasada",
       "category": "Innovation",
@@ -1713,411 +1794,6 @@
       "articleUrl": "https://solarquarter.com/2026/12/24/redefining-solar-performance-in-africa-jinkosolars-joanna-zhuo-on-tiger-neo-3-0-and-the-2027-outlook/",
       "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/JinkoSolar-Africa-Growth-Interview-Banner.png?fit=1672%2C941&quality=80&ssl=1",
       "summary": "JinkoSolar’s Solar Technology Provider of the Year recognition reflects Africa’s growing influence on solar innovation. Its Tiger Neo 3.0 modules address the continent’s heat, dust and challenging conditions while improving yield and reducing lifecycle costs. By 2027, JinkoSolar aims to strengthen bankability, local partnerships, market reach, quality assurance and sustainable solar growth across Sub-Saharan Africa. The post Redefining Solar Performance in Africa: JinkoSolar’s Joanna Zhuo on Tig",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Gujarat CM launches Rabi Krushi Mahotsav, Sujalam Sufalam Jal Abhiyan 3.0",
-      "category": "Development",
-      "date": "2026-12-23",
-      "source": "ET Government - Policy",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/gujarat-cm-launches-rabi-krushi-mahotsav-sujalam-sufalam-jal-abhiyan-3-0/136987344",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136987508.cms?mod=6704316",
-      "summary": "Addressing the programme at Gondal in Rajkot district, Gujarat Chief Minister Bhupendra Patel said the Krushi Mahotsav initiative, started in 2005 when Narendra Modi was Chief Minister, had helped Gujarat emerge as a leading state in agricultural development.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "et government - policy"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "MoD inks ₹440 cr contract to procure Shakti electronic warfare systems for Navy",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "ET Government - Defence",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/mod-inks-440-cr-contract-to-procure-shakti-electronic-warfare-systems-for-navy/136971353",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136971414.cms?mod=191271",
-      "summary": "The defence ministry signed a nearly ₹440 crore contract with Bharat Electronics Limited in Hyderabad to procure two Shakti systems. The agreement was signed in New Delhi in the presence of Defence Secretary Rajesh Kumar Singh, officials said.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - defence"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "TRAI ends ceiling tariffs for leased circuits: What it means for India’s digital infrastructure",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "ET Government - Digital India",
-      "sourceShort": "ET ",
-      "sourceUrl": "https://government.economictimes.indiatimes.com/",
-      "articleUrl": "https://government.economictimes.indiatimes.com/news/digital-india/trai-ends-ceiling-tariffs-for-leased-circuits-what-it-means-for-indias-digital-infrastructure/136967346",
-      "imageUrl": "https://etimg.etb2bimg.com/photo/136967397.cms?mod=2040551",
-      "summary": "TRAI’s removal of leased circuit tariff ceilings could strengthen competition, reduce connectivity costs and support digital governance, banking and cloud infrastructure, but regional disparities remain a concern.",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "et government - digital india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "The amphibians hiding under our feet",
-      "category": "Development",
-      "date": "2026-12-23",
-      "source": "Mongabay India",
-      "sourceShort": "MON",
-      "sourceUrl": "https://india.mongabay.com/",
-      "articleUrl": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet/",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/23104433/caecilian-768x512.jpg",
-      "summary": "Species File: Exploring India’s biodiversity, one species at a time. A new caecilian species has been discovered in Maharashtra. It’s named Gegeneophis chandgadi, after the local Chandgadi dialect of Marathi. The species was found beneath wood piles and damp leaf litter in Buzawade, a village located in the Chandgad region of the northern Western Ghats. […]",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "development",
-        "mongabay india"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Terra Clean Invites Bids For 300 MW Solar Project Land Aggregation In Andhra Pradesh",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/terra-clean-invites-bids-for-300-mw-solar-project-land-aggregation-in-andhra-pradesh/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/27-1.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> Terra Clean, an Indian Oil subsidiary, has invited bids to aggregate land for a 300 MW ISTS-connected solar project near the Ananthapuram-III pooling substation in Andhra Pradesh. Bids are due January 8, 2027. Selected agencies will identify contiguous parcels, coordinate with landowners, verify ownership, resolve issues, and complete documentation, supporting timely project development. The post Terra Clean Invites Bids For 300 MW Solar Project Land Ag",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India Achieves 318.48 GW Non-Fossil Capacity, Advances Towards 500 GW Target By 2030",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/india-achieves-318-48-gw-non-fossil-capacity-advances-towards-500-gw-target-by-2030/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/22-2.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> India’s non-fossil electricity capacity reached 318.48 GW by November 2026, advancing toward the 500 GW target for 2030. Renewable capacity totaled 309.70 GW, led by solar, wind and hydropower, generating 477.79 billion units in 2025–26. Continued progress depends on resolving land, transmission and grid-integration challenges through strengthened infrastructure and policy measures. The post India Achieves 318.48 GW Non-Fossil Capacity, Advances Towards",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "ReNew Ranks as the World’s Highest-Scoring Electric Utility in S&P Global’s Corporate Sustainability Assessment 2026",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/renew-ranks-as-the-worlds-highest-scoring-electric-utility-in-sp-globals-corporate-sustainability-assessment-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/ReNew-Sustainability-Leadership-Feature.png?fit=1672%2C941&quality=80&ssl=1",
-      "summary": "ReNew Energy Global achieved the highest ESG score among Electric Utilities in S&P Global’s 2026 Corporate Sustainability Assessment, scoring 91/100 and ranking in the 100th percentile. Its score rose from 41 in FY22, reflecting progress across environmental, social and governance priorities. The recognition strengthens India’s position in global sustainability leadership. The post ReNew Ranks as the World’s Highest-Scoring Electric Utility in S&P Global’s Corporate Sustainability Assessment 202",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India Attracts USD 123 Billion in Renewable Energy Investments Between 2021 and H1 2026",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/india-attracts-usd-123-billion-in-renewable-energy-investments-between-2021-and-h1-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/10-4.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "India attracted approximately USD 123 billion in renewable energy investments from 2021 through the first half of 2026, including USD 14.9 billion in FDI between 2021-22 and 2025-26. Private developers, international investors and commercial-industrial consumers are driving growth through competitive bidding, open access and captive projects, accelerating clean electricity generation and India’s energy transition. The post India Attracts USD 123 Billion in Renewable Energy Investments Between 20",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Kehua Tech Strengthens Partner Collaboration in India, Highlights Major BESS Project Milestones",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/kehua-tech-strengthens-partner-collaboration-in-india-highlights-major-bess-project-milestones/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/2-3.jpg?fit=1920%2C1200&quality=89&ssl=1",
-      "summary": "Kehua Tech’s Annual Partner Meet 2026 in New Delhi strengthened collaboration across India’s renewable energy and storage sectors. The company highlighted its grid-forming PCS expertise and contributions to major Rajasthan and Gujarat BESS projects totalling 430 MW/860 MWh. Recognised by NLDC and GRID-INDIA, Kehua reaffirmed its commitment to partnerships and India’s energy transition. The post Kehua Tech Strengthens Partner Collaboration in India, Highlights Major BESS Project Milestones appear",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/world-bank-group-secures-321-5-million-international-financing-for-indias-solar-energy-infrastructure/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/14-2.png?fit=1200%2C675&quality=80&ssl=1",
-      "summary": "Representational image. Credit: Canva \" /> MIGA partnered with Citi, HSBC, and J.P. Morgan to arrange up to $321.5 million in long-term financing for India’s IIFCL. The loan will refinance solar projects, generate about 4,900 GWh of clean electricity annually, and avoid 3.6 million tonnes of emissions. The deal strengthens IIFCL’s international funding capacity and supports India’s climate goals. The post World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy In",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "REMAKE India 2026 Awards Celebrates the Innovators and Manufacturing Leaders Powering India’s Clean Energy Future",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/remake-india-2026-awards-celebrates-the-innovators-and-manufacturing-leaders-powering-indias-clean-energy-future/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/DSC_3470.jpg?fit=4528%2C3024&quality=89&ssl=1",
-      "summary": "The inaugural REMAKE India Awards 2026 recognised leading companies and professionals advancing India’s clean energy manufacturing sector. Honours covered technological innovation, manufacturing excellence, automation, components, localisation and indigenous engineering. Winners included Premier Energies, Sungrow, Adani Solar, Vikram Solar and Sineng Electric, highlighting progress towards integrated, self-reliant and globally competitive domestic supply chains. The post REMAKE India 2026 Awards",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "SolarQuarter Power List 2026 – India Edition",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/solarquarter-power-list-2026-india-edition/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/SolarQuarter_Power_List_2026_India_Full_Feature.pdf-1.png?fit=1414%2C2000&quality=80&ssl=1",
-      "summary": "SolarQuarter’s Power List 2026 – India Edition recognises 21 leaders advancing India’s clean energy transition. Across asset development, technology, executive leadership and manufacturing, the publication profiles innovators driving progress in solar, storage, digital solutions and integrated energy. It celebrates their vision, expertise and execution in building a resilient, competitive and sustainable renewable energy ecosystem. The post SolarQuarter Power List 2026 – India Edition appeared f",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "India’s Renewable Energy Outlook 2027: Industry Leaders Highlight Energy Storage, Grid Integration And Domestic Manufacturing After Record Growth In 2026",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/indias-renewable-energy-outlook-2027-industry-leaders-highlight-energy-storage-grid-integration-and-domestic-manufacturing-after-record-growth-in-2026/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/india-renewable-energy-outlook-for-2027-6b2b861cb4803.jpg?fit=1376%2C768&quality=89&ssl=1",
-      "summary": "A large illuminated infographic stands in a renewable energy landscape featuring solar panels, wind turbines and battery storage units beneath a bright blue sky. It presents India’s 2027 renewable energy outlook, including projected solar, wind, small hydro and biomass capacity targets, renewable shares in installed capacity, investment growth and job creation. The right panel highlights national green hydrogen, battery storage, grid modernisation, domestic manufacturing incentives and improved",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Government Strengthens Grid Infrastructure To Integrate 900 GW Of Non-Fossil Energy Capacity By 2035-36",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/government-strengthens-grid-infrastructure-to-integrate-900-gw-of-non-fossil-energy-capacity-by-2035-36/",
-      "imageUrl": "",
-      "summary": "\" India is expanding transmission networks, Green Energy Corridors, storage systems and grid-management measures to integrate rapidly growing renewables. Despite 318 GW of non-fossil capacity, PSA and transmission delays affect 33,146 MW of awarded projects, while 24 GW relies on temporary access. Rising wind and solar curtailment underscores the need for faster infrastructure, flexibility and storage. The post Government Strengthens Grid Infrastructure To Integrate 900 GW Of Non-Fossil E",
-      "icon": "📰",
-      "visualBg": "#e2f0ed",
-      "visualInk": "#276b5c",
-      "tags": [
-        "innovation",
-        "solarquarter"
-      ],
-      "isSample": false,
-      "isFeatured": false,
-      "translations": {
-        "hi": {},
-        "ta": {},
-        "ml": {},
-        "kn": {},
-        "te": {}
-      }
-    },
-    {
-      "title": "Nextpower to Provide Solar Trackers for Evren’s 431 MW Project in Andhra Pradesh",
-      "category": "Innovation",
-      "date": "2026-12-23",
-      "source": "SolarQuarter",
-      "sourceShort": "SOL",
-      "sourceUrl": "https://solarquarter.com/",
-      "articleUrl": "https://solarquarter.com/2026/12/23/nextpower-to-provide-solar-trackers-for-evrens-431-mw-project-in-andhra-pradesh/",
-      "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Nextpower.jpg?fit=4032%2C2268&quality=89&ssl=1",
-      "summary": "default \" /> Project marks Company’s first utility-scale deployment of terrain-following solar tracker technology in India Nextpower™, a leading provider of clean power technology solutions, announced that it will provide its advanced solar […] The post Nextpower to Provide Solar Trackers for Evren’s 431 MW Project in Andhra Pradesh appeared first on SolarQuarter .",
       "icon": "📰",
       "visualBg": "#e2f0ed",
       "visualInk": "#276b5c",
