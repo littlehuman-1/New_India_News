@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-31T06:57:29.289972+00:00",
+  "updatedAt": "2026-12-31T15:33:28.352241+00:00",
   "featuredArticleUrl": null,
   "articles": [
+    {
+      "title": "Our capacity limited, private entities needed in space sector to meet growing demands: ISRO chief",
+      "category": "Innovation",
+      "date": "2026-12-31",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/our-capacity-limited-private-entities-needed-in-space-sector-to-meet-growing-demands-isro-chief/137195844",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137196365.cms?mod=6736961",
+      "summary": "Explaining the reason behind such a move, Indian Space Research Organisation (ISRO) chairman V Narayanan said, \"We have a capacity to build a maximum of five to seven satellites a year. So far, 57 satellites have been sent to space. But our country is huge. We need at least 1,000 satellites to be built and launched in the next decade.\"",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India's April-November fiscal deficit at 63.2% of 2026-27 target",
+      "category": "Markets",
+      "date": "2026-12-31",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/indias-april-november-fiscal-deficit-at-63-2-of-2026-27-target/137197523",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137197845.cms?mod=165458",
+      "summary": "India's fiscal deficit for April to November was at ₹10.7 lakh crore ($114.45 billion), or 63.2 per cent of the target for the financial year ending March 2027, government data showed on Thursday. The deficit stood at ₹9.76 lakh crore in the same period last year.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
     {
       "title": "Private capex showing signs of revival, envisaged spends jump to ₹3.2 lakh cr in FY27: RBI",
       "category": "Markets",
@@ -45,6 +99,87 @@
       "tags": [
         "development",
         "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "Children’s literature can build emotional resilience and bridge cultures: Dr. Julia Theresa Kanhai",
+      "category": "Development",
+      "date": "2026-12-31",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/childrens-literature-can-build-emotional-resilience-and-bridge-cultures-dr-julia-theresa-kanhai/137200219",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137200318.cms?mod=1375413",
+      "summary": "Guyanese author Dr. Julia Theresa Kanhai discusses childhood emotional wellbeing, the Hindi and Malayalam editions of her Salah Series, and literature’s role in strengthening India–Guyana cultural ties.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "National security must be regarded as indispensable component of development planning: Rajnath Singh",
+      "category": "Innovation",
+      "date": "2026-12-31",
+      "source": "ET Government - Defence",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/defence/national-security-must-be-regarded-as-indispensable-component-of-development-planning-rajnath-singh/137203438",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137203515.cms?mod=489577",
+      "summary": "Emphasising the strong interlinkage between national security and national development, Defence Minister Rajnath Singh said the two are not alternatives but \"complementary pillars\" of nation-building.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - defence"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "US decision to impose phased tariffs on refined copper to have minimal impact on India: GTRI",
+      "category": "Markets",
+      "date": "2026-12-31",
+      "source": "ET Government - Economy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/economy/us-decision-to-impose-phased-tariffs-on-refined-copper-to-have-minimal-impact-on-india-gtri/137196841",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137196998.cms?mod=197258",
+      "summary": "The United States will raise tariffs on refined copper imports by 15 per cent from January 2027. The rate will reach 30 per cent in January 2028, in addition to the existing 1 per cent duty.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "markets",
+        "et government - economy"
       ],
       "isSample": false,
       "isFeatured": false,
