@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:31:44.479682+00:00",
+  "updatedAt": "2027-01-01T20:10:32.495435+00:00",
   "featuredArticleUrl": null,
   "articles": [
     {
@@ -57,6 +57,33 @@
       }
     },
     {
+      "title": "President gave nod to UCC, will implement it in 2027: Assam CM",
+      "category": "Development",
+      "date": "2027-01-01",
+      "source": "ET Government - Policy",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/policy/president-gave-nod-to-ucc-will-implement-it-in-2027-assam-cm/137227716",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137227754.cms?mod=85670",
+      "summary": "With this, Assam would be the third state in the country to implement the UCC after Uttarakhand and Gujarat. Goa has a common civil law that continued from its erstwhile Portuguese colonial period.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "development",
+        "et government - policy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
       "title": "US trade representative lists India trade deal negotiations among 2026 achievements",
       "category": "Markets",
       "date": "2027-01-01",
@@ -72,6 +99,33 @@
       "tags": [
         "markets",
         "et government - economy"
+      ],
+      "isSample": false,
+      "isFeatured": false,
+      "translations": {
+        "hi": {},
+        "ta": {},
+        "ml": {},
+        "kn": {},
+        "te": {}
+      }
+    },
+    {
+      "title": "India to get own mobile brand in 2027; Asia's largest ATMP chip plant in Assam in H1: Vaishnaw",
+      "category": "Innovation",
+      "date": "2027-01-01",
+      "source": "ET Government - Technology",
+      "sourceShort": "ET ",
+      "sourceUrl": "https://government.economictimes.indiatimes.com/",
+      "articleUrl": "https://government.economictimes.indiatimes.com/news/technology/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-vaishnaw/137224579",
+      "imageUrl": "https://etimg.etb2bimg.com/photo/137222737.cms?mod=92490",
+      "summary": "India plans to launch its own mobile phone brand in 2027, with manufacturers responsible for branding. Tata's ATMP facility in Assam is set for inauguration in the first half of this year.",
+      "icon": "📰",
+      "visualBg": "#e2f0ed",
+      "visualInk": "#276b5c",
+      "tags": [
+        "innovation",
+        "et government - technology"
       ],
       "isSample": false,
       "isFeatured": false,
